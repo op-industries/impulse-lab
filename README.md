@@ -1,4 +1,4 @@
-# mic-code
+# op-mic
 
 High-speed acoustic measurement and analysis tool using NI-DAQmx hardware for capturing and analyzing transient acoustic events.
 
@@ -22,8 +22,8 @@ This project provides a command-line interface for:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/mic-code.git
-cd mic-code
+git clone https://github.com/yourusername/op-mic.git
+cd op-mic
 ```
 
 2. Install dependencies using uv:
