@@ -1,0 +1,11 @@
+[project]
+name = "impulse-lab"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "matplotlib>=3.9.4",
+    "nidaqmx>=1.4.0",
+    "scipy>=1.13.1",
+]
