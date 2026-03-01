@@ -56,7 +56,7 @@ def choose_range_shift_click(t: np.ndarray, y: np.ndarray, title: str) -> Option
     This avoids accidental selection when the user clicks-and-drags to zoom.
     """
     fig, ax = plt.subplots()
-    ax.plot(t, y)
+    ax.plot(t, y, marker='.', markersize=2, linewidth=1)
     ax.set_xlabel("Time (s)")
     ax.set_ylabel("Pressure (Pa)")
     ax.set_title(
