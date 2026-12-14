@@ -1,0 +1,5597 @@
+[
+ {
+  "type": "source_project_metadata",
+  "source_project_metadata_id": "source_project_metadata_0",
+  "software_used_string": "@tscircuit/core@0.0.2526"
+ },
+ {
+  "type": "source_group",
+  "source_group_id": "source_group_0",
+  "is_subcircuit": true,
+  "was_automatically_named": true,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_0",
+  "name": "MIC",
+  "pin_number": 1,
+  "port_hints": [
+   "MIC",
+   "pin1",
+   "1"
+  ],
+  "source_component_id": "source_component_0",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net4"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_1",
+  "name": "GND",
+  "pin_number": 2,
+  "port_hints": [
+   "GND",
+   "pin2",
+   "2"
+  ],
+  "source_component_id": "source_component_0",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "source_component",
+  "source_component_id": "source_component_0",
+  "ftype": "simple_chip",
+  "name": "J1",
+  "supplier_part_numbers": {},
+  "source_group_id": "source_group_0"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_2",
+  "name": "minusVin",
+  "pin_number": 1,
+  "port_hints": [
+   "minusVin",
+   "pin1",
+   "1"
+  ],
+  "source_component_id": "source_component_1",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_3",
+  "name": "plusVin",
+  "pin_number": 2,
+  "port_hints": [
+   "plusVin",
+   "pin2",
+   "2"
+  ],
+  "source_component_id": "source_component_1",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net0"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_4",
+  "name": "plusVout",
+  "pin_number": 4,
+  "port_hints": [
+   "plusVout",
+   "pin4",
+   "4"
+  ],
+  "source_component_id": "source_component_1",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net1"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_5",
+  "name": "minusVout",
+  "pin_number": 6,
+  "port_hints": [
+   "minusVout",
+   "pin6",
+   "6"
+  ],
+  "source_component_id": "source_component_1",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "source_component",
+  "source_component_id": "source_component_1",
+  "ftype": "simple_chip",
+  "name": "U2",
+  "supplier_part_numbers": {},
+  "source_group_id": "source_group_0"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_6",
+  "name": "pin1",
+  "pin_number": 1,
+  "port_hints": [
+   "pin1",
+   "1"
+  ],
+  "source_component_id": "source_component_2",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net0"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_7",
+  "name": "pin2",
+  "pin_number": 2,
+  "port_hints": [
+   "pin2",
+   "2"
+  ],
+  "source_component_id": "source_component_2",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "source_component",
+  "source_component_id": "source_component_2",
+  "ftype": "simple_capacitor",
+  "name": "C2",
+  "supplier_part_numbers": {
+   "jlcpcb": []
+  },
+  "capacitance": 0.0001,
+  "display_capacitance": "100uF",
+  "are_pins_interchangeable": true,
+  "source_group_id": "source_group_0"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_8",
+  "name": "pin1",
+  "pin_number": 1,
+  "port_hints": [
+   "pin1",
+   "pos",
+   "1"
+  ],
+  "source_component_id": "source_component_3",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net1"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_9",
+  "name": "pin2",
+  "pin_number": 2,
+  "port_hints": [
+   "pin2",
+   "neg",
+   "2"
+  ],
+  "source_component_id": "source_component_3",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "source_component",
+  "source_component_id": "source_component_3",
+  "ftype": "simple_capacitor",
+  "name": "C3",
+  "supplier_part_numbers": {
+   "jlcpcb": []
+  },
+  "capacitance": 0.0001,
+  "max_decoupling_trace_length": 1,
+  "display_capacitance": "100uF",
+  "are_pins_interchangeable": true,
+  "source_group_id": "source_group_0"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_10",
+  "name": "Vplus",
+  "pin_number": 1,
+  "port_hints": [
+   "Vplus",
+   "pin1",
+   "1"
+  ],
+  "source_component_id": "source_component_4",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net1"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_11",
+  "name": "R",
+  "pin_number": 2,
+  "port_hints": [
+   "R",
+   "pin2",
+   "2"
+  ],
+  "source_component_id": "source_component_4",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net2"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_12",
+  "name": "Vminus",
+  "pin_number": 3,
+  "port_hints": [
+   "Vminus",
+   "pin3",
+   "3"
+  ],
+  "source_component_id": "source_component_4",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+ },
+ {
+  "type": "source_component",
+  "source_component_id": "source_component_4",
+  "ftype": "simple_chip",
+  "name": "IC1",
+  "supplier_part_numbers": {},
+  "source_group_id": "source_group_0"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_13",
+  "name": "pin1",
+  "pin_number": 1,
+  "port_hints": [
+   "pin1",
+   "1"
+  ],
+  "source_component_id": "source_component_5",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_14",
+  "name": "pin2",
+  "pin_number": 2,
+  "port_hints": [
+   "pin2",
+   "2"
+  ],
+  "source_component_id": "source_component_5",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net2"
+ },
+ {
+  "type": "source_component",
+  "source_component_id": "source_component_5",
+  "ftype": "simple_potentiometer",
+  "name": "R4",
+  "supplier_part_numbers": {
+   "jlcpcb": []
+  },
+  "max_resistance": 50,
+  "pin_variant": "two_pin",
+  "are_pins_interchangeable": true,
+  "display_max_resistance": "50Ω",
+  "source_group_id": "source_group_0"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_15",
+  "name": "pin1",
+  "pin_number": 1,
+  "port_hints": [
+   "pin1",
+   "anode",
+   "pos",
+   "left",
+   "1"
+  ],
+  "source_component_id": "source_component_6",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net4"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_16",
+  "name": "pin2",
+  "pin_number": 2,
+  "port_hints": [
+   "pin2",
+   "cathode",
+   "neg",
+   "right",
+   "2"
+  ],
+  "source_component_id": "source_component_6",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net2"
+ },
+ {
+  "type": "source_component",
+  "source_component_id": "source_component_6",
+  "ftype": "simple_resistor",
+  "name": "R5",
+  "supplier_part_numbers": {
+   "jlcpcb": []
+  },
+  "resistance": 332,
+  "display_resistance": "332Ω",
+  "are_pins_interchangeable": true,
+  "source_group_id": "source_group_0"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_17",
+  "name": "pin1",
+  "pin_number": 1,
+  "port_hints": [
+   "pin1",
+   "1",
+   "anode"
+  ],
+  "source_component_id": "source_component_7",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_18",
+  "name": "pin2",
+  "pin_number": 2,
+  "port_hints": [
+   "pin2",
+   "2",
+   "cathode"
+  ],
+  "source_component_id": "source_component_7",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net4"
+ },
+ {
+  "type": "source_component",
+  "source_component_id": "source_component_7",
+  "ftype": "simple_diode",
+  "name": "D1",
+  "supplier_part_numbers": {
+   "jlcpcb": []
+  },
+  "are_pins_interchangeable": false,
+  "source_group_id": "source_group_0"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_19",
+  "name": "pin1",
+  "pin_number": 1,
+  "port_hints": [
+   "pin1",
+   "pos",
+   "1"
+  ],
+  "source_component_id": "source_component_8",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net5"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_20",
+  "name": "pin2",
+  "pin_number": 2,
+  "port_hints": [
+   "pin2",
+   "neg",
+   "2"
+  ],
+  "source_component_id": "source_component_8",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net4"
+ },
+ {
+  "type": "source_component",
+  "source_component_id": "source_component_8",
+  "ftype": "simple_capacitor",
+  "name": "C1",
+  "supplier_part_numbers": {
+   "jlcpcb": []
+  },
+  "capacitance": 0.000001,
+  "display_capacitance": "1uF",
+  "are_pins_interchangeable": true,
+  "source_group_id": "source_group_0"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_21",
+  "name": "pin1",
+  "pin_number": 1,
+  "port_hints": [
+   "pin1",
+   "anode",
+   "pos",
+   "left",
+   "1"
+  ],
+  "source_component_id": "source_component_9",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net5"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_22",
+  "name": "pin2",
+  "pin_number": 2,
+  "port_hints": [
+   "pin2",
+   "cathode",
+   "neg",
+   "right",
+   "2"
+  ],
+  "source_component_id": "source_component_9",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "source_component",
+  "source_component_id": "source_component_9",
+  "ftype": "simple_resistor",
+  "name": "R6",
+  "supplier_part_numbers": {
+   "jlcpcb": []
+  },
+  "resistance": 10000,
+  "display_resistance": "10kΩ",
+  "are_pins_interchangeable": true,
+  "source_group_id": "source_group_0"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_23",
+  "name": "pin1",
+  "pin_number": 1,
+  "port_hints": [
+   "pin1",
+   "1",
+   "cathode"
+  ],
+  "source_component_id": "source_component_10",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net6"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_24",
+  "name": "pin2",
+  "pin_number": 2,
+  "port_hints": [
+   "pin2",
+   "2",
+   "anode"
+  ],
+  "source_component_id": "source_component_10",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "source_component",
+  "source_component_id": "source_component_10",
+  "ftype": "simple_diode",
+  "name": "D3",
+  "supplier_part_numbers": {
+   "jlcpcb": []
+  },
+  "are_pins_interchangeable": false,
+  "source_group_id": "source_group_0"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_25",
+  "name": "pin1",
+  "pin_number": 1,
+  "port_hints": [
+   "pin1",
+   "1",
+   "cathode"
+  ],
+  "source_component_id": "source_component_11",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net6"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_26",
+  "name": "pin2",
+  "pin_number": 2,
+  "port_hints": [
+   "pin2",
+   "2",
+   "anode"
+  ],
+  "source_component_id": "source_component_11",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net5"
+ },
+ {
+  "type": "source_component",
+  "source_component_id": "source_component_11",
+  "ftype": "simple_diode",
+  "name": "D2",
+  "supplier_part_numbers": {
+   "jlcpcb": []
+  },
+  "are_pins_interchangeable": false,
+  "source_group_id": "source_group_0"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_27",
+  "name": "plus5V",
+  "pin_number": 1,
+  "port_hints": [
+   "plus5V",
+   "pin1",
+   "1"
+  ],
+  "source_component_id": "source_component_12",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net0"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_28",
+  "name": "GND",
+  "pin_number": 2,
+  "port_hints": [
+   "GND",
+   "pin2",
+   "2"
+  ],
+  "source_component_id": "source_component_12",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "source_component",
+  "source_component_id": "source_component_12",
+  "ftype": "simple_chip",
+  "name": "J4",
+  "supplier_part_numbers": {},
+  "source_group_id": "source_group_0"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_29",
+  "name": "SIG",
+  "pin_number": 1,
+  "port_hints": [
+   "SIG",
+   "pin1",
+   "1"
+  ],
+  "source_component_id": "source_component_13",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net5"
+ },
+ {
+  "type": "source_port",
+  "source_port_id": "source_port_30",
+  "name": "GND",
+  "pin_number": 2,
+  "port_hints": [
+   "GND",
+   "pin2",
+   "2"
+  ],
+  "source_component_id": "source_component_13",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "source_component",
+  "source_component_id": "source_component_13",
+  "ftype": "simple_chip",
+  "name": "J3",
+  "supplier_part_numbers": {},
+  "source_group_id": "source_group_0"
+ },
+ {
+  "type": "source_net",
+  "source_net_id": "source_net_0",
+  "name": "GND",
+  "member_source_group_ids": [],
+  "is_ground": true,
+  "is_power": false,
+  "is_positive_voltage_source": false,
+  "subcircuit_id": "subcircuit_source_group_0",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "source_board",
+  "source_board_id": "source_board_0",
+  "source_group_id": "source_group_0"
+ },
+ {
+  "type": "source_refdes_convention_warning",
+  "source_refdes_convention_warning_id": "source_refdes_convention_warning_0",
+  "warning_type": "source_refdes_convention_warning",
+  "message": "The \"J\" prefix is being used with a <chip />, try using it with a <connector /> or <jumper />",
+  "source_component_id": "source_component_0",
+  "refdes": "J1",
+  "source_component_ftype": "simple_chip",
+  "expected_prefixes": [
+   "U",
+   "IC"
+  ],
+  "actual_prefix": "J"
+ },
+ {
+  "type": "source_refdes_convention_warning",
+  "source_refdes_convention_warning_id": "source_refdes_convention_warning_1",
+  "warning_type": "source_refdes_convention_warning",
+  "message": "The \"J\" prefix is being used with a <chip />, try using it with a <connector /> or <jumper />",
+  "source_component_id": "source_component_12",
+  "refdes": "J4",
+  "source_component_ftype": "simple_chip",
+  "expected_prefixes": [
+   "U",
+   "IC"
+  ],
+  "actual_prefix": "J"
+ },
+ {
+  "type": "source_refdes_convention_warning",
+  "source_refdes_convention_warning_id": "source_refdes_convention_warning_2",
+  "warning_type": "source_refdes_convention_warning",
+  "message": "The \"J\" prefix is being used with a <chip />, try using it with a <connector /> or <jumper />",
+  "source_component_id": "source_component_13",
+  "refdes": "J3",
+  "source_component_ftype": "simple_chip",
+  "expected_prefixes": [
+   "U",
+   "IC"
+  ],
+  "actual_prefix": "J"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_0",
+  "connected_source_port_ids": [
+   "source_port_27",
+   "source_port_6"
+  ],
+  "connected_source_net_ids": [],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "display_name": "J4.1 to C2.1",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net0"
+ },
+ {
+  "type": "source_unnamed_trace_warning",
+  "source_unnamed_trace_warning_id": "source_unnamed_trace_warning_0",
+  "message": "<trace#45(from:J4.1 to:C2.1) /> is missing a name. Add a name prop to make the trace easier to identify.",
+  "source_trace_id": "source_trace_0",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_unnamed_trace_warning"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_1",
+  "connected_source_port_ids": [
+   "source_port_6",
+   "source_port_3"
+  ],
+  "connected_source_net_ids": [],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "display_name": "C2.1 to U2.2",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net0"
+ },
+ {
+  "type": "source_unnamed_trace_warning",
+  "source_unnamed_trace_warning_id": "source_unnamed_trace_warning_1",
+  "message": "<trace#46(from:C2.1 to:U2.2) /> is missing a name. Add a name prop to make the trace easier to identify.",
+  "source_trace_id": "source_trace_1",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_unnamed_trace_warning"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_2",
+  "connected_source_port_ids": [
+   "source_port_4",
+   "source_port_8"
+  ],
+  "connected_source_net_ids": [],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "max_length": 1,
+  "display_name": "U2.4 to C3.1",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net1"
+ },
+ {
+  "type": "source_unnamed_trace_warning",
+  "source_unnamed_trace_warning_id": "source_unnamed_trace_warning_2",
+  "message": "<trace#47(from:U2.4 to:C3.1) /> is missing a name. Add a name prop to make the trace easier to identify.",
+  "source_trace_id": "source_trace_2",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_unnamed_trace_warning"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_3",
+  "connected_source_port_ids": [
+   "source_port_8",
+   "source_port_10"
+  ],
+  "connected_source_net_ids": [],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "max_length": 1,
+  "display_name": "C3.1 to IC1.1",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net1"
+ },
+ {
+  "type": "source_unnamed_trace_warning",
+  "source_unnamed_trace_warning_id": "source_unnamed_trace_warning_3",
+  "message": "<trace#48(from:C3.1 to:IC1.1) /> is missing a name. Add a name prop to make the trace easier to identify.",
+  "source_trace_id": "source_trace_3",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_unnamed_trace_warning"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_4",
+  "connected_source_port_ids": [
+   "source_port_11",
+   "source_port_14"
+  ],
+  "connected_source_net_ids": [],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "display_name": "IC1.2 to R4.pin2",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net2"
+ },
+ {
+  "type": "source_unnamed_trace_warning",
+  "source_unnamed_trace_warning_id": "source_unnamed_trace_warning_4",
+  "message": "<trace#49(from:IC1.2 to:R4.pin2) /> is missing a name. Add a name prop to make the trace easier to identify.",
+  "source_trace_id": "source_trace_4",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_unnamed_trace_warning"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_5",
+  "connected_source_port_ids": [
+   "source_port_14",
+   "source_port_16"
+  ],
+  "connected_source_net_ids": [],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "display_name": "R4.pin2 to R5.2",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net2"
+ },
+ {
+  "type": "source_unnamed_trace_warning",
+  "source_unnamed_trace_warning_id": "source_unnamed_trace_warning_5",
+  "message": "<trace#50(from:R4.pin2 to:R5.2) /> is missing a name. Add a name prop to make the trace easier to identify.",
+  "source_trace_id": "source_trace_5",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_unnamed_trace_warning"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_6",
+  "connected_source_port_ids": [
+   "source_port_13",
+   "source_port_12"
+  ],
+  "connected_source_net_ids": [],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "display_name": "R4.pin1 to IC1.3",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+ },
+ {
+  "type": "source_unnamed_trace_warning",
+  "source_unnamed_trace_warning_id": "source_unnamed_trace_warning_6",
+  "message": "<trace#51(from:R4.pin1 to:IC1.3) /> is missing a name. Add a name prop to make the trace easier to identify.",
+  "source_trace_id": "source_trace_6",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_unnamed_trace_warning"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_7",
+  "connected_source_port_ids": [
+   "source_port_12",
+   "source_port_17"
+  ],
+  "connected_source_net_ids": [],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "display_name": "IC1.3 to D1.anode",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+ },
+ {
+  "type": "source_unnamed_trace_warning",
+  "source_unnamed_trace_warning_id": "source_unnamed_trace_warning_7",
+  "message": "<trace#52(from:IC1.3 to:D1.anode) /> is missing a name. Add a name prop to make the trace easier to identify.",
+  "source_trace_id": "source_trace_7",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_unnamed_trace_warning"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_8",
+  "connected_source_port_ids": [
+   "source_port_20",
+   "source_port_18"
+  ],
+  "connected_source_net_ids": [],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "display_name": "C1.2 to D1.cathode",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net4"
+ },
+ {
+  "type": "source_unnamed_trace_warning",
+  "source_unnamed_trace_warning_id": "source_unnamed_trace_warning_8",
+  "message": "<trace#53(from:C1.2 to:D1.cathode) /> is missing a name. Add a name prop to make the trace easier to identify.",
+  "source_trace_id": "source_trace_8",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_unnamed_trace_warning"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_9",
+  "connected_source_port_ids": [
+   "source_port_18",
+   "source_port_0"
+  ],
+  "connected_source_net_ids": [],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "display_name": "D1.cathode to J1.1",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net4"
+ },
+ {
+  "type": "source_unnamed_trace_warning",
+  "source_unnamed_trace_warning_id": "source_unnamed_trace_warning_9",
+  "message": "<trace#54(from:D1.cathode to:J1.1) /> is missing a name. Add a name prop to make the trace easier to identify.",
+  "source_trace_id": "source_trace_9",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_unnamed_trace_warning"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_10",
+  "connected_source_port_ids": [
+   "source_port_0",
+   "source_port_15"
+  ],
+  "connected_source_net_ids": [],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "display_name": "J1.1 to R5.1",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net4"
+ },
+ {
+  "type": "source_unnamed_trace_warning",
+  "source_unnamed_trace_warning_id": "source_unnamed_trace_warning_10",
+  "message": "<trace#55(from:J1.1 to:R5.1) /> is missing a name. Add a name prop to make the trace easier to identify.",
+  "source_trace_id": "source_trace_10",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_unnamed_trace_warning"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_11",
+  "connected_source_port_ids": [
+   "source_port_29",
+   "source_port_19"
+  ],
+  "connected_source_net_ids": [],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "display_name": "J3.1 to C1.1",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net5"
+ },
+ {
+  "type": "source_unnamed_trace_warning",
+  "source_unnamed_trace_warning_id": "source_unnamed_trace_warning_11",
+  "message": "<trace#56(from:J3.1 to:C1.1) /> is missing a name. Add a name prop to make the trace easier to identify.",
+  "source_trace_id": "source_trace_11",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_unnamed_trace_warning"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_12",
+  "connected_source_port_ids": [
+   "source_port_19",
+   "source_port_21"
+  ],
+  "connected_source_net_ids": [],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "display_name": "C1.1 to R6.1",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net5"
+ },
+ {
+  "type": "source_unnamed_trace_warning",
+  "source_unnamed_trace_warning_id": "source_unnamed_trace_warning_12",
+  "message": "<trace#57(from:C1.1 to:R6.1) /> is missing a name. Add a name prop to make the trace easier to identify.",
+  "source_trace_id": "source_trace_12",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_unnamed_trace_warning"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_13",
+  "connected_source_port_ids": [
+   "source_port_21",
+   "source_port_26"
+  ],
+  "connected_source_net_ids": [],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "display_name": "R6.1 to D2.anode",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net5"
+ },
+ {
+  "type": "source_unnamed_trace_warning",
+  "source_unnamed_trace_warning_id": "source_unnamed_trace_warning_13",
+  "message": "<trace#58(from:R6.1 to:D2.anode) /> is missing a name. Add a name prop to make the trace easier to identify.",
+  "source_trace_id": "source_trace_13",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_unnamed_trace_warning"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_14",
+  "connected_source_port_ids": [
+   "source_port_25",
+   "source_port_23"
+  ],
+  "connected_source_net_ids": [],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "display_name": "D2.cathode to D3.cathode",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net6"
+ },
+ {
+  "type": "source_unnamed_trace_warning",
+  "source_unnamed_trace_warning_id": "source_unnamed_trace_warning_14",
+  "message": "<trace#59(from:D2.cathode to:D3.cathode) /> is missing a name. Add a name prop to make the trace easier to identify.",
+  "source_trace_id": "source_trace_14",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_unnamed_trace_warning"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_15",
+  "connected_source_port_ids": [
+   "source_port_28"
+  ],
+  "connected_source_net_ids": [
+   "source_net_0"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "display_name": "J4.2 to net.GND",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_16",
+  "connected_source_port_ids": [
+   "source_port_7"
+  ],
+  "connected_source_net_ids": [
+   "source_net_0"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "display_name": "C2.2 to net.GND",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_17",
+  "connected_source_port_ids": [
+   "source_port_2"
+  ],
+  "connected_source_net_ids": [
+   "source_net_0"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "display_name": "U2.1 to net.GND",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_18",
+  "connected_source_port_ids": [
+   "source_port_5"
+  ],
+  "connected_source_net_ids": [
+   "source_net_0"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "display_name": "U2.6 to net.GND",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_19",
+  "connected_source_port_ids": [
+   "source_port_9"
+  ],
+  "connected_source_net_ids": [
+   "source_net_0"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "max_length": 1,
+  "display_name": "C3.2 to net.GND",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_20",
+  "connected_source_port_ids": [
+   "source_port_24"
+  ],
+  "connected_source_net_ids": [
+   "source_net_0"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "display_name": "D3.anode to net.GND",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_21",
+  "connected_source_port_ids": [
+   "source_port_22"
+  ],
+  "connected_source_net_ids": [
+   "source_net_0"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "display_name": "R6.2 to net.GND",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_22",
+  "connected_source_port_ids": [
+   "source_port_1"
+  ],
+  "connected_source_net_ids": [
+   "source_net_0"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "display_name": "J1.2 to net.GND",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "source_trace",
+  "source_trace_id": "source_trace_23",
+  "connected_source_port_ids": [
+   "source_port_30"
+  ],
+  "connected_source_net_ids": [
+   "source_net_0"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "display_name": "J3.2 to net.GND",
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "source_no_power_pin_defined_warning",
+  "source_no_power_pin_defined_warning_id": "source_no_power_pin_defined_warning_0",
+  "warning_type": "source_no_power_pin_defined_warning",
+  "message": "J1 has no pin with requires_power=true",
+  "source_component_id": "source_component_0",
+  "source_port_ids": [
+   "source_port_0",
+   "source_port_1"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "source_no_ground_pin_defined_warning",
+  "source_no_ground_pin_defined_warning_id": "source_no_ground_pin_defined_warning_0",
+  "warning_type": "source_no_ground_pin_defined_warning",
+  "message": "J1 has no pin with requires_ground=true",
+  "source_component_id": "source_component_0",
+  "source_port_ids": [
+   "source_port_0",
+   "source_port_1"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "source_component_pins_underspecified_warning",
+  "source_component_pins_underspecified_warning_id": "source_component_pins_underspecified_warning_0",
+  "source_component_id": "source_component_0",
+  "source_port_ids": [
+   "source_port_0",
+   "source_port_1"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_component_pins_underspecified_warning",
+  "message": "All pins on J1 are underspecified (no pinAttributes set)"
+ },
+ {
+  "type": "source_no_power_pin_defined_warning",
+  "source_no_power_pin_defined_warning_id": "source_no_power_pin_defined_warning_1",
+  "warning_type": "source_no_power_pin_defined_warning",
+  "message": "U2 has no pin with requires_power=true",
+  "source_component_id": "source_component_1",
+  "source_port_ids": [
+   "source_port_2",
+   "source_port_3",
+   "source_port_4",
+   "source_port_5"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "source_no_ground_pin_defined_warning",
+  "source_no_ground_pin_defined_warning_id": "source_no_ground_pin_defined_warning_1",
+  "warning_type": "source_no_ground_pin_defined_warning",
+  "message": "U2 has no pin with requires_ground=true",
+  "source_component_id": "source_component_1",
+  "source_port_ids": [
+   "source_port_2",
+   "source_port_3",
+   "source_port_4",
+   "source_port_5"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "source_component_pins_underspecified_warning",
+  "source_component_pins_underspecified_warning_id": "source_component_pins_underspecified_warning_1",
+  "source_component_id": "source_component_1",
+  "source_port_ids": [
+   "source_port_2",
+   "source_port_3",
+   "source_port_4",
+   "source_port_5"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_component_pins_underspecified_warning",
+  "message": "All pins on U2 are underspecified (no pinAttributes set)"
+ },
+ {
+  "type": "source_no_power_pin_defined_warning",
+  "source_no_power_pin_defined_warning_id": "source_no_power_pin_defined_warning_2",
+  "warning_type": "source_no_power_pin_defined_warning",
+  "message": "IC1 has no pin with requires_power=true",
+  "source_component_id": "source_component_4",
+  "source_port_ids": [
+   "source_port_10",
+   "source_port_11",
+   "source_port_12"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "source_no_ground_pin_defined_warning",
+  "source_no_ground_pin_defined_warning_id": "source_no_ground_pin_defined_warning_2",
+  "warning_type": "source_no_ground_pin_defined_warning",
+  "message": "IC1 has no pin with requires_ground=true",
+  "source_component_id": "source_component_4",
+  "source_port_ids": [
+   "source_port_10",
+   "source_port_11",
+   "source_port_12"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "source_component_pins_underspecified_warning",
+  "source_component_pins_underspecified_warning_id": "source_component_pins_underspecified_warning_2",
+  "source_component_id": "source_component_4",
+  "source_port_ids": [
+   "source_port_10",
+   "source_port_11",
+   "source_port_12"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_component_pins_underspecified_warning",
+  "message": "All pins on IC1 are underspecified (no pinAttributes set)"
+ },
+ {
+  "type": "source_no_power_pin_defined_warning",
+  "source_no_power_pin_defined_warning_id": "source_no_power_pin_defined_warning_3",
+  "warning_type": "source_no_power_pin_defined_warning",
+  "message": "J4 has no pin with requires_power=true",
+  "source_component_id": "source_component_12",
+  "source_port_ids": [
+   "source_port_27",
+   "source_port_28"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "source_no_ground_pin_defined_warning",
+  "source_no_ground_pin_defined_warning_id": "source_no_ground_pin_defined_warning_3",
+  "warning_type": "source_no_ground_pin_defined_warning",
+  "message": "J4 has no pin with requires_ground=true",
+  "source_component_id": "source_component_12",
+  "source_port_ids": [
+   "source_port_27",
+   "source_port_28"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "source_component_pins_underspecified_warning",
+  "source_component_pins_underspecified_warning_id": "source_component_pins_underspecified_warning_3",
+  "source_component_id": "source_component_12",
+  "source_port_ids": [
+   "source_port_27",
+   "source_port_28"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_component_pins_underspecified_warning",
+  "message": "All pins on J4 are underspecified (no pinAttributes set)"
+ },
+ {
+  "type": "source_no_power_pin_defined_warning",
+  "source_no_power_pin_defined_warning_id": "source_no_power_pin_defined_warning_4",
+  "warning_type": "source_no_power_pin_defined_warning",
+  "message": "J3 has no pin with requires_power=true",
+  "source_component_id": "source_component_13",
+  "source_port_ids": [
+   "source_port_29",
+   "source_port_30"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "source_no_ground_pin_defined_warning",
+  "source_no_ground_pin_defined_warning_id": "source_no_ground_pin_defined_warning_4",
+  "warning_type": "source_no_ground_pin_defined_warning",
+  "message": "J3 has no pin with requires_ground=true",
+  "source_component_id": "source_component_13",
+  "source_port_ids": [
+   "source_port_29",
+   "source_port_30"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "source_component_pins_underspecified_warning",
+  "source_component_pins_underspecified_warning_id": "source_component_pins_underspecified_warning_4",
+  "source_component_id": "source_component_13",
+  "source_port_ids": [
+   "source_port_29",
+   "source_port_30"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_component_pins_underspecified_warning",
+  "message": "All pins on J3 are underspecified (no pinAttributes set)"
+ },
+ {
+  "type": "schematic_component",
+  "schematic_component_id": "schematic_component_0",
+  "center": {
+   "x": 0.5,
+   "y": -6.8
+  },
+  "rotation": 0,
+  "size": {
+   "width": 1.4000000000000001,
+   "height": 0.4
+  },
+  "port_arrangement": {
+   "left_side": {
+    "pins": [
+     2
+    ],
+    "direction": "top-to-bottom"
+   },
+   "top_side": {
+    "pins": [
+     1
+    ],
+    "direction": "left-to-right"
+   }
+  },
+  "pin_spacing": 0.2,
+  "port_labels": {
+   "pin1": "MIC",
+   "pin2": "GND"
+  },
+  "source_component_id": "source_component_0",
+  "schematic_group_id": "schematic_group_0"
+ },
+ {
+  "type": "schematic_text",
+  "schematic_text_id": "schematic_text_0",
+  "text": "",
+  "schematic_component_id": "schematic_component_0",
+  "anchor": "left",
+  "rotation": 0,
+  "position": {
+   "x": 1.3000000000000003,
+   "y": -6.25
+  },
+  "color": "#006464",
+  "font_size": 0.18
+ },
+ {
+  "type": "schematic_text",
+  "schematic_text_id": "schematic_text_1",
+  "text": "J1",
+  "schematic_component_id": "schematic_component_0",
+  "anchor": "left",
+  "rotation": 0,
+  "position": {
+   "x": 1.3000000000000003,
+   "y": -6.05
+  },
+  "color": "#006464",
+  "font_size": 0.18
+ },
+ {
+  "type": "schematic_component",
+  "schematic_component_id": "schematic_component_1",
+  "center": {
+   "x": 0.5,
+   "y": 4.5
+  },
+  "rotation": 0,
+  "size": {
+   "width": 2,
+   "height": 0.6000000000000001
+  },
+  "port_arrangement": {
+   "left_side": {
+    "pins": [
+     2,
+     1
+    ],
+    "direction": "top-to-bottom"
+   },
+   "bottom_side": {
+    "pins": [
+     4,
+     6
+    ],
+    "direction": "left-to-right"
+   }
+  },
+  "pin_spacing": 0.2,
+  "port_labels": {
+   "pin1": "minusVin",
+   "pin2": "plusVin",
+   "pin4": "plusVout",
+   "pin6": "minusVout"
+  },
+  "source_component_id": "source_component_1",
+  "schematic_group_id": "schematic_group_0"
+ },
+ {
+  "type": "schematic_text",
+  "schematic_text_id": "schematic_text_2",
+  "text": "",
+  "schematic_component_id": "schematic_component_1",
+  "anchor": "left",
+  "rotation": 0,
+  "position": {
+   "x": -0.5,
+   "y": 5.1499999999999995
+  },
+  "color": "#006464",
+  "font_size": 0.18
+ },
+ {
+  "type": "schematic_text",
+  "schematic_text_id": "schematic_text_3",
+  "text": "U2",
+  "schematic_component_id": "schematic_component_1",
+  "anchor": "left",
+  "rotation": 0,
+  "position": {
+   "x": -0.5,
+   "y": 5.35
+  },
+  "color": "#006464",
+  "font_size": 0.18
+ },
+ {
+  "type": "schematic_component",
+  "schematic_component_id": "schematic_component_2",
+  "center": {
+   "x": -3.5,
+   "y": 4.5
+  },
+  "size": {
+   "width": 0.9,
+   "height": 0.6
+  },
+  "source_component_id": "source_component_2",
+  "is_box_with_pins": true,
+  "symbol_name": "capacitor_up",
+  "symbol_display_value": "100uF",
+  "schematic_group_id": "schematic_group_0"
+ },
+ {
+  "type": "schematic_component",
+  "schematic_component_id": "schematic_component_3",
+  "center": {
+   "x": -2.5,
+   "y": 2.2
+  },
+  "size": {
+   "width": 0.6,
+   "height": 0.65
+  },
+  "source_component_id": "source_component_3",
+  "is_box_with_pins": true,
+  "symbol_name": "capacitor_right",
+  "symbol_display_value": "100uF",
+  "schematic_group_id": "schematic_group_0"
+ },
+ {
+  "type": "schematic_component",
+  "schematic_component_id": "schematic_component_4",
+  "center": {
+   "x": 0.5,
+   "y": 0
+  },
+  "rotation": 0,
+  "size": {
+   "width": 1.7000000000000002,
+   "height": 1.6300000000000001
+  },
+  "port_arrangement": {
+   "right_side": {
+    "pins": [
+     2
+    ],
+    "direction": "top-to-bottom"
+   },
+   "top_side": {
+    "pins": [
+     1
+    ],
+    "direction": "left-to-right"
+   },
+   "bottom_side": {
+    "pins": [
+     3
+    ],
+    "direction": "left-to-right"
+   }
+  },
+  "pin_spacing": 0.2,
+  "port_labels": {
+   "pin1": "Vplus",
+   "pin2": "R",
+   "pin3": "Vminus"
+  },
+  "source_component_id": "source_component_4",
+  "schematic_group_id": "schematic_group_0"
+ },
+ {
+  "type": "schematic_text",
+  "schematic_text_id": "schematic_text_4",
+  "text": "",
+  "schematic_component_id": "schematic_component_4",
+  "anchor": "left",
+  "rotation": 0,
+  "position": {
+   "x": 1.4500000000000002,
+   "y": 1.165
+  },
+  "color": "#006464",
+  "font_size": 0.18
+ },
+ {
+  "type": "schematic_text",
+  "schematic_text_id": "schematic_text_5",
+  "text": "IC1",
+  "schematic_component_id": "schematic_component_4",
+  "anchor": "left",
+  "rotation": 0,
+  "position": {
+   "x": 1.4500000000000002,
+   "y": 1.3650000000000002
+  },
+  "color": "#006464",
+  "font_size": 0.18
+ },
+ {
+  "type": "schematic_component",
+  "schematic_component_id": "schematic_component_5",
+  "center": {
+   "x": 3.8,
+   "y": 0
+  },
+  "size": {
+   "width": 0.7,
+   "height": 1.06
+  },
+  "source_component_id": "source_component_5",
+  "is_box_with_pins": true,
+  "symbol_name": "potentiometer2_up",
+  "symbol_display_value": "50Ω",
+  "schematic_group_id": "schematic_group_0"
+ },
+ {
+  "type": "schematic_component",
+  "schematic_component_id": "schematic_component_6",
+  "center": {
+   "x": 6.5,
+   "y": 0
+  },
+  "size": {
+   "width": 0.9,
+   "height": 0.6
+  },
+  "source_component_id": "source_component_6",
+  "is_box_with_pins": true,
+  "symbol_name": "boxresistor_up",
+  "symbol_display_value": "332Ω",
+  "schematic_group_id": "schematic_group_0"
+ },
+ {
+  "type": "schematic_component",
+  "schematic_component_id": "schematic_component_7",
+  "center": {
+   "x": 0.5,
+   "y": -3.2
+  },
+  "size": {
+   "width": 0.54,
+   "height": 1.04
+  },
+  "source_component_id": "source_component_7",
+  "is_box_with_pins": true,
+  "symbol_name": "diode_down",
+  "schematic_group_id": "schematic_group_0"
+ },
+ {
+  "type": "schematic_component",
+  "schematic_component_id": "schematic_component_8",
+  "center": {
+   "x": -2.5,
+   "y": -5
+  },
+  "size": {
+   "width": 0.6,
+   "height": 0.65
+  },
+  "source_component_id": "source_component_8",
+  "is_box_with_pins": true,
+  "symbol_name": "capacitor_right",
+  "symbol_display_value": "1uF",
+  "schematic_group_id": "schematic_group_0"
+ },
+ {
+  "type": "schematic_component",
+  "schematic_component_id": "schematic_component_9",
+  "center": {
+   "x": -8,
+   "y": -2.5
+  },
+  "size": {
+   "width": 0.9,
+   "height": 0.6
+  },
+  "source_component_id": "source_component_9",
+  "is_box_with_pins": true,
+  "symbol_name": "boxresistor_up",
+  "symbol_display_value": "10kΩ",
+  "schematic_group_id": "schematic_group_0"
+ },
+ {
+  "type": "schematic_component",
+  "schematic_component_id": "schematic_component_10",
+  "center": {
+   "x": -5,
+   "y": 0.2
+  },
+  "size": {
+   "width": 0.3282554000000004,
+   "height": 1.0402490999999998
+  },
+  "source_component_id": "source_component_10",
+  "is_box_with_pins": true,
+  "symbol_name": "zener_diode_down",
+  "schematic_group_id": "schematic_group_0"
+ },
+ {
+  "type": "schematic_component",
+  "schematic_component_id": "schematic_component_11",
+  "center": {
+   "x": -5.5,
+   "y": -2.5
+  },
+  "size": {
+   "width": 1.0402490999999998,
+   "height": 0.48
+  },
+  "source_component_id": "source_component_11",
+  "is_box_with_pins": true,
+  "symbol_name": "zener_diode_right",
+  "schematic_group_id": "schematic_group_0"
+ },
+ {
+  "type": "schematic_component",
+  "schematic_component_id": "schematic_component_12",
+  "center": {
+   "x": -6.5,
+   "y": 5
+  },
+  "rotation": 0,
+  "size": {
+   "width": 1.7000000000000002,
+   "height": 0.6000000000000001
+  },
+  "port_arrangement": {
+   "right_side": {
+    "pins": [
+     1,
+     2
+    ],
+    "direction": "top-to-bottom"
+   }
+  },
+  "pin_spacing": 0.2,
+  "port_labels": {
+   "pin1": "plus5V",
+   "pin2": "GND"
+  },
+  "source_component_id": "source_component_12",
+  "schematic_group_id": "schematic_group_0"
+ },
+ {
+  "type": "schematic_text",
+  "schematic_text_id": "schematic_text_6",
+  "text": "",
+  "schematic_component_id": "schematic_component_12",
+  "anchor": "left",
+  "rotation": 0,
+  "position": {
+   "x": -7.35,
+   "y": 4.57
+  },
+  "color": "#006464",
+  "font_size": 0.18
+ },
+ {
+  "type": "schematic_text",
+  "schematic_text_id": "schematic_text_7",
+  "text": "J4",
+  "schematic_component_id": "schematic_component_12",
+  "anchor": "left",
+  "rotation": 0,
+  "position": {
+   "x": -7.35,
+   "y": 5.43
+  },
+  "color": "#006464",
+  "font_size": 0.18
+ },
+ {
+  "type": "schematic_component",
+  "schematic_component_id": "schematic_component_13",
+  "center": {
+   "x": -8,
+   "y": -5
+  },
+  "rotation": 0,
+  "size": {
+   "width": 1.4000000000000001,
+   "height": 0.6000000000000001
+  },
+  "port_arrangement": {
+   "right_side": {
+    "pins": [
+     1,
+     2
+    ],
+    "direction": "top-to-bottom"
+   }
+  },
+  "pin_spacing": 0.2,
+  "port_labels": {
+   "pin1": "SIG",
+   "pin2": "GND"
+  },
+  "source_component_id": "source_component_13",
+  "schematic_group_id": "schematic_group_0"
+ },
+ {
+  "type": "schematic_text",
+  "schematic_text_id": "schematic_text_8",
+  "text": "",
+  "schematic_component_id": "schematic_component_13",
+  "anchor": "left",
+  "rotation": 0,
+  "position": {
+   "x": -8.7,
+   "y": -5.43
+  },
+  "color": "#006464",
+  "font_size": 0.18
+ },
+ {
+  "type": "schematic_text",
+  "schematic_text_id": "schematic_text_9",
+  "text": "J3",
+  "schematic_component_id": "schematic_component_13",
+  "anchor": "left",
+  "rotation": 0,
+  "position": {
+   "x": -8.7,
+   "y": -4.57
+  },
+  "color": "#006464",
+  "font_size": 0.18
+ },
+ {
+  "type": "schematic_group",
+  "schematic_group_id": "schematic_group_0",
+  "is_subcircuit": true,
+  "subcircuit_id": "subcircuit_source_group_0",
+  "name": "unnamed_board1",
+  "center": {
+   "x": 0,
+   "y": 0
+  },
+  "width": 0,
+  "height": 0,
+  "schematic_component_ids": [],
+  "source_group_id": "source_group_0",
+  "show_as_schematic_box": false
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_0",
+  "schematic_component_id": "schematic_component_0",
+  "center": {
+   "x": 0.5,
+   "y": -6.199999999999999
+  },
+  "source_port_id": "source_port_0",
+  "facing_direction": "up",
+  "distance_from_component_edge": 0.4,
+  "side_of_component": "top",
+  "pin_number": 1,
+  "true_ccw_index": 0,
+  "display_pin_label": "MIC",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_1",
+  "schematic_component_id": "schematic_component_0",
+  "center": {
+   "x": -0.6000000000000001,
+   "y": -6.8
+  },
+  "source_port_id": "source_port_1",
+  "facing_direction": "left",
+  "distance_from_component_edge": 0.4,
+  "side_of_component": "left",
+  "pin_number": 2,
+  "true_ccw_index": 1,
+  "display_pin_label": "GND",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_2",
+  "schematic_component_id": "schematic_component_1",
+  "center": {
+   "x": -0.8999999999999999,
+   "y": 4.4
+  },
+  "source_port_id": "source_port_2",
+  "facing_direction": "left",
+  "distance_from_component_edge": 0.4,
+  "side_of_component": "left",
+  "pin_number": 1,
+  "true_ccw_index": 0,
+  "display_pin_label": "minusVin",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_3",
+  "schematic_component_id": "schematic_component_1",
+  "center": {
+   "x": -0.8999999999999999,
+   "y": 4.6
+  },
+  "source_port_id": "source_port_3",
+  "facing_direction": "left",
+  "distance_from_component_edge": 0.4,
+  "side_of_component": "left",
+  "pin_number": 2,
+  "true_ccw_index": 1,
+  "display_pin_label": "plusVin",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_4",
+  "schematic_component_id": "schematic_component_1",
+  "center": {
+   "x": 0.4,
+   "y": 3.8
+  },
+  "source_port_id": "source_port_4",
+  "facing_direction": "down",
+  "distance_from_component_edge": 0.4,
+  "side_of_component": "bottom",
+  "pin_number": 4,
+  "true_ccw_index": 3,
+  "display_pin_label": "plusVout",
+  "is_connected": false
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_5",
+  "schematic_component_id": "schematic_component_1",
+  "center": {
+   "x": 0.6,
+   "y": 3.8
+  },
+  "source_port_id": "source_port_5",
+  "facing_direction": "down",
+  "distance_from_component_edge": 0.4,
+  "side_of_component": "bottom",
+  "pin_number": 6,
+  "true_ccw_index": 5,
+  "display_pin_label": "minusVout",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_6",
+  "schematic_component_id": "schematic_component_2",
+  "center": {
+   "x": -3.5,
+   "y": 4.2
+  },
+  "source_port_id": "source_port_6",
+  "facing_direction": "down",
+  "distance_from_component_edge": 0.4,
+  "pin_number": 1,
+  "is_connected": false
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_7",
+  "schematic_component_id": "schematic_component_2",
+  "center": {
+   "x": -3.5,
+   "y": 4.8
+  },
+  "source_port_id": "source_port_7",
+  "facing_direction": "up",
+  "distance_from_component_edge": 0.4,
+  "pin_number": 2,
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_8",
+  "schematic_component_id": "schematic_component_3",
+  "center": {
+   "x": -2.8,
+   "y": 2.2
+  },
+  "source_port_id": "source_port_8",
+  "facing_direction": "left",
+  "distance_from_component_edge": 0.4,
+  "pin_number": 1,
+  "display_pin_label": "pos",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_9",
+  "schematic_component_id": "schematic_component_3",
+  "center": {
+   "x": -2.2,
+   "y": 2.2
+  },
+  "source_port_id": "source_port_9",
+  "facing_direction": "right",
+  "distance_from_component_edge": 0.4,
+  "pin_number": 2,
+  "display_pin_label": "neg",
+  "is_connected": false
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_10",
+  "schematic_component_id": "schematic_component_4",
+  "center": {
+   "x": 0.5,
+   "y": 1.215
+  },
+  "source_port_id": "source_port_10",
+  "facing_direction": "up",
+  "distance_from_component_edge": 0.4,
+  "side_of_component": "top",
+  "pin_number": 1,
+  "true_ccw_index": 0,
+  "display_pin_label": "Vplus",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_11",
+  "schematic_component_id": "schematic_component_4",
+  "center": {
+   "x": 1.75,
+   "y": 0
+  },
+  "source_port_id": "source_port_11",
+  "facing_direction": "right",
+  "distance_from_component_edge": 0.4,
+  "side_of_component": "right",
+  "pin_number": 2,
+  "true_ccw_index": 1,
+  "display_pin_label": "R",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_12",
+  "schematic_component_id": "schematic_component_4",
+  "center": {
+   "x": 0.5,
+   "y": -1.215
+  },
+  "source_port_id": "source_port_12",
+  "facing_direction": "down",
+  "distance_from_component_edge": 0.4,
+  "side_of_component": "bottom",
+  "pin_number": 3,
+  "true_ccw_index": 2,
+  "display_pin_label": "Vminus",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_13",
+  "schematic_component_id": "schematic_component_5",
+  "center": {
+   "x": 3.8,
+   "y": -0.53
+  },
+  "source_port_id": "source_port_13",
+  "facing_direction": "down",
+  "distance_from_component_edge": 0.4,
+  "pin_number": 1,
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_14",
+  "schematic_component_id": "schematic_component_5",
+  "center": {
+   "x": 3.8,
+   "y": 0.53
+  },
+  "source_port_id": "source_port_14",
+  "facing_direction": "up",
+  "distance_from_component_edge": 0.4,
+  "pin_number": 2,
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_15",
+  "schematic_component_id": "schematic_component_6",
+  "center": {
+   "x": 6.5,
+   "y": -0.3
+  },
+  "source_port_id": "source_port_15",
+  "facing_direction": "down",
+  "distance_from_component_edge": 0.4,
+  "pin_number": 1,
+  "display_pin_label": "anode",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_16",
+  "schematic_component_id": "schematic_component_6",
+  "center": {
+   "x": 6.5,
+   "y": 0.3
+  },
+  "source_port_id": "source_port_16",
+  "facing_direction": "up",
+  "distance_from_component_edge": 0.4,
+  "pin_number": 2,
+  "display_pin_label": "cathode",
+  "is_connected": false
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_17",
+  "schematic_component_id": "schematic_component_7",
+  "center": {
+   "x": 0.49999999999999994,
+   "y": -2.68
+  },
+  "source_port_id": "source_port_17",
+  "facing_direction": "up",
+  "distance_from_component_edge": 0.4,
+  "pin_number": 1,
+  "display_pin_label": "anode",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_18",
+  "schematic_component_id": "schematic_component_7",
+  "center": {
+   "x": 0.5,
+   "y": -3.72
+  },
+  "source_port_id": "source_port_18",
+  "facing_direction": "down",
+  "distance_from_component_edge": 0.4,
+  "pin_number": 2,
+  "display_pin_label": "cathode",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_19",
+  "schematic_component_id": "schematic_component_8",
+  "center": {
+   "x": -2.8,
+   "y": -5
+  },
+  "source_port_id": "source_port_19",
+  "facing_direction": "left",
+  "distance_from_component_edge": 0.4,
+  "pin_number": 1,
+  "display_pin_label": "pos",
+  "is_connected": false
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_20",
+  "schematic_component_id": "schematic_component_8",
+  "center": {
+   "x": -2.2,
+   "y": -5
+  },
+  "source_port_id": "source_port_20",
+  "facing_direction": "right",
+  "distance_from_component_edge": 0.4,
+  "pin_number": 2,
+  "display_pin_label": "neg",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_21",
+  "schematic_component_id": "schematic_component_9",
+  "center": {
+   "x": -8,
+   "y": -2.8
+  },
+  "source_port_id": "source_port_21",
+  "facing_direction": "down",
+  "distance_from_component_edge": 0.4,
+  "pin_number": 1,
+  "display_pin_label": "anode",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_22",
+  "schematic_component_id": "schematic_component_9",
+  "center": {
+   "x": -8,
+   "y": -2.2
+  },
+  "source_port_id": "source_port_22",
+  "facing_direction": "up",
+  "distance_from_component_edge": 0.4,
+  "pin_number": 2,
+  "display_pin_label": "cathode",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_23",
+  "schematic_component_id": "schematic_component_10",
+  "center": {
+   "x": -5.0005123000000005,
+   "y": -0.31914709999999996
+  },
+  "source_port_id": "source_port_23",
+  "facing_direction": "down",
+  "distance_from_component_edge": 0.4,
+  "pin_number": 1,
+  "display_pin_label": "cathode",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_24",
+  "schematic_component_id": "schematic_component_10",
+  "center": {
+   "x": -4.9994876999999995,
+   "y": 0.7191471
+  },
+  "source_port_id": "source_port_24",
+  "facing_direction": "up",
+  "distance_from_component_edge": 0.4,
+  "pin_number": 2,
+  "display_pin_label": "anode",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_25",
+  "schematic_component_id": "schematic_component_11",
+  "center": {
+   "x": -4.9808529,
+   "y": -2.5005123000000005
+  },
+  "source_port_id": "source_port_25",
+  "facing_direction": "right",
+  "distance_from_component_edge": 0.4,
+  "pin_number": 1,
+  "display_pin_label": "cathode",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_26",
+  "schematic_component_id": "schematic_component_11",
+  "center": {
+   "x": -6.0191471,
+   "y": -2.4994876999999995
+  },
+  "source_port_id": "source_port_26",
+  "facing_direction": "left",
+  "distance_from_component_edge": 0.4,
+  "pin_number": 2,
+  "display_pin_label": "anode",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_27",
+  "schematic_component_id": "schematic_component_12",
+  "center": {
+   "x": -5.25,
+   "y": 5.1
+  },
+  "source_port_id": "source_port_27",
+  "facing_direction": "right",
+  "distance_from_component_edge": 0.4,
+  "side_of_component": "right",
+  "pin_number": 1,
+  "true_ccw_index": 0,
+  "display_pin_label": "plus5V",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_28",
+  "schematic_component_id": "schematic_component_12",
+  "center": {
+   "x": -5.25,
+   "y": 4.9
+  },
+  "source_port_id": "source_port_28",
+  "facing_direction": "right",
+  "distance_from_component_edge": 0.4,
+  "side_of_component": "right",
+  "pin_number": 2,
+  "true_ccw_index": 1,
+  "display_pin_label": "GND",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_29",
+  "schematic_component_id": "schematic_component_13",
+  "center": {
+   "x": -6.9,
+   "y": -4.9
+  },
+  "source_port_id": "source_port_29",
+  "facing_direction": "right",
+  "distance_from_component_edge": 0.4,
+  "side_of_component": "right",
+  "pin_number": 1,
+  "true_ccw_index": 0,
+  "display_pin_label": "SIG",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_port",
+  "schematic_port_id": "schematic_port_30",
+  "schematic_component_id": "schematic_component_13",
+  "center": {
+   "x": -6.9,
+   "y": -5.1
+  },
+  "source_port_id": "source_port_30",
+  "facing_direction": "right",
+  "distance_from_component_edge": 0.4,
+  "side_of_component": "right",
+  "pin_number": 2,
+  "true_ccw_index": 1,
+  "display_pin_label": "GND",
+  "is_connected": true
+ },
+ {
+  "type": "schematic_trace",
+  "schematic_trace_id": "schematic_trace_0",
+  "source_trace_id": "schematic_port_17-schematic_port_12",
+  "edges": [
+   {
+    "from": {
+     "x": 0.49999999999999994,
+     "y": -1.215
+    },
+    "to": {
+     "x": 0.49999999999999994,
+     "y": -2.68
+    }
+   }
+  ],
+  "junctions": [
+   {
+    "x": 0.5,
+    "y": -1.415
+   }
+  ],
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+ },
+ {
+  "type": "schematic_trace",
+  "schematic_trace_id": "schematic_trace_1",
+  "source_trace_id": "schematic_port_26-schematic_port_21",
+  "edges": [
+   {
+    "from": {
+     "x": -6.460062275,
+     "y": -3
+    },
+    "to": {
+     "x": -8,
+     "y": -3
+    }
+   },
+   {
+    "from": {
+     "x": -8,
+     "y": -3
+    },
+    "to": {
+     "x": -8,
+     "y": -2.8
+    }
+   }
+  ],
+  "junctions": [
+   {
+    "x": -6.460062275,
+    "y": -3
+   }
+  ],
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net5"
+ },
+ {
+  "type": "schematic_trace",
+  "schematic_trace_id": "schematic_trace_2",
+  "source_trace_id": "schematic_port_25-schematic_port_23",
+  "edges": [
+   {
+    "from": {
+     "x": -4.9808529,
+     "y": -2.5005123000000005
+    },
+    "to": {
+     "x": -4.97987545,
+     "y": -2.5005123000000005
+    }
+   },
+   {
+    "from": {
+     "x": -4.97987545,
+     "y": -2.5005123000000005
+    },
+    "to": {
+     "x": -4.77987545,
+     "y": -2.5005123000000005
+    }
+   },
+   {
+    "from": {
+     "x": -4.77987545,
+     "y": -2.5005123000000005
+    },
+    "to": {
+     "x": -4.77987545,
+     "y": -1.410318425
+    }
+   },
+   {
+    "from": {
+     "x": -4.77987545,
+     "y": -1.410318425
+    },
+    "to": {
+     "x": -5.0005123000000005,
+     "y": -1.410318425
+    }
+   },
+   {
+    "from": {
+     "x": -5.0005123000000005,
+     "y": -1.410318425
+    },
+    "to": {
+     "x": -5.0005123000000005,
+     "y": -0.32012454999999984
+    }
+   },
+   {
+    "from": {
+     "x": -5.0005123000000005,
+     "y": -0.32012454999999984
+    },
+    "to": {
+     "x": -5.0005123000000005,
+     "y": -0.31914709999999996
+    }
+   }
+  ],
+  "junctions": [],
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net6"
+ },
+ {
+  "type": "schematic_trace",
+  "schematic_trace_id": "schematic_trace_3",
+  "source_trace_id": "schematic_port_7-schematic_port_28",
+  "edges": [
+   {
+    "from": {
+     "x": -3.5,
+     "y": 4.8
+    },
+    "to": {
+     "x": -3.5,
+     "y": 4.88
+    }
+   },
+   {
+    "from": {
+     "x": -3.5,
+     "y": 4.88
+    },
+    "to": {
+     "x": -3.5,
+     "y": 4.9
+    }
+   },
+   {
+    "from": {
+     "x": -3.5,
+     "y": 4.9
+    },
+    "to": {
+     "x": -5.25,
+     "y": 4.9
+    }
+   }
+  ],
+  "junctions": [],
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "schematic_trace",
+  "schematic_trace_id": "schematic_trace_4",
+  "source_trace_id": "schematic_port_27-schematic_port_3",
+  "edges": [
+   {
+    "from": {
+     "x": -5.25,
+     "y": 5.1
+    },
+    "to": {
+     "x": -1.0999999999999999,
+     "y": 5.1
+    }
+   },
+   {
+    "from": {
+     "x": -1.0999999999999999,
+     "y": 5.1
+    },
+    "to": {
+     "x": -1.0999999999999999,
+     "y": 4.6
+    }
+   },
+   {
+    "from": {
+     "x": -1.0999999999999999,
+     "y": 4.6
+    },
+    "to": {
+     "x": -0.8999999999999999,
+     "y": 4.6
+    }
+   }
+  ],
+  "junctions": [],
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net0"
+ },
+ {
+  "type": "schematic_trace",
+  "schematic_trace_id": "schematic_trace_5",
+  "source_trace_id": "schematic_port_8-schematic_port_10",
+  "edges": [
+   {
+    "from": {
+     "x": -2.8,
+     "y": 2.2
+    },
+    "to": {
+     "x": -3,
+     "y": 2.2
+    }
+   },
+   {
+    "from": {
+     "x": -3,
+     "y": 2.2
+    },
+    "to": {
+     "x": -3,
+     "y": 1.7075
+    }
+   },
+   {
+    "from": {
+     "x": -3,
+     "y": 1.7075
+    },
+    "to": {
+     "x": 0.5,
+     "y": 1.7075
+    }
+   },
+   {
+    "from": {
+     "x": 0.5,
+     "y": 1.7075
+    },
+    "to": {
+     "x": 0.5,
+     "y": 1.215
+    }
+   }
+  ],
+  "junctions": [],
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net1"
+ },
+ {
+  "type": "schematic_trace",
+  "schematic_trace_id": "schematic_trace_6",
+  "source_trace_id": "schematic_port_11-schematic_port_14",
+  "edges": [
+   {
+    "from": {
+     "x": 1.75,
+     "y": 0
+    },
+    "to": {
+     "x": 2.775,
+     "y": 0
+    }
+   },
+   {
+    "from": {
+     "x": 2.775,
+     "y": 0
+    },
+    "to": {
+     "x": 2.775,
+     "y": 0.73
+    }
+   },
+   {
+    "from": {
+     "x": 2.775,
+     "y": 0.73
+    },
+    "to": {
+     "x": 3.8,
+     "y": 0.73
+    }
+   },
+   {
+    "from": {
+     "x": 3.8,
+     "y": 0.73
+    },
+    "to": {
+     "x": 3.8,
+     "y": 0.53
+    }
+   }
+  ],
+  "junctions": [],
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net2"
+ },
+ {
+  "type": "schematic_trace",
+  "schematic_trace_id": "schematic_trace_7",
+  "source_trace_id": "schematic_port_13-schematic_port_12",
+  "edges": [
+   {
+    "from": {
+     "x": 3.8,
+     "y": -0.53
+    },
+    "to": {
+     "x": 3.8,
+     "y": -1.415
+    }
+   },
+   {
+    "from": {
+     "x": 3.8,
+     "y": -1.415
+    },
+    "to": {
+     "x": 0.5,
+     "y": -1.415
+    }
+   }
+  ],
+  "junctions": [
+   {
+    "x": 0.5,
+    "y": -1.415
+   }
+  ],
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+ },
+ {
+  "type": "schematic_trace",
+  "schematic_trace_id": "schematic_trace_8",
+  "source_trace_id": "schematic_port_20-schematic_port_0",
+  "edges": [
+   {
+    "from": {
+     "x": -2.2,
+     "y": -5
+    },
+    "to": {
+     "x": 0.5,
+     "y": -5
+    }
+   },
+   {
+    "from": {
+     "x": 0.5,
+     "y": -5
+    },
+    "to": {
+     "x": 0.5,
+     "y": -6.199999999999999
+    }
+   }
+  ],
+  "junctions": [],
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net4"
+ },
+ {
+  "type": "schematic_trace",
+  "schematic_trace_id": "schematic_trace_9",
+  "source_trace_id": "schematic_port_18-schematic_port_15",
+  "edges": [
+   {
+    "from": {
+     "x": 0.5,
+     "y": -3.72
+    },
+    "to": {
+     "x": 0.5,
+     "y": -3.92
+    }
+   },
+   {
+    "from": {
+     "x": 0.5,
+     "y": -3.92
+    },
+    "to": {
+     "x": 6.5,
+     "y": -3.92
+    }
+   },
+   {
+    "from": {
+     "x": 6.5,
+     "y": -3.92
+    },
+    "to": {
+     "x": 6.5,
+     "y": -0.2999999999999998
+    }
+   }
+  ],
+  "junctions": [],
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net4"
+ },
+ {
+  "type": "schematic_trace",
+  "schematic_trace_id": "schematic_trace_10",
+  "source_trace_id": "schematic_port_29-schematic_port_26",
+  "edges": [
+   {
+    "from": {
+     "x": -6.9,
+     "y": -4.9
+    },
+    "to": {
+     "x": -6.460062275,
+     "y": -4.9
+    }
+   },
+   {
+    "from": {
+     "x": -6.460062275,
+     "y": -4.9
+    },
+    "to": {
+     "x": -6.460062275,
+     "y": -2.4994876999999995
+    }
+   },
+   {
+    "from": {
+     "x": -6.460062275,
+     "y": -2.4994876999999995
+    },
+    "to": {
+     "x": -6.02012455,
+     "y": -2.4994876999999995
+    }
+   },
+   {
+    "from": {
+     "x": -6.02012455,
+     "y": -2.4994876999999995
+    },
+    "to": {
+     "x": -6.0191471,
+     "y": -2.4994876999999995
+    }
+   }
+  ],
+  "junctions": [
+   {
+    "x": -6.460062275,
+    "y": -3
+   }
+  ],
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net5"
+ },
+ {
+  "type": "schematic_trace",
+  "schematic_trace_id": "schematic_trace_11",
+  "source_trace_id": "schematic_port_22-schematic_port_24",
+  "edges": [
+   {
+    "from": {
+     "x": -8,
+     "y": -2.2
+    },
+    "to": {
+     "x": -8,
+     "y": 0.9201245500000006
+    }
+   },
+   {
+    "from": {
+     "x": -8,
+     "y": 0.9201245500000006
+    },
+    "to": {
+     "x": -4.9994876999999995,
+     "y": 0.9201245500000006
+    }
+   },
+   {
+    "from": {
+     "x": -4.9994876999999995,
+     "y": 0.9201245500000006
+    },
+    "to": {
+     "x": -4.9994876999999995,
+     "y": 0.7201245500000004
+    }
+   },
+   {
+    "from": {
+     "x": -4.9994876999999995,
+     "y": 0.7201245500000004
+    },
+    "to": {
+     "x": -4.9994876999999995,
+     "y": 0.7191471
+    }
+   }
+  ],
+  "junctions": [],
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "schematic_trace",
+  "schematic_trace_id": "schematic_trace_12",
+  "source_trace_id": "schematic_port_5-schematic_port_2",
+  "edges": [
+   {
+    "from": {
+     "x": 0.6000000000000001,
+     "y": 3.8
+    },
+    "to": {
+     "x": 0.6,
+     "y": 2.259
+    }
+   },
+   {
+    "from": {
+     "x": 0.6,
+     "y": 2.259
+    },
+    "to": {
+     "x": -1.0999999999999999,
+     "y": 2.259
+    }
+   },
+   {
+    "from": {
+     "x": -1.0999999999999999,
+     "y": 2.259
+    },
+    "to": {
+     "x": -1.0999999999999999,
+     "y": 4.4
+    }
+   },
+   {
+    "from": {
+     "x": -1.0999999999999999,
+     "y": 4.4
+    },
+    "to": {
+     "x": -0.8999999999999999,
+     "y": 4.4
+    }
+   }
+  ],
+  "junctions": [],
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "schematic_trace",
+  "schematic_trace_id": "schematic_trace_13",
+  "source_trace_id": "schematic_port_1-schematic_port_30",
+  "edges": [
+   {
+    "from": {
+     "x": -0.6000000000000001,
+     "y": -6.8
+    },
+    "to": {
+     "x": -3.8609999999999998,
+     "y": -6.8
+    }
+   },
+   {
+    "from": {
+     "x": -3.8609999999999998,
+     "y": -6.8
+    },
+    "to": {
+     "x": -3.8609999999999998,
+     "y": -5.1
+    }
+   },
+   {
+    "from": {
+     "x": -3.8609999999999998,
+     "y": -5.1
+    },
+    "to": {
+     "x": -6.9,
+     "y": -5.1
+    }
+   }
+  ],
+  "junctions": [],
+  "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net7"
+ },
+ {
+  "type": "schematic_net_label",
+  "schematic_net_label_id": "schematic_net_label_0",
+  "text": "C1_pin2",
+  "source_net_id": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net4",
+  "anchor_position": {
+   "x": 0.5,
+   "y": -5
+  },
+  "center": {
+   "x": 0.5,
+   "y": -4.91
+  },
+  "anchor_side": "bottom"
+ },
+ {
+  "type": "schematic_net_label",
+  "schematic_net_label_id": "schematic_net_label_1",
+  "text": "C1_pin2",
+  "source_net_id": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net4",
+  "anchor_position": {
+   "x": 0.5,
+   "y": -3.92
+  },
+  "center": {
+   "x": 0.020000000000000018,
+   "y": -3.92
+  },
+  "anchor_side": "right"
+ },
+ {
+  "type": "schematic_net_label",
+  "schematic_net_label_id": "schematic_net_label_2",
+  "text": "GND",
+  "source_net_id": "source_net_0",
+  "anchor_position": {
+   "x": -3.8609999999999998,
+   "y": -6.8
+  },
+  "center": {
+   "x": -3.8609999999999998,
+   "y": -6.89
+  },
+  "anchor_side": "top",
+  "symbol_name": "rail_down"
+ },
+ {
+  "type": "schematic_net_label",
+  "schematic_net_label_id": "schematic_net_label_3",
+  "text": "GND",
+  "source_net_id": "source_net_0",
+  "anchor_position": {
+   "x": 0.6,
+   "y": 2.259
+  },
+  "center": {
+   "x": 0.6,
+   "y": 2.169
+  },
+  "anchor_side": "top",
+  "symbol_name": "rail_down"
+ },
+ {
+  "type": "schematic_net_label",
+  "schematic_net_label_id": "schematic_net_label_4",
+  "text": "GND",
+  "source_net_id": "source_net_0",
+  "anchor_position": {
+   "x": -4.375,
+   "y": 4.9
+  },
+  "center": {
+   "x": -4.375,
+   "y": 4.8100000000000005
+  },
+  "anchor_side": "top",
+  "symbol_name": "rail_down"
+ },
+ {
+  "type": "schematic_net_label",
+  "schematic_net_label_id": "schematic_net_label_5",
+  "text": "GND",
+  "source_net_id": "source_net_0",
+  "anchor_position": {
+   "x": -2.2,
+   "y": 2.2
+  },
+  "center": {
+   "x": -1.9600000000000002,
+   "y": 2.2
+  },
+  "anchor_side": "left"
+ },
+ {
+  "type": "schematic_net_label",
+  "schematic_net_label_id": "schematic_net_label_6",
+  "text": "GND",
+  "source_net_id": "source_net_0",
+  "anchor_position": {
+   "x": -6.49974385,
+   "y": 0.9201245500000006
+  },
+  "center": {
+   "x": -6.49974385,
+   "y": 0.8301245500000006
+  },
+  "anchor_side": "top",
+  "symbol_name": "rail_down"
+ },
+ {
+  "type": "schematic_net_label",
+  "schematic_net_label_id": "schematic_net_label_7",
+  "text": "U2_plusVin",
+  "source_net_id": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net0",
+  "anchor_position": {
+   "x": -3.175,
+   "y": 5.1
+  },
+  "center": {
+   "x": -3.175,
+   "y": 5.1899999999999995
+  },
+  "anchor_side": "bottom"
+ },
+ {
+  "type": "schematic_net_label",
+  "schematic_net_label_id": "schematic_net_label_8",
+  "text": "U2_plusVin",
+  "source_net_id": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net0",
+  "anchor_position": {
+   "x": -3.5,
+   "y": 4.2
+  },
+  "center": {
+   "x": -3.5,
+   "y": 4.11
+  },
+  "anchor_side": "top"
+ },
+ {
+  "type": "schematic_net_label",
+  "schematic_net_label_id": "schematic_net_label_9",
+  "text": "U2_plusVout",
+  "source_net_id": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net1",
+  "anchor_position": {
+   "x": 0.4,
+   "y": 3.8
+  },
+  "center": {
+   "x": 0.4,
+   "y": 3.71
+  },
+  "anchor_side": "top",
+  "source_trace_id": "source_trace_2"
+ },
+ {
+  "type": "schematic_net_label",
+  "schematic_net_label_id": "schematic_net_label_10",
+  "text": "U2_plusVout",
+  "source_net_id": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net1",
+  "anchor_position": {
+   "x": -3,
+   "y": 2.2
+  },
+  "center": {
+   "x": -3,
+   "y": 2.29
+  },
+  "anchor_side": "bottom"
+ },
+ {
+  "type": "schematic_net_label",
+  "schematic_net_label_id": "schematic_net_label_11",
+  "text": "IC1_R",
+  "source_net_id": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net2",
+  "anchor_position": {
+   "x": 3.8,
+   "y": 0.73
+  },
+  "center": {
+   "x": 3.8,
+   "y": 0.82
+  },
+  "anchor_side": "bottom"
+ },
+ {
+  "type": "schematic_net_label",
+  "schematic_net_label_id": "schematic_net_label_12",
+  "text": "IC1_R",
+  "source_net_id": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net2",
+  "anchor_position": {
+   "x": 6.5,
+   "y": 0.3
+  },
+  "center": {
+   "x": 6.5,
+   "y": 0.39
+  },
+  "anchor_side": "bottom",
+  "source_trace_id": "source_trace_5"
+ },
+ {
+  "type": "schematic_net_label",
+  "schematic_net_label_id": "schematic_net_label_13",
+  "text": "C1_pin1",
+  "source_net_id": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net5",
+  "anchor_position": {
+   "x": -6.6800311375,
+   "y": -4.9
+  },
+  "center": {
+   "x": -6.6800311375,
+   "y": -4.8100000000000005
+  },
+  "anchor_side": "bottom"
+ },
+ {
+  "type": "schematic_net_label",
+  "schematic_net_label_id": "schematic_net_label_14",
+  "text": "C1_pin1",
+  "source_net_id": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net5",
+  "anchor_position": {
+   "x": -2.8,
+   "y": -5
+  },
+  "center": {
+   "x": -3.28,
+   "y": -5
+  },
+  "anchor_side": "right"
+ },
+ {
+  "type": "schematic_missing_sheet_warning",
+  "schematic_missing_sheet_warning_id": "schematic_missing_sheet_warning_0",
+  "warning_type": "schematic_missing_sheet_warning",
+  "message": "No <schematicsheet> was found. Add a <schematicsheet> to define the schematic drawing area."
+ },
+ {
+  "type": "pcb_component",
+  "pcb_component_id": "pcb_component_0",
+  "footprint_origin": {
+   "x": -10.16,
+   "y": 21.59
+  },
+  "center": {
+   "x": -10.16,
+   "y": 21.59
+  },
+  "width": 4.34,
+  "height": 1.7999999999999972,
+  "layer": "top",
+  "rotation": 0,
+  "source_component_id": "source_component_0",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "do_not_place": false,
+  "obstructs_within_bounds": true,
+  "is_allowed_to_be_off_board": false,
+  "position_mode": "relative_to_group_anchor",
+  "positioned_relative_to_pcb_board_id": "pcb_board_0",
+  "display_offset_x": "-10.16mm",
+  "display_offset_y": "21.59mm",
+  "pin1_location": "bottomside_right"
+ },
+ {
+  "type": "pcb_component",
+  "pcb_component_id": "pcb_component_1",
+  "footprint_origin": {
+   "x": 13.97,
+   "y": 18.415
+  },
+  "center": {
+   "x": 13.97,
+   "y": 17.779999999999998
+  },
+  "width": 1.8000000000000007,
+  "height": 14.499999999999998,
+  "layer": "top",
+  "rotation": 0,
+  "source_component_id": "source_component_1",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "do_not_place": false,
+  "obstructs_within_bounds": true,
+  "is_allowed_to_be_off_board": false,
+  "position_mode": "relative_to_group_anchor",
+  "positioned_relative_to_pcb_board_id": "pcb_board_0",
+  "display_offset_x": "13.97mm",
+  "display_offset_y": "18.415mm"
+ },
+ {
+  "type": "pcb_component",
+  "pcb_component_id": "pcb_component_2",
+  "center": {
+   "x": 15.24,
+   "y": 3.81
+  },
+  "footprint_origin": {
+   "x": 15.24,
+   "y": 3.81
+  },
+  "width": 4.34,
+  "height": 1.7999999999999998,
+  "layer": "top",
+  "rotation": 0,
+  "source_component_id": "source_component_2",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "do_not_place": false,
+  "obstructs_within_bounds": true,
+  "is_allowed_to_be_off_board": false,
+  "position_mode": "relative_to_group_anchor",
+  "positioned_relative_to_pcb_board_id": "pcb_board_0",
+  "display_offset_x": "15.24mm",
+  "display_offset_y": "3.81mm",
+  "pin1_location": "bottomside_right"
+ },
+ {
+  "type": "pcb_component",
+  "pcb_component_id": "pcb_component_3",
+  "center": {
+   "x": 5.08,
+   "y": 21.59
+  },
+  "footprint_origin": {
+   "x": 5.08,
+   "y": 21.59
+  },
+  "width": 4.34,
+  "height": 1.7999999999999972,
+  "layer": "top",
+  "rotation": 0,
+  "source_component_id": "source_component_3",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "do_not_place": false,
+  "obstructs_within_bounds": true,
+  "is_allowed_to_be_off_board": false,
+  "position_mode": "relative_to_group_anchor",
+  "positioned_relative_to_pcb_board_id": "pcb_board_0",
+  "display_offset_x": "5.08mm",
+  "display_offset_y": "21.59mm",
+  "pin1_location": "topside_left"
+ },
+ {
+  "type": "pcb_component",
+  "pcb_component_id": "pcb_component_4",
+  "footprint_origin": {
+   "x": 6.35,
+   "y": 13.97
+  },
+  "center": {
+   "x": 6.35,
+   "y": 13.969999999999999
+  },
+  "width": 1.8000000000000007,
+  "height": 6.880000000000001,
+  "layer": "top",
+  "rotation": 0,
+  "source_component_id": "source_component_4",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "do_not_place": false,
+  "obstructs_within_bounds": true,
+  "is_allowed_to_be_off_board": false,
+  "position_mode": "relative_to_group_anchor",
+  "positioned_relative_to_pcb_board_id": "pcb_board_0",
+  "display_offset_x": "6.35mm",
+  "display_offset_y": "13.97mm",
+  "pin1_location": "rightside_top"
+ },
+ {
+  "type": "pcb_component",
+  "pcb_component_id": "pcb_component_5",
+  "center": {
+   "x": 0,
+   "y": 12.7
+  },
+  "footprint_origin": {
+   "x": -1.27,
+   "y": 13.97
+  },
+  "width": 9.42,
+  "height": 4.340000000000002,
+  "layer": "top",
+  "rotation": 0,
+  "source_component_id": "source_component_5",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "do_not_place": false,
+  "obstructs_within_bounds": true,
+  "is_allowed_to_be_off_board": false,
+  "position_mode": "relative_to_group_anchor",
+  "positioned_relative_to_pcb_board_id": "pcb_board_0",
+  "display_offset_x": "-1.27mm",
+  "display_offset_y": "13.97mm"
+ },
+ {
+  "type": "pcb_component",
+  "pcb_component_id": "pcb_component_6",
+  "center": {
+   "x": 3.8100000000000005,
+   "y": 6.35
+  },
+  "footprint_origin": {
+   "x": 3.81,
+   "y": 6.35
+  },
+  "width": 11.96,
+  "height": 1.8000000000000007,
+  "layer": "top",
+  "rotation": 0,
+  "source_component_id": "source_component_6",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "do_not_place": false,
+  "obstructs_within_bounds": true,
+  "is_allowed_to_be_off_board": false,
+  "position_mode": "relative_to_group_anchor",
+  "positioned_relative_to_pcb_board_id": "pcb_board_0",
+  "display_offset_x": "3.81mm",
+  "display_offset_y": "6.35mm",
+  "pin1_location": "topside_left"
+ },
+ {
+  "type": "pcb_component",
+  "pcb_component_id": "pcb_component_7",
+  "center": {
+   "x": -1.27,
+   "y": 19.05
+  },
+  "footprint_origin": {
+   "x": -1.27,
+   "y": 19.05
+  },
+  "width": 11.96,
+  "height": 1.7999999999999972,
+  "layer": "top",
+  "rotation": 0,
+  "source_component_id": "source_component_7",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "do_not_place": false,
+  "obstructs_within_bounds": true,
+  "is_allowed_to_be_off_board": false,
+  "position_mode": "relative_to_group_anchor",
+  "positioned_relative_to_pcb_board_id": "pcb_board_0",
+  "display_offset_x": "-1.27mm",
+  "display_offset_y": "19.05mm"
+ },
+ {
+  "type": "pcb_component",
+  "pcb_component_id": "pcb_component_8",
+  "center": {
+   "x": -11.43,
+   "y": 13.969999999999999
+  },
+  "footprint_origin": {
+   "x": -11.43,
+   "y": 13.97
+  },
+  "width": 1.8000000000000007,
+  "height": 6.880000000000001,
+  "layer": "top",
+  "rotation": 0,
+  "source_component_id": "source_component_8",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "do_not_place": false,
+  "obstructs_within_bounds": true,
+  "is_allowed_to_be_off_board": false,
+  "position_mode": "relative_to_group_anchor",
+  "positioned_relative_to_pcb_board_id": "pcb_board_0",
+  "display_offset_x": "-11.43mm",
+  "display_offset_y": "13.97mm",
+  "pin1_location": "leftside_bottom"
+ },
+ {
+  "type": "pcb_component",
+  "pcb_component_id": "pcb_component_9",
+  "center": {
+   "x": 3.8100000000000005,
+   "y": 3.81
+  },
+  "footprint_origin": {
+   "x": 3.81,
+   "y": 3.81
+  },
+  "width": 11.96,
+  "height": 1.7999999999999998,
+  "layer": "top",
+  "rotation": 0,
+  "source_component_id": "source_component_9",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "do_not_place": false,
+  "obstructs_within_bounds": true,
+  "is_allowed_to_be_off_board": false,
+  "position_mode": "relative_to_group_anchor",
+  "positioned_relative_to_pcb_board_id": "pcb_board_0",
+  "display_offset_x": "3.81mm",
+  "display_offset_y": "3.81mm",
+  "pin1_location": "bottomside_right"
+ },
+ {
+  "type": "pcb_component",
+  "pcb_component_id": "pcb_component_10",
+  "center": {
+   "x": -8.89,
+   "y": 3.81
+  },
+  "footprint_origin": {
+   "x": -8.89,
+   "y": 3.81
+  },
+  "width": 11.96,
+  "height": 1.7999999999999998,
+  "layer": "top",
+  "rotation": 0,
+  "source_component_id": "source_component_10",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "do_not_place": false,
+  "obstructs_within_bounds": true,
+  "is_allowed_to_be_off_board": false,
+  "position_mode": "relative_to_group_anchor",
+  "positioned_relative_to_pcb_board_id": "pcb_board_0",
+  "display_offset_x": "-8.89mm",
+  "display_offset_y": "3.81mm"
+ },
+ {
+  "type": "pcb_component",
+  "pcb_component_id": "pcb_component_11",
+  "center": {
+   "x": -23.114,
+   "y": 5.588
+  },
+  "footprint_origin": {
+   "x": -23.114,
+   "y": 5.588
+  },
+  "width": 1.7999999999999972,
+  "height": 7.388,
+  "layer": "top",
+  "rotation": 0,
+  "source_component_id": "source_component_11",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "do_not_place": false,
+  "obstructs_within_bounds": true,
+  "is_allowed_to_be_off_board": false,
+  "position_mode": "relative_to_group_anchor",
+  "positioned_relative_to_pcb_board_id": "pcb_board_0",
+  "display_offset_x": "-23.114mm",
+  "display_offset_y": "5.588mm"
+ },
+ {
+  "type": "pcb_component",
+  "pcb_component_id": "pcb_component_12",
+  "footprint_origin": {
+   "x": 15.24,
+   "y": -8.89
+  },
+  "center": {
+   "x": 15.24,
+   "y": -8.89
+  },
+  "width": 4.34,
+  "height": 1.8000000000000007,
+  "layer": "top",
+  "rotation": 0,
+  "source_component_id": "source_component_12",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "do_not_place": false,
+  "obstructs_within_bounds": true,
+  "is_allowed_to_be_off_board": false,
+  "position_mode": "relative_to_group_anchor",
+  "positioned_relative_to_pcb_board_id": "pcb_board_0",
+  "display_offset_x": "15.24mm",
+  "display_offset_y": "-8.89mm",
+  "pin1_location": "bottomside_right"
+ },
+ {
+  "type": "pcb_component",
+  "pcb_component_id": "pcb_component_13",
+  "footprint_origin": {
+   "x": 12.7,
+   "y": -1.27
+  },
+  "center": {
+   "x": 12.7,
+   "y": -1.27
+  },
+  "width": 4.34,
+  "height": 1.7999999999999998,
+  "layer": "top",
+  "rotation": 0,
+  "source_component_id": "source_component_13",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "do_not_place": false,
+  "obstructs_within_bounds": true,
+  "is_allowed_to_be_off_board": false,
+  "position_mode": "relative_to_group_anchor",
+  "positioned_relative_to_pcb_board_id": "pcb_board_0",
+  "display_offset_x": "12.7mm",
+  "display_offset_y": "-1.27mm",
+  "pin1_location": "topside_left"
+ },
+ {
+  "type": "pcb_board",
+  "pcb_board_id": "pcb_board_0",
+  "source_board_id": "source_board_0",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "center": {
+   "x": 0,
+   "y": 0
+  },
+  "thickness": 1.6,
+  "num_layers": 2,
+  "width": 38.02,
+  "height": 53.26,
+  "material": "fr4",
+  "min_trace_width": 0.1,
+  "min_via_hole_diameter": 0.2,
+  "min_via_pad_diameter": 0.3,
+  "min_via_hole_edge_to_via_hole_edge_clearance": 0.1,
+  "min_trace_to_hole_edge_clearance": 0.2,
+  "min_trace_to_pad_edge_clearance": 0.1,
+  "min_pad_edge_to_pad_edge_clearance": 0.1,
+  "min_plated_hole_drill_edge_to_drill_edge_clearance": 0.15,
+  "min_board_edge_clearance": 0.2
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_0",
+  "pcb_component_id": "pcb_component_0",
+  "pcb_port_id": "pcb_port_0",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole1",
+   "1"
+  ],
+  "x": -8.89,
+  "y": 21.59,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_1",
+  "pcb_component_id": "pcb_component_0",
+  "pcb_port_id": "pcb_port_1",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole2",
+   "2"
+  ],
+  "x": -11.43,
+  "y": 21.59,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_2",
+  "pcb_component_id": "pcb_component_1",
+  "pcb_port_id": "pcb_port_2",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole3",
+   "1"
+  ],
+  "x": 13.97,
+  "y": 24.13,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_3",
+  "pcb_component_id": "pcb_component_1",
+  "pcb_port_id": "pcb_port_3",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole4",
+   "2"
+  ],
+  "x": 13.97,
+  "y": 21.59,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_4",
+  "pcb_component_id": "pcb_component_1",
+  "pcb_port_id": "pcb_port_4",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole5",
+   "4"
+  ],
+  "x": 13.97,
+  "y": 16.509999999999998,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_5",
+  "pcb_component_id": "pcb_component_1",
+  "pcb_port_id": "pcb_port_5",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole6",
+   "6"
+  ],
+  "x": 13.97,
+  "y": 11.43,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_6",
+  "pcb_component_id": "pcb_component_2",
+  "pcb_port_id": "pcb_port_6",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole7",
+   "1"
+  ],
+  "x": 16.51,
+  "y": 3.81,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_7",
+  "pcb_component_id": "pcb_component_2",
+  "pcb_port_id": "pcb_port_7",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole8",
+   "2"
+  ],
+  "x": 13.97,
+  "y": 3.81,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_8",
+  "pcb_component_id": "pcb_component_3",
+  "pcb_port_id": "pcb_port_8",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole9",
+   "1"
+  ],
+  "x": 3.81,
+  "y": 21.59,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_9",
+  "pcb_component_id": "pcb_component_3",
+  "pcb_port_id": "pcb_port_9",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole10",
+   "2"
+  ],
+  "x": 6.35,
+  "y": 21.59,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_10",
+  "pcb_component_id": "pcb_component_4",
+  "pcb_port_id": "pcb_port_10",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole11",
+   "1"
+  ],
+  "x": 6.35,
+  "y": 16.51,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_11",
+  "pcb_component_id": "pcb_component_4",
+  "pcb_port_id": "pcb_port_11",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole12",
+   "2"
+  ],
+  "x": 6.35,
+  "y": 13.97,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_12",
+  "pcb_component_id": "pcb_component_4",
+  "pcb_port_id": "pcb_port_12",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole13",
+   "3"
+  ],
+  "x": 6.35,
+  "y": 11.43,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_13",
+  "pcb_component_id": "pcb_component_5",
+  "pcb_port_id": "pcb_port_13",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole14",
+   "pin1"
+  ],
+  "x": 3.81,
+  "y": 13.97,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_14",
+  "pcb_component_id": "pcb_component_5",
+  "pcb_port_id": "pcb_port_14",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole15",
+   "pin2"
+  ],
+  "x": -3.81,
+  "y": 11.43,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_15",
+  "pcb_component_id": "pcb_component_6",
+  "pcb_port_id": "pcb_port_15",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole16",
+   "1"
+  ],
+  "x": -1.27,
+  "y": 6.35,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_16",
+  "pcb_component_id": "pcb_component_6",
+  "pcb_port_id": "pcb_port_16",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole17",
+   "2"
+  ],
+  "x": 8.89,
+  "y": 6.35,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_17",
+  "pcb_component_id": "pcb_component_7",
+  "pcb_port_id": "pcb_port_17",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole18",
+   "anode"
+  ],
+  "x": 3.81,
+  "y": 19.05,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_18",
+  "pcb_component_id": "pcb_component_7",
+  "pcb_port_id": "pcb_port_18",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole19",
+   "cathode"
+  ],
+  "x": -6.35,
+  "y": 19.05,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_19",
+  "pcb_component_id": "pcb_component_8",
+  "pcb_port_id": "pcb_port_19",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole20",
+   "1"
+  ],
+  "x": -11.43,
+  "y": 11.43,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_20",
+  "pcb_component_id": "pcb_component_8",
+  "pcb_port_id": "pcb_port_20",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole21",
+   "2"
+  ],
+  "x": -11.43,
+  "y": 16.51,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_21",
+  "pcb_component_id": "pcb_component_9",
+  "pcb_port_id": "pcb_port_21",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole22",
+   "1"
+  ],
+  "x": 8.89,
+  "y": 3.81,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_22",
+  "pcb_component_id": "pcb_component_9",
+  "pcb_port_id": "pcb_port_22",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole23",
+   "2"
+  ],
+  "x": -1.27,
+  "y": 3.81,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_23",
+  "pcb_component_id": "pcb_component_10",
+  "pcb_port_id": "pcb_port_23",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole24",
+   "cathode"
+  ],
+  "x": -13.97,
+  "y": 3.81,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_24",
+  "pcb_component_id": "pcb_component_10",
+  "pcb_port_id": "pcb_port_24",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole25",
+   "anode"
+  ],
+  "x": -3.8100000000000005,
+  "y": 3.81,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_25",
+  "pcb_component_id": "pcb_component_11",
+  "pcb_port_id": "pcb_port_25",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole26",
+   "cathode"
+  ],
+  "x": -23.114,
+  "y": 8.382,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_26",
+  "pcb_component_id": "pcb_component_11",
+  "pcb_port_id": "pcb_port_26",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole27",
+   "anode"
+  ],
+  "x": -23.114,
+  "y": 2.794,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_27",
+  "pcb_component_id": "pcb_component_12",
+  "pcb_port_id": "pcb_port_27",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole28",
+   "1"
+  ],
+  "x": 16.51,
+  "y": -8.89,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_28",
+  "pcb_component_id": "pcb_component_12",
+  "pcb_port_id": "pcb_port_28",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole29",
+   "2"
+  ],
+  "x": 13.97,
+  "y": -8.89,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_29",
+  "pcb_component_id": "pcb_component_13",
+  "pcb_port_id": "pcb_port_29",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole30",
+   "1"
+  ],
+  "x": 11.43,
+  "y": -1.27,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_plated_hole",
+  "pcb_plated_hole_id": "pcb_plated_hole_30",
+  "pcb_component_id": "pcb_component_13",
+  "pcb_port_id": "pcb_port_30",
+  "outer_diameter": 1.8,
+  "hole_diameter": 0.9,
+  "shape": "circle",
+  "port_hints": [
+   "unnamed_platedhole31",
+   "2"
+  ],
+  "x": 13.969999999999999,
+  "y": -1.27,
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "is_covered_with_solder_mask": false,
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_0",
+  "pcb_component_id": "pcb_component_0",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": -8.89,
+  "y": 21.59,
+  "source_port_id": "source_port_0"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_1",
+  "pcb_component_id": "pcb_component_0",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": -11.43,
+  "y": 21.59,
+  "source_port_id": "source_port_1"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_2",
+  "pcb_component_id": "pcb_component_1",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": 13.97,
+  "y": 24.13,
+  "source_port_id": "source_port_2"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_3",
+  "pcb_component_id": "pcb_component_1",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": 13.97,
+  "y": 21.59,
+  "source_port_id": "source_port_3"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_4",
+  "pcb_component_id": "pcb_component_1",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": 13.97,
+  "y": 16.509999999999998,
+  "source_port_id": "source_port_4"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_5",
+  "pcb_component_id": "pcb_component_1",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": 13.97,
+  "y": 11.43,
+  "source_port_id": "source_port_5"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_6",
+  "pcb_component_id": "pcb_component_2",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": 16.51,
+  "y": 3.81,
+  "source_port_id": "source_port_6"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_7",
+  "pcb_component_id": "pcb_component_2",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": 13.97,
+  "y": 3.81,
+  "source_port_id": "source_port_7"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_8",
+  "pcb_component_id": "pcb_component_3",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": 3.81,
+  "y": 21.59,
+  "source_port_id": "source_port_8"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_9",
+  "pcb_component_id": "pcb_component_3",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": 6.35,
+  "y": 21.59,
+  "source_port_id": "source_port_9"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_10",
+  "pcb_component_id": "pcb_component_4",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": 6.35,
+  "y": 16.51,
+  "source_port_id": "source_port_10"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_11",
+  "pcb_component_id": "pcb_component_4",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": 6.35,
+  "y": 13.97,
+  "source_port_id": "source_port_11"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_12",
+  "pcb_component_id": "pcb_component_4",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": 6.35,
+  "y": 11.43,
+  "source_port_id": "source_port_12"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_13",
+  "pcb_component_id": "pcb_component_5",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": 3.81,
+  "y": 13.97,
+  "source_port_id": "source_port_13"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_14",
+  "pcb_component_id": "pcb_component_5",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": -3.81,
+  "y": 11.43,
+  "source_port_id": "source_port_14"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_15",
+  "pcb_component_id": "pcb_component_6",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": -1.27,
+  "y": 6.35,
+  "source_port_id": "source_port_15"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_16",
+  "pcb_component_id": "pcb_component_6",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": 8.89,
+  "y": 6.35,
+  "source_port_id": "source_port_16"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_17",
+  "pcb_component_id": "pcb_component_7",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": 3.81,
+  "y": 19.05,
+  "source_port_id": "source_port_17"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_18",
+  "pcb_component_id": "pcb_component_7",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": -6.35,
+  "y": 19.05,
+  "source_port_id": "source_port_18"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_19",
+  "pcb_component_id": "pcb_component_8",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": -11.43,
+  "y": 11.43,
+  "source_port_id": "source_port_19"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_20",
+  "pcb_component_id": "pcb_component_8",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": -11.43,
+  "y": 16.51,
+  "source_port_id": "source_port_20"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_21",
+  "pcb_component_id": "pcb_component_9",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": 8.89,
+  "y": 3.81,
+  "source_port_id": "source_port_21"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_22",
+  "pcb_component_id": "pcb_component_9",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": -1.27,
+  "y": 3.81,
+  "source_port_id": "source_port_22"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_23",
+  "pcb_component_id": "pcb_component_10",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": -13.97,
+  "y": 3.81,
+  "source_port_id": "source_port_23"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_24",
+  "pcb_component_id": "pcb_component_10",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": -3.8100000000000005,
+  "y": 3.81,
+  "source_port_id": "source_port_24"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_25",
+  "pcb_component_id": "pcb_component_11",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": -23.114,
+  "y": 8.382,
+  "source_port_id": "source_port_25"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_26",
+  "pcb_component_id": "pcb_component_11",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": -23.114,
+  "y": 2.794,
+  "source_port_id": "source_port_26"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_27",
+  "pcb_component_id": "pcb_component_12",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": 16.51,
+  "y": -8.89,
+  "source_port_id": "source_port_27"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_28",
+  "pcb_component_id": "pcb_component_12",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": 13.97,
+  "y": -8.89,
+  "source_port_id": "source_port_28"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_29",
+  "pcb_component_id": "pcb_component_13",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": 11.43,
+  "y": -1.27,
+  "source_port_id": "source_port_29"
+ },
+ {
+  "type": "pcb_port",
+  "pcb_port_id": "pcb_port_30",
+  "pcb_component_id": "pcb_component_13",
+  "layers": [
+   "top",
+   "bottom"
+  ],
+  "subcircuit_id": "subcircuit_source_group_0",
+  "x": 13.969999999999999,
+  "y": -1.27,
+  "source_port_id": "source_port_30"
+ },
+ {
+  "type": "pcb_connector_not_in_accessible_orientation_warning",
+  "pcb_connector_not_in_accessible_orientation_warning_id": "pcb_connector_not_in_accessible_orientation_warning_0",
+  "warning_type": "pcb_connector_not_in_accessible_orientation_warning",
+  "message": "J1 is inferred to face x- from its cable insertion center because no explicit footprint insertionDirection is defined, but should face y+ so the connector is accessible from the board edge. Set insertionDirection on the <footprint> to specify the actual direction in the footprint's unrotated orientation; for example, <footprint insertionDirection=\"from_above\"> for a connector accessed from above the PCB (+Z).",
+  "pcb_component_id": "pcb_component_0",
+  "source_component_id": "source_component_0",
+  "pcb_board_id": "pcb_board_0",
+  "facing_direction": "x-",
+  "recommended_facing_direction": "y+",
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_connector_not_in_accessible_orientation_warning",
+  "pcb_connector_not_in_accessible_orientation_warning_id": "pcb_connector_not_in_accessible_orientation_warning_1",
+  "warning_type": "pcb_connector_not_in_accessible_orientation_warning",
+  "message": "J4 is inferred to face x- from its cable insertion center because no explicit footprint insertionDirection is defined, but should face x+ so the connector is accessible from the board edge. Set insertionDirection on the <footprint> to specify the actual direction in the footprint's unrotated orientation; for example, <footprint insertionDirection=\"from_above\"> for a connector accessed from above the PCB (+Z).",
+  "pcb_component_id": "pcb_component_12",
+  "source_component_id": "source_component_12",
+  "pcb_board_id": "pcb_board_0",
+  "facing_direction": "x-",
+  "recommended_facing_direction": "x+",
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_connector_not_in_accessible_orientation_warning",
+  "pcb_connector_not_in_accessible_orientation_warning_id": "pcb_connector_not_in_accessible_orientation_warning_2",
+  "warning_type": "pcb_connector_not_in_accessible_orientation_warning",
+  "message": "J3 is inferred to face x- from its cable insertion center because no explicit footprint insertionDirection is defined, but should face x+ so the connector is accessible from the board edge. Set insertionDirection on the <footprint> to specify the actual direction in the footprint's unrotated orientation; for example, <footprint insertionDirection=\"from_above\"> for a connector accessed from above the PCB (+Z).",
+  "pcb_component_id": "pcb_component_13",
+  "source_component_id": "source_component_13",
+  "pcb_board_id": "pcb_board_0",
+  "facing_direction": "x-",
+  "recommended_facing_direction": "x+",
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "cad_component",
+  "cad_component_id": "cad_component_0",
+  "position": {
+   "x": -10.16,
+   "y": 21.59,
+   "z": 0.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  "pcb_component_id": "pcb_component_0",
+  "source_component_id": "source_component_0",
+  "model_origin_alignment": "center_of_component_on_board_surface",
+  "anchor_alignment": "center_of_component_on_board_surface",
+  "show_as_bounding_box": true
+ },
+ {
+  "type": "cad_component",
+  "cad_component_id": "cad_component_1",
+  "position": {
+   "x": 13.97,
+   "y": 17.779999999999998,
+   "z": 0.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  "pcb_component_id": "pcb_component_1",
+  "source_component_id": "source_component_1",
+  "model_origin_alignment": "center_of_component_on_board_surface",
+  "anchor_alignment": "center_of_component_on_board_surface",
+  "show_as_bounding_box": true
+ },
+ {
+  "type": "cad_component",
+  "cad_component_id": "cad_component_2",
+  "position": {
+   "x": 15.24,
+   "y": 3.81,
+   "z": 0.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  "pcb_component_id": "pcb_component_2",
+  "source_component_id": "source_component_2",
+  "model_origin_alignment": "center_of_component_on_board_surface",
+  "anchor_alignment": "center_of_component_on_board_surface",
+  "show_as_bounding_box": true
+ },
+ {
+  "type": "cad_component",
+  "cad_component_id": "cad_component_3",
+  "position": {
+   "x": 5.08,
+   "y": 21.59,
+   "z": 0.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  "pcb_component_id": "pcb_component_3",
+  "source_component_id": "source_component_3",
+  "model_origin_alignment": "center_of_component_on_board_surface",
+  "anchor_alignment": "center_of_component_on_board_surface",
+  "show_as_bounding_box": true
+ },
+ {
+  "type": "cad_component",
+  "cad_component_id": "cad_component_4",
+  "position": {
+   "x": 6.35,
+   "y": 13.969999999999999,
+   "z": 0.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  "pcb_component_id": "pcb_component_4",
+  "source_component_id": "source_component_4",
+  "model_origin_alignment": "center_of_component_on_board_surface",
+  "anchor_alignment": "center_of_component_on_board_surface",
+  "show_as_bounding_box": true
+ },
+ {
+  "type": "cad_component",
+  "cad_component_id": "cad_component_5",
+  "position": {
+   "x": 0,
+   "y": 12.7,
+   "z": 0.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  "pcb_component_id": "pcb_component_5",
+  "source_component_id": "source_component_5",
+  "model_origin_alignment": "center_of_component_on_board_surface",
+  "anchor_alignment": "center_of_component_on_board_surface",
+  "show_as_bounding_box": true
+ },
+ {
+  "type": "cad_component",
+  "cad_component_id": "cad_component_6",
+  "position": {
+   "x": 3.8100000000000005,
+   "y": 6.35,
+   "z": 0.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  "pcb_component_id": "pcb_component_6",
+  "source_component_id": "source_component_6",
+  "model_origin_alignment": "center_of_component_on_board_surface",
+  "anchor_alignment": "center_of_component_on_board_surface",
+  "show_as_bounding_box": true
+ },
+ {
+  "type": "cad_component",
+  "cad_component_id": "cad_component_7",
+  "position": {
+   "x": -1.27,
+   "y": 19.05,
+   "z": 0.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  "pcb_component_id": "pcb_component_7",
+  "source_component_id": "source_component_7",
+  "model_origin_alignment": "center_of_component_on_board_surface",
+  "anchor_alignment": "center_of_component_on_board_surface",
+  "show_as_bounding_box": true
+ },
+ {
+  "type": "cad_component",
+  "cad_component_id": "cad_component_8",
+  "position": {
+   "x": -11.43,
+   "y": 13.969999999999999,
+   "z": 0.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  "pcb_component_id": "pcb_component_8",
+  "source_component_id": "source_component_8",
+  "model_origin_alignment": "center_of_component_on_board_surface",
+  "anchor_alignment": "center_of_component_on_board_surface",
+  "show_as_bounding_box": true
+ },
+ {
+  "type": "cad_component",
+  "cad_component_id": "cad_component_9",
+  "position": {
+   "x": 3.8100000000000005,
+   "y": 3.81,
+   "z": 0.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  "pcb_component_id": "pcb_component_9",
+  "source_component_id": "source_component_9",
+  "model_origin_alignment": "center_of_component_on_board_surface",
+  "anchor_alignment": "center_of_component_on_board_surface",
+  "show_as_bounding_box": true
+ },
+ {
+  "type": "cad_component",
+  "cad_component_id": "cad_component_10",
+  "position": {
+   "x": -8.89,
+   "y": 3.81,
+   "z": 0.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  "pcb_component_id": "pcb_component_10",
+  "source_component_id": "source_component_10",
+  "model_origin_alignment": "center_of_component_on_board_surface",
+  "anchor_alignment": "center_of_component_on_board_surface",
+  "show_as_bounding_box": true
+ },
+ {
+  "type": "cad_component",
+  "cad_component_id": "cad_component_11",
+  "position": {
+   "x": -23.114,
+   "y": 5.588,
+   "z": 0.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  "pcb_component_id": "pcb_component_11",
+  "source_component_id": "source_component_11",
+  "model_origin_alignment": "center_of_component_on_board_surface",
+  "anchor_alignment": "center_of_component_on_board_surface",
+  "show_as_bounding_box": true
+ },
+ {
+  "type": "cad_component",
+  "cad_component_id": "cad_component_12",
+  "position": {
+   "x": 15.24,
+   "y": -8.89,
+   "z": 0.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  "pcb_component_id": "pcb_component_12",
+  "source_component_id": "source_component_12",
+  "model_origin_alignment": "center_of_component_on_board_surface",
+  "anchor_alignment": "center_of_component_on_board_surface",
+  "show_as_bounding_box": true
+ },
+ {
+  "type": "cad_component",
+  "cad_component_id": "cad_component_13",
+  "position": {
+   "x": 12.7,
+   "y": -1.27,
+   "z": 0.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  "pcb_component_id": "pcb_component_13",
+  "source_component_id": "source_component_13",
+  "model_origin_alignment": "center_of_component_on_board_surface",
+  "anchor_alignment": "center_of_component_on_board_surface",
+  "show_as_bounding_box": true
+ },
+ {
+  "type": "pcb_placement_error",
+  "pcb_placement_error_id": "pcb_placement_error_0",
+  "error_type": "pcb_placement_error",
+  "message": "Plated hole D2.pin1 violates copper-to-board-edge clearance (measured 0.000mm, required 0.200mm)"
+ },
+ {
+  "type": "pcb_placement_error",
+  "pcb_placement_error_id": "pcb_placement_error_1",
+  "error_type": "pcb_placement_error",
+  "message": "Plated hole D2.pin2 violates copper-to-board-edge clearance (measured 0.000mm, required 0.200mm)"
+ },
+ {
+  "type": "pcb_component_outside_board_error",
+  "pcb_component_outside_board_error_id": "pcb_component_outside_board_error_0",
+  "error_type": "pcb_component_outside_board_error",
+  "message": "Component D2 extends outside board boundaries by 5mm. Try moving it 5mm right to fit within the board edge.",
+  "pcb_component_id": "pcb_component_11",
+  "pcb_board_id": "pcb_board_0",
+  "component_center": {
+   "x": -23.114,
+   "y": 5.588
+  },
+  "component_bounds": {
+   "min_x": -24.014,
+   "max_x": -22.214000000000002,
+   "min_y": 1.894000000000002,
+   "max_y": 9.282
+  },
+  "subcircuit_id": "subcircuit_source_group_0",
+  "source_component_id": "source_component_11"
+ },
+ {
+  "type": "pcb_component_missing_courtyard_warning",
+  "pcb_component_missing_courtyard_warning_id": "pcb_component_missing_courtyard_warning_0",
+  "warning_type": "pcb_component_missing_courtyard_warning",
+  "message": "J1 has no courtyard",
+  "pcb_component_id": "pcb_component_0",
+  "source_component_id": "source_component_0",
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_component_missing_courtyard_warning",
+  "pcb_component_missing_courtyard_warning_id": "pcb_component_missing_courtyard_warning_1",
+  "warning_type": "pcb_component_missing_courtyard_warning",
+  "message": "U2 has no courtyard",
+  "pcb_component_id": "pcb_component_1",
+  "source_component_id": "source_component_1",
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_component_missing_courtyard_warning",
+  "pcb_component_missing_courtyard_warning_id": "pcb_component_missing_courtyard_warning_2",
+  "warning_type": "pcb_component_missing_courtyard_warning",
+  "message": "C2 has no courtyard",
+  "pcb_component_id": "pcb_component_2",
+  "source_component_id": "source_component_2",
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_component_missing_courtyard_warning",
+  "pcb_component_missing_courtyard_warning_id": "pcb_component_missing_courtyard_warning_3",
+  "warning_type": "pcb_component_missing_courtyard_warning",
+  "message": "C3 has no courtyard",
+  "pcb_component_id": "pcb_component_3",
+  "source_component_id": "source_component_3",
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_component_missing_courtyard_warning",
+  "pcb_component_missing_courtyard_warning_id": "pcb_component_missing_courtyard_warning_4",
+  "warning_type": "pcb_component_missing_courtyard_warning",
+  "message": "IC1 has no courtyard",
+  "pcb_component_id": "pcb_component_4",
+  "source_component_id": "source_component_4",
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_component_missing_courtyard_warning",
+  "pcb_component_missing_courtyard_warning_id": "pcb_component_missing_courtyard_warning_5",
+  "warning_type": "pcb_component_missing_courtyard_warning",
+  "message": "R4 has no courtyard",
+  "pcb_component_id": "pcb_component_5",
+  "source_component_id": "source_component_5",
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_component_missing_courtyard_warning",
+  "pcb_component_missing_courtyard_warning_id": "pcb_component_missing_courtyard_warning_6",
+  "warning_type": "pcb_component_missing_courtyard_warning",
+  "message": "R5 has no courtyard",
+  "pcb_component_id": "pcb_component_6",
+  "source_component_id": "source_component_6",
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_component_missing_courtyard_warning",
+  "pcb_component_missing_courtyard_warning_id": "pcb_component_missing_courtyard_warning_7",
+  "warning_type": "pcb_component_missing_courtyard_warning",
+  "message": "D1 has no courtyard",
+  "pcb_component_id": "pcb_component_7",
+  "source_component_id": "source_component_7",
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_component_missing_courtyard_warning",
+  "pcb_component_missing_courtyard_warning_id": "pcb_component_missing_courtyard_warning_8",
+  "warning_type": "pcb_component_missing_courtyard_warning",
+  "message": "C1 has no courtyard",
+  "pcb_component_id": "pcb_component_8",
+  "source_component_id": "source_component_8",
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_component_missing_courtyard_warning",
+  "pcb_component_missing_courtyard_warning_id": "pcb_component_missing_courtyard_warning_9",
+  "warning_type": "pcb_component_missing_courtyard_warning",
+  "message": "R6 has no courtyard",
+  "pcb_component_id": "pcb_component_9",
+  "source_component_id": "source_component_9",
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_component_missing_courtyard_warning",
+  "pcb_component_missing_courtyard_warning_id": "pcb_component_missing_courtyard_warning_10",
+  "warning_type": "pcb_component_missing_courtyard_warning",
+  "message": "D3 has no courtyard",
+  "pcb_component_id": "pcb_component_10",
+  "source_component_id": "source_component_10",
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_component_missing_courtyard_warning",
+  "pcb_component_missing_courtyard_warning_id": "pcb_component_missing_courtyard_warning_11",
+  "warning_type": "pcb_component_missing_courtyard_warning",
+  "message": "D2 has no courtyard",
+  "pcb_component_id": "pcb_component_11",
+  "source_component_id": "source_component_11",
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_component_missing_courtyard_warning",
+  "pcb_component_missing_courtyard_warning_id": "pcb_component_missing_courtyard_warning_12",
+  "warning_type": "pcb_component_missing_courtyard_warning",
+  "message": "J4 has no courtyard",
+  "pcb_component_id": "pcb_component_12",
+  "source_component_id": "source_component_12",
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_component_missing_courtyard_warning",
+  "pcb_component_missing_courtyard_warning_id": "pcb_component_missing_courtyard_warning_13",
+  "warning_type": "pcb_component_missing_courtyard_warning",
+  "message": "J3 has no courtyard",
+  "pcb_component_id": "pcb_component_13",
+  "source_component_id": "source_component_13",
+  "subcircuit_id": "subcircuit_source_group_0"
+ },
+ {
+  "type": "pcb_autorouting_error",
+  "pcb_autorouting_error_id": "pcb_autorouting_error_0",
+  "pcb_error_id": "pcb_autorouting_skipped_placement_errors_subcircuit_source_group_0",
+  "error_type": "pcb_autorouting_error",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "message": "Autorouting was skipped because 3 PCB placement errors were found. Fix the placement errors or set placementDrcChecksDisabled to true to route anyway."
+ },
+ {
+  "type": "pcb_autorouting_error",
+  "pcb_autorouting_error_id": "pcb_autorouting_error_1",
+  "pcb_error_id": "pcb_autorouting_skipped_trace_length_violations_subcircuit_source_group_0",
+  "error_type": "pcb_autorouting_error",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "message": "Autorouting was skipped because the 1mm maximum length for U2.4 to C3.1 cannot be satisfied: its endpoints are 11.36mm apart (2 additional violations)."
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_0",
+  "message": "Ports [J4.plus5V, C2.pin1] are not connected together through the same net.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_27",
+   "pcb_port_6"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_12",
+   "pcb_component_2"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_1",
+  "message": "Ports [C2.pin1, U2.plusVin] are not connected together through the same net.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_6",
+   "pcb_port_3"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_2",
+   "pcb_component_1"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_2",
+  "message": "Ports [U2.plusVout, C3.pin1] are not connected together through the same net.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_4",
+   "pcb_port_8"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_1",
+   "pcb_component_3"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_3",
+  "message": "Ports [C3.pin1, IC1.Vplus] are not connected together through the same net.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_8",
+   "pcb_port_10"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_3",
+   "pcb_component_4"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_4",
+  "message": "Ports [IC1.R, R4.pin2] are not connected together through the same net.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_11",
+   "pcb_port_14"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_4",
+   "pcb_component_5"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_5",
+  "message": "Ports [R4.pin2, R5.pin2] are not connected together through the same net.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_14",
+   "pcb_port_16"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_5",
+   "pcb_component_6"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_6",
+  "message": "Ports [R4.pin1, IC1.Vminus] are not connected together through the same net.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_13",
+   "pcb_port_12"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_5",
+   "pcb_component_4"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_7",
+  "message": "Ports [IC1.Vminus, D1.pin1] are not connected together through the same net.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_12",
+   "pcb_port_17"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_4",
+   "pcb_component_7"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_8",
+  "message": "Ports [C1.pin2, D1.pin2] are not connected together through the same net.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_20",
+   "pcb_port_18"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_8",
+   "pcb_component_7"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_9",
+  "message": "Ports [D1.pin2, J1.MIC] are not connected together through the same net.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_18",
+   "pcb_port_0"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_7",
+   "pcb_component_0"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_10",
+  "message": "Ports [J1.MIC, R5.pin1] are not connected together through the same net.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_0",
+   "pcb_port_15"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_0",
+   "pcb_component_6"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_11",
+  "message": "Ports [J3.SIG, C1.pin1] are not connected together through the same net.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_29",
+   "pcb_port_19"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_13",
+   "pcb_component_8"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_12",
+  "message": "Ports [C1.pin1, R6.pin1] are not connected together through the same net.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_19",
+   "pcb_port_21"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_8",
+   "pcb_component_9"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_13",
+  "message": "Ports [R6.pin1, D2.pin2] are not connected together through the same net.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_21",
+   "pcb_port_26"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_9",
+   "pcb_component_11"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_14",
+  "message": "Ports [D2.pin1, D3.pin1] are not connected together through the same net.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_25",
+   "pcb_port_23"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_11",
+   "pcb_component_10"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_15",
+  "message": "Port [J4.GND] is not connected to net [GND] by a PCB trace.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_28"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_12"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_16",
+  "message": "Port [C2.pin2] is not connected to net [GND] by a PCB trace.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_7"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_2"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_17",
+  "message": "Port [U2.minusVin] is not connected to net [GND] by a PCB trace.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_2"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_1"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_18",
+  "message": "Port [U2.minusVout] is not connected to net [GND] by a PCB trace.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_5"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_1"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_19",
+  "message": "Port [C3.pin2] is not connected to net [GND] by a PCB trace.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_9"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_3"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_20",
+  "message": "Port [D3.pin2] is not connected to net [GND] by a PCB trace.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_24"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_10"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_21",
+  "message": "Port [R6.pin2] is not connected to net [GND] by a PCB trace.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_22"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_9"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_22",
+  "message": "Port [J1.GND] is not connected to net [GND] by a PCB trace.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_1"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_0"
+  ]
+ },
+ {
+  "type": "pcb_port_not_connected_error",
+  "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_23",
+  "message": "Port [J3.GND] is not connected to net [GND] by a PCB trace.",
+  "error_type": "pcb_port_not_connected_error",
+  "pcb_port_ids": [
+   "pcb_port_30"
+  ],
+  "pcb_component_ids": [
+   "pcb_component_13"
+  ]
+ },
+ {
+  "type": "pcb_trace_missing_error",
+  "pcb_trace_missing_error_id": "pcb_trace_missing_error_0",
+  "error_type": "pcb_trace_missing_error",
+  "message": "Trace [J4.1 to C2.1] is not connected (it has no PCB trace)",
+  "source_trace_id": "source_trace_0",
+  "pcb_component_ids": [
+   "pcb_component_12",
+   "pcb_component_2"
+  ],
+  "pcb_port_ids": [
+   "pcb_port_27",
+   "pcb_port_6"
+  ]
+ },
+ {
+  "type": "pcb_trace_missing_error",
+  "pcb_trace_missing_error_id": "pcb_trace_missing_error_1",
+  "error_type": "pcb_trace_missing_error",
+  "message": "Trace [C2.1 to U2.2] is not connected (it has no PCB trace)",
+  "source_trace_id": "source_trace_1",
+  "pcb_component_ids": [
+   "pcb_component_2",
+   "pcb_component_1"
+  ],
+  "pcb_port_ids": [
+   "pcb_port_6",
+   "pcb_port_3"
+  ]
+ },
+ {
+  "type": "pcb_trace_missing_error",
+  "pcb_trace_missing_error_id": "pcb_trace_missing_error_2",
+  "error_type": "pcb_trace_missing_error",
+  "message": "Trace [U2.4 to C3.1] is not connected (it has no PCB trace)",
+  "source_trace_id": "source_trace_2",
+  "pcb_component_ids": [
+   "pcb_component_1",
+   "pcb_component_3"
+  ],
+  "pcb_port_ids": [
+   "pcb_port_4",
+   "pcb_port_8"
+  ]
+ },
+ {
+  "type": "pcb_trace_missing_error",
+  "pcb_trace_missing_error_id": "pcb_trace_missing_error_3",
+  "error_type": "pcb_trace_missing_error",
+  "message": "Trace [C3.1 to IC1.1] is not connected (it has no PCB trace)",
+  "source_trace_id": "source_trace_3",
+  "pcb_component_ids": [
+   "pcb_component_3",
+   "pcb_component_4"
+  ],
+  "pcb_port_ids": [
+   "pcb_port_8",
+   "pcb_port_10"
+  ]
+ },
+ {
+  "type": "pcb_trace_missing_error",
+  "pcb_trace_missing_error_id": "pcb_trace_missing_error_4",
+  "error_type": "pcb_trace_missing_error",
+  "message": "Trace [IC1.2 to R4.pin2] is not connected (it has no PCB trace)",
+  "source_trace_id": "source_trace_4",
+  "pcb_component_ids": [
+   "pcb_component_4",
+   "pcb_component_5"
+  ],
+  "pcb_port_ids": [
+   "pcb_port_11",
+   "pcb_port_14"
+  ]
+ },
+ {
+  "type": "pcb_trace_missing_error",
+  "pcb_trace_missing_error_id": "pcb_trace_missing_error_5",
+  "error_type": "pcb_trace_missing_error",
+  "message": "Trace [R4.pin2 to R5.2] is not connected (it has no PCB trace)",
+  "source_trace_id": "source_trace_5",
+  "pcb_component_ids": [
+   "pcb_component_5",
+   "pcb_component_6"
+  ],
+  "pcb_port_ids": [
+   "pcb_port_14",
+   "pcb_port_16"
+  ]
+ },
+ {
+  "type": "pcb_trace_missing_error",
+  "pcb_trace_missing_error_id": "pcb_trace_missing_error_6",
+  "error_type": "pcb_trace_missing_error",
+  "message": "Trace [R4.pin1 to IC1.3] is not connected (it has no PCB trace)",
+  "source_trace_id": "source_trace_6",
+  "pcb_component_ids": [
+   "pcb_component_5",
+   "pcb_component_4"
+  ],
+  "pcb_port_ids": [
+   "pcb_port_13",
+   "pcb_port_12"
+  ]
+ },
+ {
+  "type": "pcb_trace_missing_error",
+  "pcb_trace_missing_error_id": "pcb_trace_missing_error_7",
+  "error_type": "pcb_trace_missing_error",
+  "message": "Trace [IC1.3 to D1.anode] is not connected (it has no PCB trace)",
+  "source_trace_id": "source_trace_7",
+  "pcb_component_ids": [
+   "pcb_component_4",
+   "pcb_component_7"
+  ],
+  "pcb_port_ids": [
+   "pcb_port_12",
+   "pcb_port_17"
+  ]
+ },
+ {
+  "type": "pcb_trace_missing_error",
+  "pcb_trace_missing_error_id": "pcb_trace_missing_error_8",
+  "error_type": "pcb_trace_missing_error",
+  "message": "Trace [C1.2 to D1.cathode] is not connected (it has no PCB trace)",
+  "source_trace_id": "source_trace_8",
+  "pcb_component_ids": [
+   "pcb_component_8",
+   "pcb_component_7"
+  ],
+  "pcb_port_ids": [
+   "pcb_port_20",
+   "pcb_port_18"
+  ]
+ },
+ {
+  "type": "pcb_trace_missing_error",
+  "pcb_trace_missing_error_id": "pcb_trace_missing_error_9",
+  "error_type": "pcb_trace_missing_error",
+  "message": "Trace [D1.cathode to J1.1] is not connected (it has no PCB trace)",
+  "source_trace_id": "source_trace_9",
+  "pcb_component_ids": [
+   "pcb_component_7",
+   "pcb_component_0"
+  ],
+  "pcb_port_ids": [
+   "pcb_port_18",
+   "pcb_port_0"
+  ]
+ },
+ {
+  "type": "pcb_trace_missing_error",
+  "pcb_trace_missing_error_id": "pcb_trace_missing_error_10",
+  "error_type": "pcb_trace_missing_error",
+  "message": "Trace [J1.1 to R5.1] is not connected (it has no PCB trace)",
+  "source_trace_id": "source_trace_10",
+  "pcb_component_ids": [
+   "pcb_component_0",
+   "pcb_component_6"
+  ],
+  "pcb_port_ids": [
+   "pcb_port_0",
+   "pcb_port_15"
+  ]
+ },
+ {
+  "type": "pcb_trace_missing_error",
+  "pcb_trace_missing_error_id": "pcb_trace_missing_error_11",
+  "error_type": "pcb_trace_missing_error",
+  "message": "Trace [J3.1 to C1.1] is not connected (it has no PCB trace)",
+  "source_trace_id": "source_trace_11",
+  "pcb_component_ids": [
+   "pcb_component_13",
+   "pcb_component_8"
+  ],
+  "pcb_port_ids": [
+   "pcb_port_29",
+   "pcb_port_19"
+  ]
+ },
+ {
+  "type": "pcb_trace_missing_error",
+  "pcb_trace_missing_error_id": "pcb_trace_missing_error_12",
+  "error_type": "pcb_trace_missing_error",
+  "message": "Trace [C1.1 to R6.1] is not connected (it has no PCB trace)",
+  "source_trace_id": "source_trace_12",
+  "pcb_component_ids": [
+   "pcb_component_8",
+   "pcb_component_9"
+  ],
+  "pcb_port_ids": [
+   "pcb_port_19",
+   "pcb_port_21"
+  ]
+ },
+ {
+  "type": "pcb_trace_missing_error",
+  "pcb_trace_missing_error_id": "pcb_trace_missing_error_13",
+  "error_type": "pcb_trace_missing_error",
+  "message": "Trace [R6.1 to D2.anode] is not connected (it has no PCB trace)",
+  "source_trace_id": "source_trace_13",
+  "pcb_component_ids": [
+   "pcb_component_9",
+   "pcb_component_11"
+  ],
+  "pcb_port_ids": [
+   "pcb_port_21",
+   "pcb_port_26"
+  ]
+ },
+ {
+  "type": "pcb_trace_missing_error",
+  "pcb_trace_missing_error_id": "pcb_trace_missing_error_14",
+  "error_type": "pcb_trace_missing_error",
+  "message": "Trace [D2.cathode to D3.cathode] is not connected (it has no PCB trace)",
+  "source_trace_id": "source_trace_14",
+  "pcb_component_ids": [
+   "pcb_component_11",
+   "pcb_component_10"
+  ],
+  "pcb_port_ids": [
+   "pcb_port_25",
+   "pcb_port_23"
+  ]
+ },
+ {
+  "type": "source_missing_manufacturer_part_number_warning",
+  "source_missing_manufacturer_part_number_warning_id": "source_missing_manufacturer_part_number_warning_0",
+  "source_component_id": "source_component_0",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_missing_manufacturer_part_number_warning",
+  "message": "<chip#0 name=\".J1\" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace."
+ },
+ {
+  "type": "source_missing_manufacturer_part_number_warning",
+  "source_missing_manufacturer_part_number_warning_id": "source_missing_manufacturer_part_number_warning_1",
+  "source_component_id": "source_component_1",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_missing_manufacturer_part_number_warning",
+  "message": "<chip#3 name=\".U2\" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace."
+ },
+ {
+  "type": "source_missing_manufacturer_part_number_warning",
+  "source_missing_manufacturer_part_number_warning_id": "source_missing_manufacturer_part_number_warning_2",
+  "source_component_id": "source_component_4",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_missing_manufacturer_part_number_warning",
+  "message": "<chip#14 name=\".IC1\" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace."
+ },
+ {
+  "type": "source_missing_manufacturer_part_number_warning",
+  "source_missing_manufacturer_part_number_warning_id": "source_missing_manufacturer_part_number_warning_3",
+  "source_component_id": "source_component_5",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_missing_manufacturer_part_number_warning",
+  "message": "<potentiometer#18 name=\".R4\" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace."
+ },
+ {
+  "type": "source_missing_manufacturer_part_number_warning",
+  "source_missing_manufacturer_part_number_warning_id": "source_missing_manufacturer_part_number_warning_4",
+  "source_component_id": "source_component_7",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_missing_manufacturer_part_number_warning",
+  "message": "<diode#24 name=\".D1\" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace."
+ },
+ {
+  "type": "source_missing_manufacturer_part_number_warning",
+  "source_missing_manufacturer_part_number_warning_id": "source_missing_manufacturer_part_number_warning_5",
+  "source_component_id": "source_component_10",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_missing_manufacturer_part_number_warning",
+  "message": "<diode#33 name=\".D3\" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace."
+ },
+ {
+  "type": "source_missing_manufacturer_part_number_warning",
+  "source_missing_manufacturer_part_number_warning_id": "source_missing_manufacturer_part_number_warning_6",
+  "source_component_id": "source_component_11",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_missing_manufacturer_part_number_warning",
+  "message": "<diode#36 name=\".D2\" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace."
+ },
+ {
+  "type": "source_missing_manufacturer_part_number_warning",
+  "source_missing_manufacturer_part_number_warning_id": "source_missing_manufacturer_part_number_warning_7",
+  "source_component_id": "source_component_12",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_missing_manufacturer_part_number_warning",
+  "message": "<chip#39 name=\".J4\" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace."
+ },
+ {
+  "type": "source_missing_manufacturer_part_number_warning",
+  "source_missing_manufacturer_part_number_warning_id": "source_missing_manufacturer_part_number_warning_8",
+  "source_component_id": "source_component_13",
+  "subcircuit_id": "subcircuit_source_group_0",
+  "warning_type": "source_missing_manufacturer_part_number_warning",
+  "message": "<chip#42 name=\".J3\" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace."
+ }
+]

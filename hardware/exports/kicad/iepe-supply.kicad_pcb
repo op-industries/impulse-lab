@@ -1,0 +1,2330 @@
+(kicad_pcb
+  (version 20241229)
+  (generator circuit-json-to-kicad)
+  (generator_version 0.0.1)
+  (general
+    (thickness 1.6)
+  )
+  (paper
+    A4
+  )
+  (layers
+    (0 "F.Cu" signal)
+    (31 "B.Cu" signal)
+    (32 "B.Adhes" user)
+    (33 "F.Adhes" user)
+    (34 "B.Paste" user)
+    (35 "F.Paste" user)
+    (36 "B.SilkS" user)
+    (37 "F.SilkS" user)
+    (38 "B.Mask" user)
+    (39 "F.Mask" user)
+    (40 "Dwgs.User" user)
+    (41 "Cmts.User" user)
+    (42 "Eco1.User" user)
+    (43 "Eco2.User" user)
+    (44 "Edge.Cuts" user)
+    (45 "Margin" user)
+    (46 "B.CrtYd" user)
+    (47 "F.CrtYd" user)
+    (48 "B.Fab" user)
+    (49 "F.Fab" user)
+  )
+  (setup
+    (pad_to_mask_clearance 0)
+  )
+  (net 0 "")
+  (net 1 "J4.1 to C2.1")
+  (net 2 "U2.4 to C3.1")
+  (net 3 "IC1.2 to R4.pin2")
+  (net 4 "R4.pin1 to IC1.3")
+  (net 5 "C1.2 to D1.cathode")
+  (net 6 "J3.1 to C1.1")
+  (net 7 "D2.cathode to D3.cathode")
+  (net 8 "GND")
+  (footprint
+    "tscircuit:chip"
+    (layer F.Cu)
+    (uuid 16e11332-54cf-5f0e-3f80-2eb22c30438e)
+    (at 89.84 80.5 0)
+    (attr through_hole)
+    (property "Reference" "J1"
+      (at 0 -3 0)
+      (layer F.SilkS)
+      (hide yes)
+      (uuid 76011660-48dd-4d01-1bb9-83a2116a45bd)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Value" ""
+      (at 0 3 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 467a4a20-61c1-6901-7d08-87e267b0593d)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 6c9dd7e0-663e-5ec1-391a-95620bf6cc03)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Description" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 16c4bcc0-75e4-51c1-028d-604270c9913d)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Supplier Part Number" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 004a928c-621d-6f94-3b7a-8e4c26ed73d4)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text
+      user
+      "J1 BNC"
+      (at 0 -3.5 0)
+      (layer F.SilkS)
+      (effects
+        (font
+          (size 1.2 1.2)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_line
+      (start -7.25 6.5)
+      (end 7.25 6.5)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 7.25 6.5)
+      (end 7.25 -6.5)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 7.25 -6.5)
+      (end -7.25 -6.5)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start -7.25 -6.5)
+      (end -7.25 6.5)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (pad "1" thru_hole circle
+      (at 1.2699999999999996 4.5 0)
+      (size 1.8 1.8)
+      (drill 0.95)
+      (layers *.Cu *.Mask)
+      (net 5 "C1.2 to D1.cathode")
+      (uuid 1f3f9f60-2745-03bf-6dc9-a6de4bb1b603)
+    )
+    (pad "2" thru_hole circle
+      (at -1.2699999999999996 4.5 0)
+      (size 1.8 1.8)
+      (drill 0.95)
+      (layers *.Cu *.Mask)
+      (net 8 "GND")
+      (uuid 46aea3da-4361-1d06-328f-221a57809ec6)
+    )
+    (pad "3" thru_hole circle
+      (at -5.08 0 0)
+      (size 3.2 3.2)
+      (drill 2.05)
+      (layers *.Cu *.Mask)
+      (net 8 "GND")
+      (uuid 343b2a18-40a3-abf8-4d0c-2dd85974afb8)
+    )
+    (pad "4" thru_hole circle
+      (at 5.08 0 0)
+      (size 3.2 3.2)
+      (drill 2.05)
+      (layers *.Cu *.Mask)
+      (net 8 "GND")
+      (uuid 4ea93ec0-56e6-835f-0389-ba825df9f863)
+    )
+  )
+  (footprint
+    "tscircuit:chip"
+    (layer F.Cu)
+    (uuid 3a26a730-7b83-8590-431f-9c1001c2bdb0)
+    (at 112.7 101.27 0)
+    (attr through_hole)
+    (property "Reference" "J3"
+      (at 0 -3 0)
+      (layer F.SilkS)
+      (hide yes)
+      (uuid 7282ec60-6059-4a41-3335-80e20611b783)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Value" ""
+      (at 0 3 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 7858e9a0-5d11-cabf-41ca-abde26838cfd)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 5521daa0-7dba-5c01-5096-92a22372c943)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Description" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 5911b700-3397-5781-3fbf-99fe4ce97483)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Supplier Part Number" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 73c0cff8-29d7-2de8-3890-d438650729a8)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text
+      user
+      "J3 ADC"
+      (at 0 2.8000000000000003 0)
+      (layer F.SilkS)
+      (effects
+        (font
+          (size 1.1 1.1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_line
+      (start -2.5999999999999996 1.4)
+      (end 2.5999999999999996 1.4)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 2.5999999999999996 1.4)
+      (end 2.5999999999999996 -1.4)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 2.5999999999999996 -1.4)
+      (end -2.5999999999999996 -1.4)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start -2.5999999999999996 -1.4)
+      (end -2.5999999999999996 1.4)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (pad "1" thru_hole circle
+      (at -1.2699999999999996 0 0)
+      (size 1.9 1.9)
+      (drill 1)
+      (layers *.Cu *.Mask)
+      (net 6 "J3.1 to C1.1")
+      (uuid 10be5f30-441c-9dd0-6708-6530122d6830)
+    )
+    (pad "2" thru_hole circle
+      (at 1.2699999999999996 0 0)
+      (size 1.9 1.9)
+      (drill 1)
+      (layers *.Cu *.Mask)
+      (net 8 "GND")
+      (uuid 3955e700-7158-b601-1c07-5302394a0ffd)
+    )
+  )
+  (footprint
+    "tscircuit:chip"
+    (layer F.Cu)
+    (uuid 337513c0-4936-263f-5ef7-38be74b84b3d)
+    (at 115.24 108.89 0)
+    (attr through_hole)
+    (property "Reference" "J4"
+      (at 0 -3 0)
+      (layer F.SilkS)
+      (hide yes)
+      (uuid 193b1240-13e8-b71f-410c-807e6e3049dd)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Value" ""
+      (at 0 3 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 283d7c80-4384-9b61-5ecb-ba427a12d923)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 369c2400-0978-5aa1-23ab-6ebe50cf381d)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Description" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 7a383420-1270-da61-60e6-171e2bc2f763)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Supplier Part Number" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 52397ec6-102e-835a-7296-857a2b017866)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text
+      user
+      "J4 5V"
+      (at 0 2.8000000000000007 0)
+      (layer F.SilkS)
+      (effects
+        (font
+          (size 1.1 1.1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_line
+      (start -2.5999999999999996 1.4000000000000004)
+      (end 2.5999999999999996 1.4000000000000004)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 2.5999999999999996 1.4000000000000004)
+      (end 2.5999999999999996 -1.4000000000000004)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 2.5999999999999996 -1.4000000000000004)
+      (end -2.5999999999999996 -1.4000000000000004)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start -2.5999999999999996 -1.4000000000000004)
+      (end -2.5999999999999996 1.4000000000000004)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (pad "1" thru_hole circle
+      (at 1.2700000000000014 0 0)
+      (size 1.9 1.9)
+      (drill 1)
+      (layers *.Cu *.Mask)
+      (net 1 "J4.1 to C2.1")
+      (uuid 4050cbe0-1500-971f-6a51-fa1e405ca2e3)
+    )
+    (pad "2" thru_hole circle
+      (at -1.2699999999999996 0 0)
+      (size 1.9 1.9)
+      (drill 1)
+      (layers *.Cu *.Mask)
+      (net 8 "GND")
+      (uuid 67db2154-4349-e1ac-1191-1b54666c1854)
+    )
+  )
+  (footprint
+    "tscircuit:chip"
+    (layer F.Cu)
+    (uuid 51e22ad2-19ce-476e-7a81-46520ed0d412)
+    (at 112.7 85.5 0)
+    (attr through_hole)
+    (property "Reference" "U2"
+      (at 0 -3 0)
+      (layer F.SilkS)
+      (hide yes)
+      (uuid 25d34020-0750-893f-3474-529e61981bfd)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Value" ""
+      (at 0 3 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 30994720-1552-283f-05f4-f6a2213c1583)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 433451e0-1610-8881-1713-40de44370a3d)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Description" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 602fe580-2c79-2901-46dd-c87e45cb4603)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Supplier Part Number" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 7cafc460-1a47-c240-4820-3fe05577be00)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text
+      user
+      "U2 TMR1"
+      (at 0 -10 0)
+      (layer F.SilkS)
+      (effects
+        (font
+          (size 1.1 1.1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_line
+      (start -3.8000000000000007 8.5)
+      (end 3.8000000000000007 8.5)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 3.8000000000000007 8.5)
+      (end 3.8000000000000007 -8.5)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 3.8000000000000007 -8.5)
+      (end -3.8000000000000007 -8.5)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start -3.8000000000000007 -8.5)
+      (end -3.8000000000000007 8.5)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (pad "1" thru_hole circle
+      (at 0 -6.350000000000001 0)
+      (size 1.8 1.8)
+      (drill 0.9)
+      (layers *.Cu *.Mask)
+      (net 8 "GND")
+      (uuid 6371a760-0e20-4461-4731-1e9e637d7e63)
+    )
+    (pad "2" thru_hole circle
+      (at 0 -3.8099999999999987 0)
+      (size 1.8 1.8)
+      (drill 0.9)
+      (layers *.Cu *.Mask)
+      (net 1 "J4.1 to C2.1")
+      (uuid 52ca3b82-0210-c17e-56eb-be7e54394482)
+    )
+    (pad "4" thru_hole circle
+      (at 0 1.2699999999999996 0)
+      (size 1.8 1.8)
+      (drill 0.9)
+      (layers *.Cu *.Mask)
+      (net 2 "U2.4 to C3.1")
+      (uuid 4ade2f80-0a73-337f-5fc4-967e4aea0683)
+    )
+    (pad "6" thru_hole circle
+      (at 0 6.35 0)
+      (size 1.8 1.8)
+      (drill 0.9)
+      (layers *.Cu *.Mask)
+      (net 8 "GND")
+      (uuid 5bb102c0-0140-c4df-592f-79024c60491d)
+    )
+  )
+  (footprint
+    "tscircuit:capacitor"
+    (layer F.Cu)
+    (uuid 1bd47490-283c-f670-34a5-7850410dfa30)
+    (at 105 80.5 0)
+    (attr through_hole)
+    (property "Reference" "C2"
+      (at 0 -3 0)
+      (layer F.SilkS)
+      (hide yes)
+      (uuid 724dc0a0-608e-7601-336a-aca20646e343)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Value" "100uF"
+      (at 0 3 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 386be0e0-1d24-c1ff-01dd-a31e19697bc3)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 54ecaee0-7def-87c1-50cb-be6223a7f503)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Description" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 1e4b29c0-6e5d-e4c1-04f9-0cbe784ffe3d)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Supplier Part Number" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 0ae7ddc4-6d4f-dfe4-3048-1dfc321fe424)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text
+      user
+      "+"
+      (at -2.2 -2.1999999999999993 0)
+      (layer F.SilkS)
+      (effects
+        (font
+          (size 1.2 1.2)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text
+      reference
+      "C2"
+      (at 0 -4.199999999999999 0)
+      (layer F.SilkS)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_circle
+      (center 0 0)
+      (end 3.2 0)
+      (layer F.SilkS)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (fill no)
+    )
+    (pad "1" thru_hole circle
+      (at -1.27 0 0)
+      (size 1.8 1.8)
+      (drill 0.85)
+      (layers *.Cu *.Mask)
+      (net 1 "J4.1 to C2.1")
+      (uuid 4af8685e-5760-ea3e-63c9-6c1e7031edfe)
+    )
+    (pad "2" thru_hole circle
+      (at 1.2699999999999996 0 0)
+      (size 1.8 1.8)
+      (drill 0.85)
+      (layers *.Cu *.Mask)
+      (net 8 "GND")
+      (uuid 292252a0-2c2f-105f-7e7f-8ca2292e29a3)
+    )
+  )
+  (footprint
+    "tscircuit:capacitor"
+    (layer F.Cu)
+    (uuid 39938952-5dfc-78ae-0a73-855272e38352)
+    (at 105 89 0)
+    (attr through_hole)
+    (property "Reference" "C3"
+      (at 0 -3 0)
+      (layer F.SilkS)
+      (hide yes)
+      (uuid 19703e00-13b3-8b5f-40d7-54be6dfb1e1d)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Value" "100uF"
+      (at 0 3 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 682a8540-7c8e-5bdf-6147-3cfe46001e1d)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 36d14fc0-09ad-8661-2376-42fe509a0c5d)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Description" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 3f71a6e0-4d37-67a1-261f-89de668984a3)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Supplier Part Number" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 44ed8f06-58aa-6eda-09bd-93466c259566)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text
+      user
+      "+"
+      (at -2.2 -2.1999999999999993 0)
+      (layer F.SilkS)
+      (effects
+        (font
+          (size 1.2 1.2)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text
+      reference
+      "C3"
+      (at 0 4.3 0)
+      (layer F.SilkS)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_circle
+      (center 0 0)
+      (end 3.2 0)
+      (layer F.SilkS)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (fill no)
+    )
+    (pad "1" thru_hole circle
+      (at -1.27 0 0)
+      (size 1.8 1.8)
+      (drill 0.85)
+      (layers *.Cu *.Mask)
+      (net 2 "U2.4 to C3.1")
+      (uuid 7a7ddda0-7919-a080-6cb1-1ea060489cc0)
+    )
+    (pad "2" thru_hole circle
+      (at 1.2699999999999996 0 0)
+      (size 1.8 1.8)
+      (drill 0.85)
+      (layers *.Cu *.Mask)
+      (net 8 "GND")
+      (uuid 49f51080-0b5c-527f-60ad-b57e4a00e783)
+    )
+  )
+  (footprint
+    "tscircuit:chip"
+    (layer F.Cu)
+    (uuid 2b61d0c2-37ca-52a2-4432-d482509b5662)
+    (at 103.5 98 0)
+    (attr through_hole)
+    (property "Reference" "IC1"
+      (at 0 -3 0)
+      (layer F.SilkS)
+      (hide yes)
+      (uuid 4ea593ee-28af-ceb2-5ffa-ceae175a93f2)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Value" ""
+      (at 0 3 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 0d71f2a2-5b0e-afc2-5754-931e09b7d5fe)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 15ad01e6-72fd-9b7a-0457-c7267bad29c6)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Description" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 5948cd34-50d0-0bb4-4857-4a343fde88b4)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Supplier Part Number" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 20996ac0-0b31-acbf-0a36-11421f9dcf43)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text
+      reference
+      "IC1"
+      (at 0 4.7 0)
+      (layer F.SilkS)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_line
+      (start -2.2 3.6)
+      (end 2.2 3.6)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 2.2 3.6)
+      (end 2.2 -3.5999999999999996)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 2.2 -3.5999999999999996)
+      (end -2.2 -3.5999999999999996)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start -2.2 -3.5999999999999996)
+      (end -2.2 3.6)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (pad "1" thru_hole circle
+      (at 0 -2.54 0)
+      (size 1.7 1.7)
+      (drill 0.85)
+      (layers *.Cu *.Mask)
+      (net 2 "U2.4 to C3.1")
+      (uuid 6a1ef194-7687-7374-7d10-0aac70a788cc)
+    )
+    (pad "2" thru_hole circle
+      (at 0 0 0)
+      (size 1.7 1.7)
+      (drill 0.85)
+      (layers *.Cu *.Mask)
+      (net 3 "IC1.2 to R4.pin2")
+      (uuid 77f6cb26-25a1-32ba-3cc6-cf6660d12e7a)
+    )
+    (pad "3" thru_hole circle
+      (at 0 2.54 0)
+      (size 1.7 1.7)
+      (drill 0.85)
+      (layers *.Cu *.Mask)
+      (net 4 "R4.pin1 to IC1.3")
+      (uuid 4cbe36e0-0db2-0701-6822-44e23d6d7d3d)
+    )
+  )
+  (footprint
+    "tscircuit:potentiometer"
+    (layer F.Cu)
+    (uuid 2a2cad00-7b63-151f-20f2-d73e397d66a3)
+    (at 95.5 98 0)
+    (attr through_hole)
+    (property "Reference" "R4"
+      (at 0 -3 0)
+      (layer F.SilkS)
+      (hide yes)
+      (uuid 7949bd40-4c25-f3e1-1f02-2a820e219edd)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Value" "50Ω"
+      (at 0 3 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 460f9480-2ac8-759f-0f81-56be0bc5c823)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 69553100-6987-05a1-3c63-3c420f3f72e3)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Description" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 687e94e0-0ad8-5c9f-7e2f-4e1e0e79c063)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Supplier Part Number" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 1cb5c6d6-45b2-3b4a-57e5-c2960a823f8a)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text
+      reference
+      "R4"
+      (at 0 -2 0)
+      (layer F.SilkS)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_line
+      (start -3.4000000000000004 3.4)
+      (end 3.4 3.4)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 3.4 3.4)
+      (end 3.4 -3.4000000000000004)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 3.4 -3.4000000000000004)
+      (end -3.4000000000000004 -3.4000000000000004)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start -3.4000000000000004 -3.4000000000000004)
+      (end -3.4000000000000004 3.4)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (pad "2" thru_hole circle
+      (at 2.54 0 0)
+      (size 1.8 1.8)
+      (drill 0.9)
+      (layers *.Cu *.Mask)
+      (net 3 "IC1.2 to R4.pin2")
+      (uuid 13b4c820-6e25-0601-376a-bc1e230581c3)
+    )
+    (pad "1" thru_hole circle
+      (at -2.54 2.54 0)
+      (size 1.8 1.8)
+      (drill 0.9)
+      (layers *.Cu *.Mask)
+      (net 4 "R4.pin1 to IC1.3")
+      (uuid 2dfd9c00-239f-c65f-1941-f0be0ee41b1d)
+    )
+  )
+  (footprint
+    "tscircuit:diode"
+    (layer F.Cu)
+    (uuid 379dc7c0-4909-f27f-364e-53424a5966fd)
+    (at 94.8 90.5 0)
+    (attr through_hole)
+    (property "Reference" "D1"
+      (at 0 -3 0)
+      (layer F.SilkS)
+      (hide yes)
+      (uuid 1209e9e0-3f2d-b33f-6c51-7c9e668aba03)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Value" "D"
+      (at 0 3 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 66cbe920-4b84-ca3f-303d-ab5e14f68c7d)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 0b5727e0-21cc-a17f-4ef0-6ade7c14343d)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Description" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 00cdd380-7424-c4ff-1884-49825ad2a7fd)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Supplier Part Number" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 286d5c80-39fa-a5a0-639d-584001355620)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text
+      reference
+      "D1"
+      (at 0 -2.1999999999999993 0)
+      (layer F.SilkS)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_line
+      (start -2.999999999999999 1.1999999999999993)
+      (end 3 1.1999999999999993)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 3 1.1999999999999993)
+      (end 3 -1.1999999999999993)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 3 -1.1999999999999993)
+      (end -2.999999999999999 -1.1999999999999993)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start -2.999999999999999 -1.1999999999999993)
+      (end -2.999999999999999 1.1999999999999993)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start -2 1.1999999999999993)
+      (end -2 -1.1999999999999993)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (pad "1" thru_hole circle
+      (at 5.08 0 0)
+      (size 1.8 1.8)
+      (drill 0.85)
+      (layers *.Cu *.Mask)
+      (net 4 "R4.pin1 to IC1.3")
+      (uuid 5fd64760-45b9-7abf-14b6-c3226f270103)
+    )
+    (pad "2" thru_hole circle
+      (at -5.080000000000001 0 0)
+      (size 1.8 1.8)
+      (drill 0.85)
+      (layers *.Cu *.Mask)
+      (net 5 "C1.2 to D1.cathode")
+      (uuid 7610ecc0-20bf-89c1-3491-d93e761cc3c3)
+    )
+  )
+  (footprint
+    "tscircuit:resistor"
+    (layer F.Cu)
+    (uuid 4b62a960-33f5-9c61-4cb2-1dde32a627e3)
+    (at 102.5 108 0)
+    (attr through_hole)
+    (property "Reference" "R5"
+      (at 0 -3 0)
+      (layer F.SilkS)
+      (hide yes)
+      (uuid 0507bbe0-281c-0d7f-553f-d6de7d9c5fc3)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Value" "332Ω"
+      (at 0 3 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 5a86d1a0-75cd-f081-6eea-f09e53a3d1bd)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 2268cda0-0aba-fbbf-37de-c51e65028e7d)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Description" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 475817c0-2bfe-d9bf-60aa-34c212acbcbd)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Supplier Part Number" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 1d4fea6c-7fb7-ec8c-1de0-11544487f0cc)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text
+      reference
+      "R5"
+      (at 0 2.3000000000000007 0)
+      (layer F.SilkS)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_line
+      (start -3.2 1.1999999999999993)
+      (end 3.2 1.1999999999999993)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 3.2 1.1999999999999993)
+      (end 3.2 -1.2000000000000002)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 3.2 -1.2000000000000002)
+      (end -3.2 -1.2000000000000002)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start -3.2 -1.2000000000000002)
+      (end -3.2 1.1999999999999993)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (pad "1" thru_hole circle
+      (at -5.08 0 0)
+      (size 1.8 1.8)
+      (drill 0.85)
+      (layers *.Cu *.Mask)
+      (net 5 "C1.2 to D1.cathode")
+      (uuid 131f721a-06b6-f03a-05b1-91a6121a1386)
+    )
+    (pad "2" thru_hole circle
+      (at 5.08 0 0)
+      (size 1.8 1.8)
+      (drill 0.85)
+      (layers *.Cu *.Mask)
+      (net 3 "IC1.2 to R4.pin2")
+      (uuid 6e35f060-13c5-b27f-46aa-8b625ee536bd)
+    )
+  )
+  (footprint
+    "tscircuit:capacitor"
+    (layer F.Cu)
+    (uuid 5c4b5c16-4fe2-da36-437a-58563711d676)
+    (at 86.5 95 0)
+    (attr through_hole)
+    (property "Reference" "C1"
+      (at 0 -3 0)
+      (layer F.SilkS)
+      (hide yes)
+      (uuid 01f440c0-2b2f-889f-5853-51fe7a88e4a3)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Value" "1uF"
+      (at 0 3 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 26fdb900-4244-d7e1-5d8b-f6c278d315a3)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 1f555280-0dce-76df-3af2-403e6816099d)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Description" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 02db5360-707b-9e1f-1c2d-70625729811d)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Supplier Part Number" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 2f1dd37e-334a-2ea2-6a4d-cf3e07e5cd1e)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text
+      reference
+      "C1"
+      (at 0 -4.6 0)
+      (layer F.SilkS)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_line
+      (start -2.3000000000000007 3.6)
+      (end 2.3000000000000007 3.6)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 2.3000000000000007 3.6)
+      (end 2.3000000000000007 -3.5999999999999996)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 2.3000000000000007 -3.5999999999999996)
+      (end -2.3000000000000007 -3.5999999999999996)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start -2.3000000000000007 -3.5999999999999996)
+      (end -2.3000000000000007 3.6)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (pad "2" thru_hole circle
+      (at 0 -2.54 0)
+      (size 1.8 1.8)
+      (drill 0.85)
+      (layers *.Cu *.Mask)
+      (net 5 "C1.2 to D1.cathode")
+      (uuid 6f514f40-1006-f681-70a0-c3be0eb78203)
+    )
+    (pad "1" thru_hole circle
+      (at 0 2.54 0)
+      (size 1.8 1.8)
+      (drill 0.85)
+      (layers *.Cu *.Mask)
+      (net 6 "J3.1 to C1.1")
+      (uuid 25df71f4-1976-f014-0d0e-6e3400a5ec54)
+    )
+  )
+  (footprint
+    "tscircuit:resistor"
+    (layer F.Cu)
+    (uuid 222fc320-2c8d-98c1-36eb-6e6241494403)
+    (at 90.5 104.5 0)
+    (attr through_hole)
+    (property "Reference" "R6"
+      (at 0 -3 0)
+      (layer F.SilkS)
+      (hide yes)
+      (uuid 6f3a4580-63a1-f121-367e-27c2095a5e63)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Value" "10kΩ"
+      (at 0 3 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 04e2c840-1664-56a1-31ab-75824cf29463)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 51d933c0-7efc-fd1f-53df-398226bb7023)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Description" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 26319aa0-4d25-56df-3f83-b7a233d339dd)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Supplier Part Number" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 57559bae-4642-6232-1c25-9fee7e8da20e)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text
+      reference
+      "R6"
+      (at 0 -2.2 0)
+      (layer F.SilkS)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_line
+      (start -3.1999999999999993 1.2000000000000002)
+      (end 3.2 1.2000000000000002)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 3.2 1.2000000000000002)
+      (end 3.2 -1.2000000000000002)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 3.2 -1.2000000000000002)
+      (end -3.1999999999999993 -1.2000000000000002)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start -3.1999999999999993 -1.2000000000000002)
+      (end -3.1999999999999993 1.2000000000000002)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (pad "1" thru_hole circle
+      (at 5.08 0 0)
+      (size 1.8 1.8)
+      (drill 0.85)
+      (layers *.Cu *.Mask)
+      (net 6 "J3.1 to C1.1")
+      (uuid 2fdec0a6-3c47-4286-48af-c46655184646)
+    )
+    (pad "2" thru_hole circle
+      (at -5.08 0 0)
+      (size 1.8 1.8)
+      (drill 0.85)
+      (layers *.Cu *.Mask)
+      (net 8 "GND")
+      (uuid 1a4881e0-650f-c3e1-1b97-f65e63c04f63)
+    )
+  )
+  (footprint
+    "tscircuit:diode"
+    (layer F.Cu)
+    (uuid 15344920-0ad6-737f-0078-9dde09e537c3)
+    (at 90.5 110.5 0)
+    (attr through_hole)
+    (property "Reference" "D2"
+      (at 0 -3 0)
+      (layer F.SilkS)
+      (hide yes)
+      (uuid 79b414c0-4c90-4b61-1f6c-82020db7475d)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Value" "D"
+      (at 0 3 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 39ca7d00-5511-9be1-7058-bac27460265d)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 68ead980-69f1-5d21-3ccd-93c20fa9ca63)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Description" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 21f450a0-6ab4-bde1-08a2-339e7bf9251d)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Supplier Part Number" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 119854c2-7400-56e2-2997-a6fe38d05b22)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text
+      reference
+      "D2"
+      (at 0 -2.1999999999999993 0)
+      (layer F.SilkS)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_line
+      (start -3 1.3000000000000007)
+      (end 3 1.3000000000000007)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 3 1.3000000000000007)
+      (end 3 -1.3000000000000007)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 3 -1.3000000000000007)
+      (end -3 -1.3000000000000007)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start -3 -1.3000000000000007)
+      (end -3 1.3000000000000007)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start -2 1.3000000000000007)
+      (end -2 -1.3000000000000007)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (pad "1" thru_hole circle
+      (at 5.08 0 0)
+      (size 1.8 1.8)
+      (drill 0.9)
+      (layers *.Cu *.Mask)
+      (net 6 "J3.1 to C1.1")
+      (uuid 18eb64dc-0c82-e2fc-001a-611c0c4e20c4)
+    )
+    (pad "2" thru_hole circle
+      (at -5.08 0 0)
+      (size 1.8 1.8)
+      (drill 0.9)
+      (layers *.Cu *.Mask)
+      (net 7 "D2.cathode to D3.cathode")
+      (uuid 68a4c240-16b3-8381-69f4-36be15640f03)
+    )
+  )
+  (footprint
+    "tscircuit:diode"
+    (layer F.Cu)
+    (uuid 27234440-1cc5-6e9f-1267-98fe0809c35d)
+    (at 90.5 116.5 0)
+    (attr through_hole)
+    (property "Reference" "D3"
+      (at 0 -3 0)
+      (layer F.SilkS)
+      (hide yes)
+      (uuid 05721360-27b1-b5ff-54d5-7f5e7e06b743)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Value" "D"
+      (at 0 3 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 259f1ce0-0a57-fdff-10ef-20e22c363fc3)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 22d32520-0a50-a43f-3774-6d9e649836fd)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Description" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 431acdc0-498e-40c1-29c8-b0be62e05dc3)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Supplier Part Number" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 4b9e0604-51f9-f7dc-106e-0a4472d60c64)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text
+      reference
+      "D3"
+      (at 0 2.3999999999999986 0)
+      (layer F.SilkS)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_line
+      (start -3 1.3000000000000007)
+      (end 3 1.3000000000000007)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 3 1.3000000000000007)
+      (end 3 -1.3000000000000007)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 3 -1.3000000000000007)
+      (end -3 -1.3000000000000007)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start -3 -1.3000000000000007)
+      (end -3 1.3000000000000007)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start -2 1.3000000000000007)
+      (end -2 -1.3000000000000007)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (pad "1" thru_hole circle
+      (at -5.08 0 0)
+      (size 1.8 1.8)
+      (drill 0.9)
+      (layers *.Cu *.Mask)
+      (net 7 "D2.cathode to D3.cathode")
+      (uuid 5fd02a40-1f88-1b81-611f-9ebe1e38a703)
+    )
+    (pad "2" thru_hole circle
+      (at 5.08 0 0)
+      (size 1.8 1.8)
+      (drill 0.9)
+      (layers *.Cu *.Mask)
+      (net 8 "GND")
+      (uuid 0d90d7a0-19f9-5980-2661-db6032ca5d40)
+    )
+  )
+  (segment
+    (start 88.57 85)
+    (end 88.57 84.31)
+    (width 0.15)
+    (layer F.Cu)
+    (net 8)
+    (uuid 384f7300-4858-473f-36ff-fe8249a7bbbd)
+  )
+  (segment
+    (start 88.57 84.31)
+    (end 84.76 80.5)
+    (width 0.15)
+    (layer F.Cu)
+    (net 8)
+    (uuid 09cfeee0-008d-e6c1-0aeb-bc6215499203)
+  )
+  (segment
+    (start 106.27 80.5)
+    (end 107.62 79.15)
+    (width 0.15)
+    (layer F.Cu)
+    (net 8)
+    (uuid 574c0740-418a-f4c1-2bc9-e2421608cfc3)
+  )
+  (segment
+    (start 107.62 79.15)
+    (end 112.7 79.15)
+    (width 0.15)
+    (layer F.Cu)
+    (net 8)
+    (uuid 12424200-2803-547f-3dc4-66fe5385797d)
+  )
+  (segment
+    (start 112.7 91.85)
+    (end 109.12 91.85)
+    (width 0.15)
+    (layer F.Cu)
+    (net 8)
+    (uuid 0f661020-2527-229f-3ae8-351e50a9479d)
+  )
+  (segment
+    (start 109.12 91.85)
+    (end 106.27 89)
+    (width 0.15)
+    (layer F.Cu)
+    (net 8)
+    (uuid 169c9500-20fa-6aa1-2b58-404235b615e3)
+  )
+  (segment
+    (start 113.97 108.89)
+    (end 113.97 101.27)
+    (width 0.15)
+    (layer F.Cu)
+    (net 8)
+    (uuid 625ccb6c-0e9b-5334-7f93-71d40f746f8c)
+  )
+  (segment
+    (start 88.57 85)
+    (end 93.07 80.5)
+    (width 0.15)
+    (layer F.Cu)
+    (net 8)
+    (uuid 6e21c510-7a8a-46f0-790d-37306ca4b550)
+  )
+  (segment
+    (start 93.07 80.5)
+    (end 94.92 80.5)
+    (width 0.15)
+    (layer F.Cu)
+    (net 8)
+    (uuid 15a87920-5607-f920-3e47-94a02d68dda0)
+  )
+  (segment
+    (start 106.27 80.5)
+    (end 106.27 89)
+    (width 0.15)
+    (layer B.Cu)
+    (net 8)
+    (uuid 610e14ee-0aa2-5d52-7652-cf921dfcbe2e)
+  )
+  (segment
+    (start 112.7 91.85)
+    (end 112.7 100)
+    (width 0.15)
+    (layer F.Cu)
+    (net 8)
+    (uuid 7f01bb62-1351-4922-585f-291e3bf064a2)
+  )
+  (segment
+    (start 112.7 100)
+    (end 113.97 101.27)
+    (width 0.15)
+    (layer F.Cu)
+    (net 8)
+    (uuid 23a77a42-6504-58a2-599e-c8fe1841ea9e)
+  )
+  (segment
+    (start 106.27 80.5)
+    (end 105.1379563651787 79.3679563651787)
+    (width 0.15)
+    (layer F.Cu)
+    (net 8)
+    (uuid 69f47760-37c3-847f-2684-7fa27b337c3d)
+  )
+  (segment
+    (start 105.1379563651787 79.3679563651787)
+    (end 96.0520436348213 79.3679563651787)
+    (width 0.15)
+    (layer F.Cu)
+    (net 8)
+    (uuid 0e4a9ce0-368e-3a1f-5ed1-d75e78ea8b63)
+  )
+  (segment
+    (start 96.0520436348213 79.3679563651787)
+    (end 94.92 80.5)
+    (width 0.15)
+    (layer F.Cu)
+    (net 8)
+    (uuid 311ce620-7bdf-2e21-28db-42622a28a95d)
+  )
+  (segment
+    (start 95.58 116.5)
+    (end 85.42 106.34)
+    (width 0.15)
+    (layer F.Cu)
+    (net 8)
+    (uuid 082881c0-1de9-943f-33aa-a6be496bb93d)
+  )
+  (segment
+    (start 85.42 106.34)
+    (end 85.42 104.5)
+    (width 0.15)
+    (layer F.Cu)
+    (net 8)
+    (uuid 47ed2ee0-5dae-415f-736f-53de76cf99a3)
+  )
+  (segment
+    (start 85.42 104.5)
+    (end 85.42 88.15)
+    (width 0.15)
+    (layer F.Cu)
+    (net 8)
+    (uuid 4a0d86be-08b0-a85e-38ac-36027a091462)
+  )
+  (segment
+    (start 85.42 88.15)
+    (end 88.57 85)
+    (width 0.15)
+    (layer F.Cu)
+    (net 8)
+    (uuid 0018c0e0-7f3f-84e1-0168-355e7df01063)
+  )
+  (segment
+    (start 85.42 110.5)
+    (end 85.42 116.5)
+    (width 0.15)
+    (layer F.Cu)
+    (net 7)
+    (uuid 3990a050-7aed-7eb0-43b5-a2f00258c490)
+  )
+  (segment
+    (start 95.58 104.5)
+    (end 95.58 110.5)
+    (width 0.15)
+    (layer F.Cu)
+    (net 6)
+    (uuid 4722b818-05c5-d9b8-3b97-04a87cf3e308)
+  )
+  (segment
+    (start 86.5 97.54)
+    (end 93.46 104.5)
+    (width 0.15)
+    (layer F.Cu)
+    (net 6)
+    (uuid 543ef2e0-5e9c-c881-68fa-9e22735873c3)
+  )
+  (segment
+    (start 93.46 104.5)
+    (end 95.58 104.5)
+    (width 0.15)
+    (layer F.Cu)
+    (net 6)
+    (uuid 26a33ff4-6800-1e54-56a3-034c154624ec)
+  )
+  (segment
+    (start 111.43 101.27)
+    (end 108.2 104.5)
+    (width 0.15)
+    (layer B.Cu)
+    (net 6)
+    (uuid 2040b02e-3d5e-1252-6503-2b2e076468ae)
+  )
+  (segment
+    (start 108.2 104.5)
+    (end 95.58 104.5)
+    (width 0.15)
+    (layer B.Cu)
+    (net 6)
+    (uuid 318761c6-0fd5-7c9a-5132-5afa6d70c6a6)
+  )
+  (segment
+    (start 86.5 92.46)
+    (end 88.46000000000001 90.5)
+    (width 0.15)
+    (layer F.Cu)
+    (net 5)
+    (uuid 5d046ada-0829-6dda-4cb1-8f265e7373da)
+  )
+  (segment
+    (start 88.46000000000001 90.5)
+    (end 89.72 90.5)
+    (width 0.15)
+    (layer F.Cu)
+    (net 5)
+    (uuid 45e8aa1a-0ef2-52e6-63cd-4fe64757b31a)
+  )
+  (segment
+    (start 89.72 90.5)
+    (end 89.72 86.39)
+    (width 0.15)
+    (layer F.Cu)
+    (net 5)
+    (uuid 640ac340-6e68-98e1-78c6-6e827cdbbbdd)
+  )
+  (segment
+    (start 89.72 86.39)
+    (end 91.11 85)
+    (width 0.15)
+    (layer F.Cu)
+    (net 5)
+    (uuid 72b3af20-0df4-0b1f-7164-3aa20f437f9d)
+  )
+  (segment
+    (start 86.5 92.46)
+    (end 91.85784555881222 97.81784555881221)
+    (width 0.15)
+    (layer B.Cu)
+    (net 5)
+    (uuid 5951afa0-04f6-5481-633e-58a23e79a33d)
+  )
+  (segment
+    (start 91.85784555881222 97.81784555881221)
+    (end 91.85784555881222 102.99060014742498)
+    (width 0.15)
+    (layer B.Cu)
+    (net 5)
+    (uuid 42dc8f20-3990-049f-3043-7a1e26f6ef9d)
+  )
+  (segment
+    (start 91.85784555881222 102.99060014742498)
+    (end 96.86724541138723 108)
+    (width 0.15)
+    (layer B.Cu)
+    (net 5)
+    (uuid 6e273a20-46c4-fa7f-044e-d0e24f629c43)
+  )
+  (segment
+    (start 96.86724541138723 108)
+    (end 97.42 108)
+    (width 0.15)
+    (layer B.Cu)
+    (net 5)
+    (uuid 591beefc-3d95-2ddc-220e-6cbc0687ab9c)
+  )
+  (segment
+    (start 92.96 100.54)
+    (end 103.5 100.54)
+    (width 0.15)
+    (layer F.Cu)
+    (net 4)
+    (uuid 2f337988-2e6b-48f8-73f5-f48816573208)
+  )
+  (segment
+    (start 103.5 100.54)
+    (end 99.88 96.92)
+    (width 0.15)
+    (layer B.Cu)
+    (net 4)
+    (uuid 32fc0280-48bd-14ff-5e7e-277e743f39fd)
+  )
+  (segment
+    (start 99.88 96.92)
+    (end 99.88 90.5)
+    (width 0.15)
+    (layer B.Cu)
+    (net 4)
+    (uuid 66944f60-70f2-2501-7b4f-faa27a522fbd)
+  )
+  (segment
+    (start 103.5 98)
+    (end 98.04 98)
+    (width 0.15)
+    (layer F.Cu)
+    (net 3)
+    (uuid 78f5d024-1e9a-31dc-49d5-cc244dba35dc)
+  )
+  (segment
+    (start 103.5 98)
+    (end 107.58 102.08)
+    (width 0.15)
+    (layer F.Cu)
+    (net 3)
+    (uuid 559b9fc0-5ff9-7561-6a57-4b0274b520a3)
+  )
+  (segment
+    (start 107.58 102.08)
+    (end 107.58 108)
+    (width 0.15)
+    (layer F.Cu)
+    (net 3)
+    (uuid 2d525780-1791-4501-01d0-328213f0dffd)
+  )
+  (segment
+    (start 103.73 89)
+    (end 103.5 89.23)
+    (width 0.15)
+    (layer F.Cu)
+    (net 2)
+    (uuid 62fc00ce-3153-8cf2-3a5c-e54e59f2a872)
+  )
+  (segment
+    (start 103.5 89.23)
+    (end 103.5 95.46)
+    (width 0.15)
+    (layer F.Cu)
+    (net 2)
+    (uuid 07ffa75a-395d-3706-7aba-156643e90c3a)
+  )
+  (segment
+    (start 112.7 86.77)
+    (end 105.96000000000001 86.77)
+    (width 0.15)
+    (layer F.Cu)
+    (net 2)
+    (uuid 0b0fee00-5327-92c1-64c0-c87e1ca923bd)
+  )
+  (segment
+    (start 105.96000000000001 86.77)
+    (end 103.73 89)
+    (width 0.15)
+    (layer F.Cu)
+    (net 2)
+    (uuid 4f0759c0-6a74-0321-23ef-60022295431d)
+  )
+  (segment
+    (start 103.73 80.5)
+    (end 104.92 81.69)
+    (width 0.15)
+    (layer F.Cu)
+    (net 1)
+    (uuid 1e70ab20-08af-98a1-0d11-79de22d28c5d)
+  )
+  (segment
+    (start 104.92 81.69)
+    (end 112.7 81.69)
+    (width 0.15)
+    (layer F.Cu)
+    (net 1)
+    (uuid 16ba8de0-2c7b-a05f-423c-b2de57fdc55d)
+  )
+  (segment
+    (start 116.51 108.89)
+    (end 116.51 85.5)
+    (width 0.15)
+    (layer F.Cu)
+    (net 1)
+    (uuid 4c5c7cfc-5604-c084-079a-01fc6538c47c)
+  )
+  (segment
+    (start 116.51 85.5)
+    (end 112.7 81.69)
+    (width 0.15)
+    (layer F.Cu)
+    (net 1)
+    (uuid 06005c6e-475d-3ace-7745-e6d235e90872)
+  )
+  (gr_line
+    (start 80.99 126.63)
+    (end 119.01 126.63)
+    (width 0.1)
+    (layer Edge.Cuts)
+  )
+  (gr_line
+    (start 119.01 126.63)
+    (end 119.01 73.37)
+    (width 0.1)
+    (layer Edge.Cuts)
+  )
+  (gr_line
+    (start 119.01 73.37)
+    (end 80.99 73.37)
+    (width 0.1)
+    (layer Edge.Cuts)
+  )
+  (gr_line
+    (start 80.99 73.37)
+    (end 80.99 126.63)
+    (width 0.1)
+    (layer Edge.Cuts)
+  )
+  (gr_text
+    "IEPE SUPPLY REV B"
+    (at 100 122.5 0)
+    (layer F.SilkS)
+    (uuid 0190bc92-78e6-1f32-0fc4-7e2e6790e472)
+    (effects
+      (font
+        (size 1.6 1.6)
+        (thickness 0.3)
+      )
+    )
+  )
+)

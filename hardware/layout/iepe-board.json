@@ -1,0 +1,948 @@
+{
+  "meta": {
+    "title": "IEPE Supply Board",
+    "rev": "B (2026-12-11)",
+    "source": "Exact hole-for-hole & wire-for-wire conversion of IEPE-supply-board.fzz; parts corrected against Digi-Key PO",
+    "cols": 14,
+    "rows": 20,
+    "pitch": 2.54,
+    "margin": 2.5,
+    "notes": [
+      "14x20 perfboard @ 2.54mm (0.1in) pitch; estimated outer size 38.0 x 53.3mm.",
+      "Every component pin and blue jumper wire matches IEPE-supply-board.fzz hole-for-hole (0-indexed cols 0..13, rows 0..19).",
+      "J1 (Molex 0731385003 BNC) sits at top-left where the 2 mic wires landed: (2,1)=GND, (3,1)=MIC.",
+      "J2 (TMR 1-0515 5V->24V SIP-6) sits at col 12, rows 0..5 (matching the Fritzing diagram).",
+      "IC1 (LM234Z-3 TO-92) with R4 (50R trim), R5 (332R), D1 (1N457) forms TI's zero-TC constant-current source.",
+      "D2 (1N457) was off-board with dashed ratsnest wires in Fritzing; shown connected to (1,8) and (2,5).",
+      "J4 (USB 5V/GND) lands on the col 13 (+5V) and col 0 (GND) rails at row 15; J3 (ADC out) taps C1-R6 junction + GND."
+    ]
+  },
+  "parts": [
+    {
+      "ref": "J1",
+      "kind": "bnc",
+      "label": "MIC BNC",
+      "mpn": "Molex 0731385003",
+      "digikey": "WM14063-ND",
+      "pins": [
+        {
+          "pin": "1",
+          "role": "MIC",
+          "col": 3,
+          "row": 1,
+          "net": "MIC"
+        },
+        {
+          "pin": "2",
+          "role": "GND",
+          "col": 2,
+          "row": 1,
+          "net": "GND"
+        }
+      ],
+      "sch": [
+        0,
+        -7.5
+      ],
+      "lab": [
+        0,
+        -5.8
+      ]
+    },
+    {
+      "ref": "U2",
+      "kind": "sip6",
+      "label": "TMR 1-0515",
+      "mpn": "TMR 1-0515",
+      "digikey": "1951-3184-ND",
+      "pins": [
+        {
+          "pin": "1",
+          "role": "-Vin",
+          "col": 12,
+          "row": 0,
+          "net": "GND"
+        },
+        {
+          "pin": "2",
+          "role": "+Vin",
+          "col": 12,
+          "row": 1,
+          "net": "5V"
+        },
+        {
+          "pin": "4",
+          "role": "+Vout",
+          "col": 12,
+          "row": 3,
+          "net": "24V"
+        },
+        {
+          "pin": "6",
+          "role": "-Vout",
+          "col": 12,
+          "row": 5,
+          "net": "GND"
+        }
+      ],
+      "sch": [
+        0.5,
+        6.5
+      ],
+      "lab": [
+        5.5,
+        0
+      ]
+    },
+    {
+      "ref": "C2",
+      "kind": "cap-electrolytic",
+      "label": "100uF 35V",
+      "mpn": "KEMET ESL107M035AE3",
+      "digikey": "399-15741-ND",
+      "pins": [
+        {
+          "pin": "1",
+          "role": "+",
+          "col": 13,
+          "row": 8,
+          "net": "5V"
+        },
+        {
+          "pin": "2",
+          "role": "-",
+          "col": 12,
+          "row": 8,
+          "net": "GND"
+        }
+      ],
+      "sch": [
+        -4.5,
+        7.0
+      ],
+      "lab": [
+        5.5,
+        1.5
+      ]
+    },
+    {
+      "ref": "C3",
+      "kind": "cap-electrolytic",
+      "label": "100uF 35V",
+      "mpn": "KEMET ESL107M035AE3",
+      "digikey": "399-15741-ND",
+      "pins": [
+        {
+          "pin": "1",
+          "role": "+",
+          "col": 8,
+          "row": 1,
+          "net": "24V"
+        },
+        {
+          "pin": "2",
+          "role": "-",
+          "col": 9,
+          "row": 1,
+          "net": "GND"
+        }
+      ],
+      "sch": [
+        -2.5,
+        3.5
+      ],
+      "lab": [
+        0,
+        -5.2
+      ]
+    },
+    {
+      "ref": "IC1",
+      "kind": "to92",
+      "label": "LM234Z-3",
+      "mpn": "LM234Z-3/NOPB",
+      "digikey": "LM234Z-3/NOPB-ND",
+      "pins": [
+        {
+          "pin": "1",
+          "role": "V+",
+          "col": 9,
+          "row": 3,
+          "net": "24V"
+        },
+        {
+          "pin": "2",
+          "role": "R",
+          "col": 9,
+          "row": 4,
+          "net": "SET"
+        },
+        {
+          "pin": "3",
+          "role": "V-",
+          "col": 9,
+          "row": 5,
+          "net": "IOUT"
+        }
+      ],
+      "sch": [
+        0.5,
+        0.5
+      ],
+      "lab": [
+        0,
+        -4.5
+      ]
+    },
+    {
+      "ref": "R4",
+      "kind": "pot",
+      "label": "50R trim",
+      "mpn": "Bourns 3361P-1-500GLF",
+      "digikey": "3361P-1-500GLFCT-ND",
+      "pins": [
+        {
+          "pin": "1",
+          "role": "NC",
+          "col": 5,
+          "row": 3,
+          "net": null
+        },
+        {
+          "pin": "2",
+          "role": "W",
+          "col": 8,
+          "row": 4,
+          "net": "SET"
+        },
+        {
+          "pin": "3",
+          "role": "B",
+          "col": 5,
+          "row": 5,
+          "net": "IOUT"
+        }
+      ],
+      "sch": [
+        4.0,
+        0.5
+      ],
+      "lab": [
+        0,
+        -4.2
+      ]
+    },
+    {
+      "ref": "R5",
+      "kind": "resistor",
+      "label": "332R 1%",
+      "mpn": "Stackpole RNF14FTD332R",
+      "digikey": "RNF14FTD332RCT-ND",
+      "pins": [
+        {
+          "pin": "1",
+          "role": "1",
+          "col": 6,
+          "row": 7,
+          "net": "MIC"
+        },
+        {
+          "pin": "2",
+          "role": "2",
+          "col": 10,
+          "row": 7,
+          "net": "SET"
+        }
+      ],
+      "sch": [
+        7.0,
+        0.5
+      ],
+      "lab": [
+        0,
+        -2.6
+      ]
+    },
+    {
+      "ref": "D1",
+      "kind": "diode",
+      "label": "1N457",
+      "mpn": "1N457",
+      "digikey": "1N457FS-ND",
+      "pins": [
+        {
+          "pin": "1",
+          "role": "A",
+          "col": 8,
+          "row": 2,
+          "net": "IOUT"
+        },
+        {
+          "pin": "2",
+          "role": "K",
+          "col": 4,
+          "row": 2,
+          "net": "MIC"
+        }
+      ],
+      "sch": [
+        0.5,
+        -3.5
+      ],
+      "lab": [
+        0,
+        -2.8
+      ]
+    },
+    {
+      "ref": "C1",
+      "kind": "cap-film",
+      "label": "1uF 63V",
+      "mpn": "TDK B32529C0105J000",
+      "digikey": "495-1119-ND",
+      "pins": [
+        {
+          "pin": "1",
+          "role": "1",
+          "col": 2,
+          "row": 5,
+          "net": "ADC"
+        },
+        {
+          "pin": "2",
+          "role": "2",
+          "col": 2,
+          "row": 3,
+          "net": "MIC"
+        }
+      ],
+      "sch": [
+        -3.0,
+        -5.0
+      ],
+      "lab": [
+        -6.5,
+        0
+      ]
+    },
+    {
+      "ref": "R6",
+      "kind": "resistor",
+      "label": "10k 1%",
+      "mpn": "YAGEO MFR-25FRF52-10K",
+      "digikey": "13-MFR-25FRF52-10KCT-ND",
+      "pins": [
+        {
+          "pin": "1",
+          "role": "1",
+          "col": 10,
+          "row": 8,
+          "net": "ADC"
+        },
+        {
+          "pin": "2",
+          "role": "2",
+          "col": 6,
+          "row": 8,
+          "net": "GND"
+        }
+      ],
+      "sch": [
+        -7.5,
+        -2.0
+      ],
+      "lab": [
+        0,
+        3.8
+      ]
+    },
+    {
+      "ref": "D3",
+      "kind": "diode",
+      "label": "1N4738A Zener",
+      "mpn": "1N4738A",
+      "digikey": null,
+      "pins": [
+        {
+          "pin": "1",
+          "role": "K",
+          "col": 1,
+          "row": 8,
+          "net": "CLAMP"
+        },
+        {
+          "pin": "2",
+          "role": "A",
+          "col": 5,
+          "row": 8,
+          "net": "GND"
+        }
+      ],
+      "sch": [
+        -4.5,
+        0.5
+      ],
+      "lab": [
+        0,
+        3.8
+      ],
+      "zener": true
+    },
+    {
+      "ref": "D2",
+      "kind": "diode",
+      "label": "1N4738A (vert)",
+      "mpn": "1N4738A",
+      "digikey": null,
+      "pins": [
+        {
+          "pin": "1",
+          "role": "K",
+          "col": -2.6,
+          "row": 6.2,
+          "net": "CLAMP"
+        },
+        {
+          "pin": "2",
+          "role": "A",
+          "col": -2.6,
+          "row": 8.4,
+          "net": "ADC"
+        }
+      ],
+      "sch": [
+        -5.0,
+        -2.5
+      ],
+      "lab": [
+        0,
+        3.4
+      ],
+      "offboard_note": true,
+      "zener": true
+    },
+    {
+      "ref": "J4",
+      "kind": "header2",
+      "label": "USB 5V",
+      "mpn": "USB cable (soldered)",
+      "digikey": "2987-DH-20M50057-ND",
+      "pins": [
+        {
+          "pin": "1",
+          "role": "+5V",
+          "col": 13,
+          "row": 13,
+          "net": "5V"
+        },
+        {
+          "pin": "2",
+          "role": "GND",
+          "col": 12,
+          "row": 13,
+          "net": "GND"
+        }
+      ],
+      "sch": [
+        -7.5,
+        7.0
+      ],
+      "lab": [
+        0,
+        3.2
+      ]
+    },
+    {
+      "ref": "J3",
+      "kind": "header2",
+      "label": "ADC OUT",
+      "mpn": "2-pin ADC wire",
+      "digikey": null,
+      "pins": [
+        {
+          "pin": "1",
+          "role": "SIG",
+          "col": 11,
+          "row": 10,
+          "net": "ADC"
+        },
+        {
+          "pin": "2",
+          "role": "GND",
+          "col": 12,
+          "row": 10,
+          "net": "GND"
+        }
+      ],
+      "sch": [
+        -7.5,
+        -5.0
+      ],
+      "lab": [
+        0,
+        3.2
+      ]
+    }
+  ],
+  "wires": [
+    [
+      [
+        7,
+        2
+      ],
+      [
+        8,
+        2
+      ]
+    ],
+    [
+      [
+        9,
+        5
+      ],
+      [
+        7,
+        5
+      ]
+    ],
+    [
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        2
+      ]
+    ],
+    [
+      [
+        6,
+        8
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    [
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        8
+      ]
+    ],
+    [
+      [
+        12,
+        1
+      ],
+      [
+        13,
+        1
+      ]
+    ],
+    [
+      [
+        10,
+        4
+      ],
+      [
+        9,
+        4
+      ]
+    ],
+    [
+      [
+        10,
+        7
+      ],
+      [
+        10,
+        4
+      ]
+    ],
+    [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    [
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        13
+      ]
+    ],
+    [
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    [
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    [
+      [
+        12,
+        3
+      ],
+      [
+        9,
+        3
+      ]
+    ],
+    [
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    [
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        0
+      ]
+    ],
+    [
+      [
+        3,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        9
+      ]
+    ],
+    [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    [
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    [
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        9
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    [
+      [
+        8,
+        4
+      ],
+      [
+        9,
+        4
+      ]
+    ],
+    [
+      [
+        8,
+        1
+      ],
+      [
+        9,
+        2
+      ]
+    ],
+    [
+      [
+        9,
+        2
+      ],
+      [
+        9,
+        3
+      ]
+    ],
+    [
+      [
+        12,
+        0
+      ],
+      [
+        9,
+        0
+      ]
+    ],
+    [
+      [
+        9,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    [
+      [
+        12,
+        9
+      ],
+      [
+        12,
+        8
+      ]
+    ],
+    [
+      [
+        12,
+        9
+      ],
+      [
+        6,
+        9
+      ]
+    ],
+    [
+      [
+        6,
+        9
+      ],
+      [
+        6,
+        8
+      ]
+    ],
+    [
+      [
+        12,
+        5
+      ],
+      [
+        12,
+        8
+      ]
+    ],
+    [
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    [
+      [
+        10,
+        8
+      ],
+      [
+        11,
+        8
+      ]
+    ],
+    [
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        6
+      ]
+    ],
+    [
+      [
+        11,
+        6
+      ],
+      [
+        2,
+        6
+      ]
+    ],
+    [
+      [
+        9,
+        5
+      ],
+      [
+        9,
+        6
+      ]
+    ],
+    [
+      [
+        9,
+        6
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        5
+      ]
+    ],
+    [
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        10
+      ]
+    ],
+    [
+      [
+        12,
+        9
+      ],
+      [
+        12,
+        10
+      ]
+    ],
+    [
+      [
+        12,
+        10
+      ],
+      [
+        12,
+        13
+      ]
+    ]
+  ],
+  "nets": {
+    "MIC": [
+      "J1.1",
+      "D1.2",
+      "C1.2",
+      "R5.1"
+    ],
+    "IOUT": [
+      "IC1.3",
+      "R4.3",
+      "D1.1"
+    ],
+    "SET": [
+      "IC1.2",
+      "R4.2",
+      "R5.2"
+    ],
+    "24V": [
+      "U2.4",
+      "C3.1",
+      "IC1.1"
+    ],
+    "5V": [
+      "J4.1",
+      "C2.1",
+      "U2.2"
+    ],
+    "ADC": [
+      "C1.1",
+      "R6.1",
+      "D2.2",
+      "J3.1"
+    ],
+    "CLAMP": [
+      "D2.1",
+      "D3.1"
+    ],
+    "GND": [
+      "J4.2",
+      "C2.2",
+      "U2.1",
+      "U2.6",
+      "C3.2",
+      "D3.2",
+      "R6.2",
+      "J1.2",
+      "J3.2"
+    ]
+  }
+}

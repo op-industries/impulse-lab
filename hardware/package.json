@@ -1,0 +1,27 @@
+{
+  "name": "iepe-supply-board",
+  "version": "1.0.0",
+  "description": "IEPE microphone constant-current supply board (5V USB -> 24V IEPE -> +-10V ADC) in tscircuit, KiCad, and Gerber formats",
+  "scripts": {
+    "postinstall": "node scripts/patch-deps.mjs",
+    "build:schematic": "node scripts/gen-tscircuit.mjs && node scripts/build.mjs",
+    "build:protoboard": "node scripts/render-protoboard.mjs",
+    "build:pcb": "node scripts/build-pcb.mjs",
+    "build:pngs": "node scripts/rasterize.mjs",
+    "build": "npm run build:schematic && npm run build:protoboard && npm run build:pcb && npm run build:pngs",
+    "export": "node scripts/export.mjs",
+    "export:zip": "cd exports/gerbers && zip -q -r ../iepe-supply-gerbers.zip .",
+    "all": "npm run build && npm run export"
+  },
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@tscircuit/cli": "^0.1.2504",
+    "@tscircuit/core": "^0.0.2526",
+    "circuit-json": "^0.0.569",
+    "circuit-json-to-gerber": "^0.0.131",
+    "circuit-json-to-kicad": "^0.0.287",
+    "circuit-to-svg": "0.0.475",
+    "sharp": "^0.35.6"
+  }
+}
