@@ -1,6 +1,6 @@
 # IEPE Supply Board
 
-Constant-current IEPE (ICP) microphone power supply & AC-coupled signal extractor, converted from Fritzing to **tscircuit**, **KiCad**, and **Gerbers** with both a hole-accurate **protoboard** layout and a drop-in **2-layer fabricated PCB** matching the same enclosure dimensions (`38.0 × 53.3 mm`).
+Constant-current IEPE (ICP) microphone power supply & AC-coupled signal extractor, designed in **tscircuit** with **KiCad** and **Gerber** exports — includes both a hole-accurate **protoboard** layout and a drop-in **2-layer fabricated PCB** matching the same enclosure dimensions (`38.0 × 53.3 mm`).
 
 **Signal chain:**
 USB +5 V (`J4`) → Traco `TMR 1-0515` isolated DC-DC (`U2`, 5 V → +24 V) → `LM234Z-3` zero-TC constant-current source (`IC1`, `R4`, `R5`, `D1`) → IEPE microphone on right-angle BNC (`J1`, Molex `0731385003`). The AC mic signal is coupled through `C1` (1 µF film) across `R6` (10 kΩ) to `J3` (ADC output for **NI USB-6210** ±10 V bipolar AI), protected by back-to-back `1N4738A` 8.2 V Zeners (`D2`, `D3`, clamping symmetrically at ±8.9 V).
@@ -17,6 +17,14 @@ USB +5 V (`J4`) → Traco `TMR 1-0515` isolated DC-DC (`U2`, 5 V → +24 V) → 
 
 ---
 
+## Key Artifacts
+
+- **Sources:** [`circuit/iepe-supply-pcb.circuit.tsx`](circuit/iepe-supply-pcb.circuit.tsx) (2-layer fabricated PCB, directly editable), [`circuit/iepe-supply.circuit.tsx`](circuit/iepe-supply.circuit.tsx) (schematic + protoboard grid), [`layout/iepe-board.json`](layout/iepe-board.json) (14×20 perfboard hole grid & jumper wires)
+- **KiCad:** [`exports/kicad/iepe-supply.kicad_pro`](exports/kicad/iepe-supply.kicad_pro), [`iepe-supply.kicad_sch`](exports/kicad/iepe-supply.kicad_sch), [`iepe-supply.kicad_pcb`](exports/kicad/iepe-supply.kicad_pcb)
+- **Gerbers:** [`exports/gerbers/`](exports/gerbers/) (9 RS-274X `.gbr` layers + PTH & NPTH Excellon `.drl` drills)
+- **BOM:** [`exports/bom.csv`](exports/bom.csv)
+- **3D-printed parts:** [`stls/`](stls/) (enclosure, mic mount, calibrator adapter, microdot cap — see [3D-printed parts](#3d-printed-parts))
+
 ## Repository Structure
 
 ```text
@@ -31,7 +39,7 @@ hardware/
 │   │   ├── iepe-supply.kicad_pro     # KiCad project
 │   │   ├── iepe-supply.kicad_sch     # KiCad schematic
 │   │   └── iepe-supply.kicad_pcb     # KiCad 2-layer PCB
-│   ├── gerbers/                      # RS-274X .gbr layers + Excellon PTH drill (.drl)
+│   ├── gerbers/                      # RS-274X .gbr layers + Excellon PTH & NPTH drills (.drl)
 │   └── bom.csv                       # Bill of Materials (MPN + Digi-Key PNs)
 ├── renders/
 │   ├── schematic.{svg,png}           # Schematic render
@@ -48,6 +56,7 @@ hardware/
 │   ├── rasterize.mjs                 # Converts SVGs -> PNGs (sharp)
 │   ├── export.mjs                    # Circuit JSON -> KiCad + Gerbers + BOM CSV
 │   └── patch-deps.mjs                # postinstall shim for npm circuit-json/circuit-to-svg skew
+├── stls/                             # 3D-printed enclosure, mic mount, calibrator & protector STLs
 └── package.json
 ```
 
