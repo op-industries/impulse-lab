@@ -4,8 +4,8 @@
     "generator": "circuit-json-to-kicad",
     "generator_version": "0.0.1",
     "project_name": "iepe-supply",
-    "created": "2026-12-15T04:20:10.392Z",
-    "modified": "2026-12-15T04:20:10.392Z"
+    "created": "2026-12-15T22:35:26.072Z",
+    "modified": "2026-12-15T22:35:26.072Z"
   },
   "meta": {
     "version": 1
@@ -74,7 +74,7 @@
   },
   "sheets": [
     [
-      "da171f30-d17f-4eba-9685-daabb569a766",
+      "d8cabad2-2509-4191-a8d2-59febd0fe089",
       "Root"
     ]
   ]

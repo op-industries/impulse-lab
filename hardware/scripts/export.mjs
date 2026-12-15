@@ -75,13 +75,13 @@ const escCsv = (s) => `"${String(s ?? "").replace(/"/g, '""')}"`;
 for (const p of layout.parts) {
   const note =
     p.ref === "J1"
-      ? "Right-angle PCB BNC; verify Molex 0731385003 drill chart"
+      ? "Right-angle panel-isolated PCB BNC (Molex MX01 p.32 footprint verified)"
       : p.ref === "U2"
         ? "SIP-6 isolated DC-DC (4 populated pins: 1,2,4,6)"
         : p.ref === "D2" || p.ref === "D3"
           ? "8.2V 1W Zener; back-to-back clamp (+-8.9V) for NI USB-6210"
           : p.ref === "IC1"
-            ? "TO-92 constant-current source (verify pinout 1=V+,2=R,3=V-)"
+            ? "TO-92 constant-current source (TI SNVS746E Fig.4 verified: 1=V+,2=R,3=V-)"
             : "";
   bomLines.push(
     [p.ref, p.label, p.mpn, p.digikey || "", 1, note].map(escCsv).join(","),

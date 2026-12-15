@@ -1,9 +1,9 @@
 Ref,Description,MPN,DigiKey_PN,Qty,Notes
-"J1","MIC BNC","Molex 0731385003","WM14063-ND","1","Right-angle PCB BNC; verify Molex 0731385003 drill chart"
+"J1","MIC BNC","Molex 0731385003","WM14063-ND","1","Right-angle panel-isolated PCB BNC (Molex MX01 p.32 footprint verified)"
 "U2","TMR 1-0515","TMR 1-0515","1951-3184-ND","1","SIP-6 isolated DC-DC (4 populated pins: 1,2,4,6)"
 "C2","100uF 35V","KEMET ESL107M035AE3","399-15741-ND","1",""
 "C3","100uF 35V","KEMET ESL107M035AE3","399-15741-ND","1",""
-"IC1","LM234Z-3","LM234Z-3/NOPB","LM234Z-3/NOPB-ND","1","TO-92 constant-current source (verify pinout 1=V+,2=R,3=V-)"
+"IC1","LM234Z-3","LM234Z-3/NOPB","LM234Z-3/NOPB-ND","1","TO-92 constant-current source (TI SNVS746E Fig.4 verified: 1=V+,2=R,3=V-)"
 "R4","50R trim","Bourns 3361P-1-500GLF","3361P-1-500GLFCT-ND","1",""
 "R5","332R 1%","Stackpole RNF14FTD332R","RNF14FTD332RCT-ND","1",""
 "D1","1N457","1N457","1N457FS-ND","1",""

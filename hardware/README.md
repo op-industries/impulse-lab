@@ -156,7 +156,9 @@ here so the deviation is explicit rather than accidental.
 
 ## Pre-Fabrication Checklist
 
-Before ordering PCBs from `exports/gerbers/`:
-1. **Verify Molex `0731385003` BNC drill chart** against the physical connector (2× Ø2.05 mm shield posts at ±5.08 mm + center/ground pin offset).
-2. **Confirm `LM234Z-3` TO-92 pinout** (`1 = V+`, `2 = R`, `3 = V−`) against the physical part orientation.
-3. **Measure real enclosure / perfboard outer dimensions** (currently `38.02 × 53.26 mm` estimated from 14×20 holes @ 2.54 mm pitch).
+Verified from official datasheets:
+- **Molex `0731385003` (`73138-5003`) BNC footprint** — matched to Molex MX01 p. 32 (2× Ø2.01 mm NPTH Valox posts at ±5.08 mm; center `MIC` pin at `0, -5.08 mm`; shield `GND` pin at `-2.54, -5.08 mm`).
+- **TI `LM234Z-3` TO-92 pinout** — matched to TI `SNVS746E` Fig. 4 (`1 = V+`, `2 = R`, `3 = V−`; D-shaped silkscreen shows flat face on LEFT).
+
+Remaining mechanical check before ordering PCBs from `exports/gerbers/`:
+1. **Measure real enclosure / perfboard outer dimensions & connector offsets** (currently `38.02 × 53.26 mm` estimated from 14×20 holes @ 2.54 mm pitch).

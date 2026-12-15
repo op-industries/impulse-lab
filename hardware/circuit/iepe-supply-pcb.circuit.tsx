@@ -126,7 +126,8 @@ export default () => (
       }
     />
 
-    {/* IC1: LM234Z-3 constant-current source (TO-92) */}
+    {/* IC1: LM234Z-3 constant-current source (TO-92) — verified against TI SNVS746E Fig. 4:
+        Top view with pin1=V+ (top), pin2=R (mid), pin3=V- (bottom) => FLAT FACE ON LEFT, curved on RIGHT. */}
     <chip
       name="IC1"
       pcbX="3.5mm"
@@ -139,7 +140,17 @@ export default () => (
           <platedhole portHints={["1"]} pcbX="0mm" pcbY="2.54mm" outerDiameter="1.7mm" holeDiameter="0.85mm" shape="circle" />
           <platedhole portHints={["2"]} pcbX="0mm" pcbY="0mm" outerDiameter="1.7mm" holeDiameter="0.85mm" shape="circle" />
           <platedhole portHints={["3"]} pcbX="0mm" pcbY="-2.54mm" outerDiameter="1.7mm" holeDiameter="0.85mm" shape="circle" />
-          <silkscreenpath route={[{ x: -2.2, y: -3.6 }, { x: 2.2, y: -3.6 }, { x: 2.2, y: 3.6 }, { x: -2.2, y: 3.6 }, { x: -2.2, y: -3.6 }]} />
+          {/* D-shaped TO-92 silkscreen: flat face on LEFT (x=-1.8), curved side on RIGHT */}
+          <silkscreenpath route={[
+            { x: -1.8, y: -3.5 },
+            { x: -1.8, y:  3.5 },
+            { x:  0.6, y:  3.5 },
+            { x:  2.2, y:  2.0 },
+            { x:  2.6, y:  0.0 },
+            { x:  2.2, y: -2.0 },
+            { x:  0.6, y: -3.5 },
+            { x: -1.8, y: -3.5 },
+          ]} />
           <silkscreentext text="IC1" pcbX="0mm" pcbY="-4.7mm" fontSize="1.0mm" />
         </footprint>
       }

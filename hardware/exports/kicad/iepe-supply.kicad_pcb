@@ -177,14 +177,14 @@
       (size 2.05 2.05)
       (drill 2.05)
       (layers *.Cu *.Mask)
-      (uuid 34c2c648-7de9-4dc4-bc9a-099231eeeb77)
+      (uuid a2102371-050f-40a4-9f48-974e48b86b4f)
     )
     (pad "" np_thru_hole circle
       (at 5.08 0 0)
       (size 2.05 2.05)
       (drill 2.05)
       (layers *.Cu *.Mask)
-      (uuid af214c0d-953a-4369-ab6a-b384e6542c16)
+      (uuid 93cca58b-fef8-416f-a6e9-9728e7a8367f)
     )
   )
   (footprint
@@ -909,8 +909,8 @@
       )
     )
     (fp_line
-      (start -2.2 3.6)
-      (end 2.2 3.6)
+      (start -1.8 3.5)
+      (end -1.8 -3.5)
       (stroke
         (width 0.1)
         (type default)
@@ -918,8 +918,8 @@
       (layer F.SilkS)
     )
     (fp_line
-      (start 2.2 3.6)
-      (end 2.2 -3.5999999999999996)
+      (start -1.8 -3.5)
+      (end 0.5999999999999996 -3.5)
       (stroke
         (width 0.1)
         (type default)
@@ -927,8 +927,8 @@
       (layer F.SilkS)
     )
     (fp_line
-      (start 2.2 -3.5999999999999996)
-      (end -2.2 -3.5999999999999996)
+      (start 0.5999999999999996 -3.5)
+      (end 2.2 -2)
       (stroke
         (width 0.1)
         (type default)
@@ -936,8 +936,35 @@
       (layer F.SilkS)
     )
     (fp_line
-      (start -2.2 -3.5999999999999996)
-      (end -2.2 3.6)
+      (start 2.2 -2)
+      (end 2.5999999999999996 0)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 2.5999999999999996 0)
+      (end 2.2 2)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 2.2 2)
+      (end 0.5999999999999996 3.5)
+      (stroke
+        (width 0.1)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 0.5999999999999996 3.5)
+      (end -1.8 3.5)
       (stroke
         (width 0.1)
         (type default)
