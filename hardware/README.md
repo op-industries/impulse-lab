@@ -88,6 +88,64 @@ You can also paste `circuit/iepe-supply-pcb.circuit.tsx` directly into [tscircui
 
 ---
 
+## Shopping List
+
+The BOM above is electronics-only, for the supply board production run. The
+shopping list below covers the rest of the measurement rig: the big-ticket
+items that are harder to source new and are typically bought used. Prices are
+approximate used-market (eBay) figures from our build. A motivated researcher
+can substitute equivalents — the notes give the key specs to hit so the setup
+stays mostly MIL-STD-1474-compliant.
+
+| Item | Model | Key specs | Used price (ours) |
+|---|---|---|---|
+| Measurement microphone | PCB Piezotronics **378C01** — 377C01 1/4" free-field cartridge + **426B03** preamp (TEDS, system-calibrated) | 2.0 mV/Pa (−54 dB re 1 V/Pa); 4 Hz–100 kHz (−3 dB); 165 dB dynamic range | ~$890 |
+| Data acquisition | NI **USB-6210** | 16-bit ADC; 250 kS/s; ±10 V input ranges | ~$300 |
+| Acoustic calibrator | Larson Davis **CAL200** | 94 / 114 dB ±0.2 dB @ 1 kHz; IEC 60942 Class 1 | ~$420 |
+
+Still to fill in: enclosure (3D-printed, sized to the 38.0 × 53.3 mm board),
+10-32→BNC mic cabling, mic mount/stand.
+
+### Why these specs
+
+- **MIL-STD-1474 (impulse noise)** requires recording equipment with a minimum
+  of 16-bit resolution (24-bit preferred) and a minimum 192 kS/s sample rate
+  (the earlier 1474D edition required 160 kS/s). The USB-6210's 16-bit /
+  250 kS/s converter meets both — 16-bit exactly at the minimum, 250 kS/s
+  above it — which is what allows the full shot waveform (rise time, bow wave,
+  oscillation) to be analyzed instead of just a peak level. (The "12-bit"
+  figure you'll see quoted elsewhere comes from NATO RTO-EN-11 guidance, not
+  from MIL-STD-1474.)
+- **Resolution budget:** with the 378C01 at 2.0 mV/Pa into the ±10 V range,
+  one ADC count is 20 V / 65 536 = 0.305 mV ≈ 0.15 Pa (≈78 dB SPL), and full
+  scale is 10 V / 2.0 mV/Pa = 5 000 Pa ≈ 168 dB SPL. Suppressed-report peaks
+  (~100–125 dB, i.e. 2–35 Pa) resolve to tens–hundreds of counts; unsuppressed
+  pistol peaks (~140–160 dB, 200–2000 Pa → 0.4–4 V) sit comfortably inside the
+  ±10 V window. The supply board's back-to-back 1N4738A Zeners clamp the ADC
+  input to ±8.9 V for DAQ safety (swap the Zeners to change the clamp).
+- **Daily field calibration** is required by MIL-STD-1474 (1474D: "at least
+  daily"; 1474E: immediately before and after each measurement session of the
+  day), which is why a class 1 calibrator is on the list. Note the CAL200 is
+  discontinued (successor: CAL1200) and its 1/2" opening needs the 1/4"
+  adapter for our mic.
+
+### Known deviation from MIL-STD-1474: no analog low-pass filter
+
+MIL-STD-1474 requires the analog signal to be filtered with a Bessel-type
+low-pass at 40 kHz cutoff (≥36 dB/octave roll-off). We omit it deliberately so
+the waveform reaching the ADC is unfiltered and can be analyzed in full detail.
+At 250 kS/s the Nyquist limit is 125 kHz; measured muzzle-blast and bow-wave
+spectra concentrate well below that (bow wave centered around 4 kHz, blast
+energy mostly under ~24–40 kHz), so nothing in the band of interest aliases —
+in our experience suppressor research never encounters frequencies high enough
+to alias at 250 kS/s. The standard's filter exists to bound the measurement
+band: impulsive/blast sources have fast rise times and therefore broadband
+content (military impulse-noise test specs call for instrumentation flat to
+70 kHz). For this rig the omission is a band-of-interest choice, documented
+here so the deviation is explicit rather than accidental.
+
+---
+
 ## Pre-Fabrication Checklist
 
 Before ordering PCBs from `exports/gerbers/`:

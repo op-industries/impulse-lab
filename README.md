@@ -23,7 +23,7 @@ The [`hardware/`](hardware/) subdirectory contains the support electronics for t
 Production documentation:
 
 - **BOM** — [`hardware/exports/bom.csv`](hardware/exports/bom.csv): bill of materials for the IEPE supply board production run (electronic components, with MPNs and Digi-Key part numbers).
-- **Shopping list** — *TODO*: planned companion list covering the rest of the build's non-electronics hardware (enclosure, cabling, connectors, microphone, etc.). Not written yet; the BOM above is electronics-only and specific to the supply board.
+- **Shopping list** — [`hardware/README.md`](hardware/README.md#shopping-list): the rest of the rig's big-ticket items (measurement mic, DAQ, acoustic calibrator) with used-market prices and the MIL-STD-1474 rationale behind each spec. The BOM above is electronics-only and specific to the supply board.
 
 ## Requirements
 
