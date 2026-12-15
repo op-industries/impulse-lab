@@ -104,9 +104,9 @@ stays mostly MIL-STD-1474-compliant.
 | Acoustic calibrator | Larson Davis **CAL200** | 94 / 114 dB ±0.2 dB @ 1 kHz; IEC 60942 Class 1 | ~$420 |
 | Mic cable (10-32 → BNC) | HangTon BNC-to-Microdot UNF 10-32 coax, RG174 50 Ω, 2 m ([Amazon](https://www.amazon.com/dp/B0B3DX6459)) | Carries IEPE power + signal from the 426B03 preamp to board J1 | ~$18 (new) |
 
-The enclosure bottom, mic mount/stand and calibrator adapter are 3D-printed —
-see [3D-printed parts](#3d-printed-parts). Anything else non-electronics goes
-in this list as the build turns it up.
+The enclosure (top and bottom), mic mount/stand and calibrator adapter are
+3D-printed — see [3D-printed parts](#3d-printed-parts). Anything else
+non-electronics goes in this list as the build turns it up.
 
 ### Why these specs
 
@@ -157,11 +157,12 @@ here so the deviation is explicit rather than accidental.
 
 ## 3D-printed parts
 
-Printed accessories for the rig live in `print/` (binary STL, millimeters):
+Printed accessories for the rig live in [`stls/`](stls/) (binary STL, millimeters):
 
 | File | Part | Envelope (mm) |
 |---|---|---|
-| `print/iepe-supply-bottom.stl` | Enclosure bottom for the supply board | 45.2 × 26.6 × 65.2 (board is 38.0 × 53.3) |
-| `print/mic-gopro-stand-adapter.stl` | Mic mount adapter for GoPro-style stands/mounts | 15.0 × 25.5 × 9.5 |
-| `print/mic-to-calibrator-adapter.stl` | Couples the 1/4" mic to the acoustic calibrator for field calibration | round, Ø13.4 × 15.0 |
-| `print/microdot-connector-protector.stl` | Protector cap for the 10-32 microdot connector | 8.0 × 10.0 × 8.0 (modeled off-origin; re-center in slicer) |
+| [`stls/iepe-supply-bottom.stl`](stls/iepe-supply-bottom.stl) | Enclosure bottom for the supply board | 45.2 × 26.6 × 65.2 (board is 38.0 × 53.3) |
+| [`stls/iepe-supply-top.stl`](stls/iepe-supply-top.stl) | Enclosure top/lid for the supply board | 45.2 × 17.6 × 65.2 |
+| [`stls/mic-gopro-stand-adapter.stl`](stls/mic-gopro-stand-adapter.stl) | Mic mount adapter for GoPro-style stands/mounts | 15.0 × 25.5 × 9.5 |
+| [`stls/mic-to-calibrator-adapter.stl`](stls/mic-to-calibrator-adapter.stl) | Couples the 1/4" mic to the acoustic calibrator for field calibration | round, Ø13.4 × 15.0 |
+| [`stls/microdot-connector-protector.stl`](stls/microdot-connector-protector.stl) | Protector cap for the 10-32 microdot connector | 8.0 × 10.0 × 8.0 (modeled off-origin; re-center in slicer) |
