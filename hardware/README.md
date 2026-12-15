@@ -102,9 +102,10 @@ stays mostly MIL-STD-1474-compliant.
 | Measurement microphone | PCB Piezotronics **378C01** — 377C01 1/4" free-field cartridge + **426B03** preamp (TEDS, system-calibrated) | 2.0 mV/Pa (−54 dB re 1 V/Pa); 4 Hz–100 kHz (−3 dB); 165 dB dynamic range | ~$890 |
 | Data acquisition | NI **USB-6210** | 16-bit ADC; 250 kS/s; ±10 V input ranges | ~$300 |
 | Acoustic calibrator | Larson Davis **CAL200** | 94 / 114 dB ±0.2 dB @ 1 kHz; IEC 60942 Class 1 | ~$420 |
+| Mic cable (10-32 → BNC) | HangTon BNC-to-Microdot UNF 10-32 coax, RG174 50 Ω, 2 m ([Amazon](https://www.amazon.com/dp/B0B3DX6459)) | Carries IEPE power + signal from the 426B03 preamp to board J1 | ~$18 (new) |
 
 Still to fill in: enclosure (3D-printed, sized to the 38.0 × 53.3 mm board),
-10-32→BNC mic cabling, mic mount/stand.
+mic mount/stand.
 
 ### Why these specs
 
@@ -113,9 +114,9 @@ Still to fill in: enclosure (3D-printed, sized to the 38.0 × 53.3 mm board),
   (the earlier 1474D edition required 160 kS/s). The USB-6210's 16-bit /
   250 kS/s converter meets both — 16-bit exactly at the minimum, 250 kS/s
   above it — which is what allows the full shot waveform (rise time, bow wave,
-  oscillation) to be analyzed instead of just a peak level. (The "12-bit"
-  figure you'll see quoted elsewhere comes from NATO RTO-EN-11 guidance, not
-  from MIL-STD-1474.)
+  oscillation) to be analyzed instead of just a peak level. (NATO RTO-EN-11's impulse-noise guidance asks for at least a 12-bit
+  digitizer with 16-bit preferable, so 16-bit clears both that and the
+  MIL-STD-1474E minimum.)
 - **Resolution budget:** with the 378C01 at 2.0 mV/Pa into the ±10 V range,
   one ADC count is 20 V / 65 536 = 0.305 mV ≈ 0.15 Pa (≈78 dB SPL), and full
   scale is 10 V / 2.0 mV/Pa = 5 000 Pa ≈ 168 dB SPL. Suppressed-report peaks
@@ -123,6 +124,13 @@ Still to fill in: enclosure (3D-printed, sized to the 38.0 × 53.3 mm board),
   pistol peaks (~140–160 dB, 200–2000 Pa → 0.4–4 V) sit comfortably inside the
   ±10 V window. The supply board's back-to-back 1N4738A Zeners clamp the ADC
   input to ±8.9 V for DAQ safety (swap the Zeners to change the clamp).
+- **Range modes for suppressed sessions:** the USB-6210 also supports ±5 V,
+  ±1 V and ±0.2 V input ranges, and the software sets the range per run via
+  `--min-val`/`--max-val` (default ±10 V). Suppressed reports never produce
+  the big spikes unsuppressed work does, so run those sessions on a narrower
+  range — e.g. `--min-val -1 --max-val 1` — for ~10× finer quantization
+  (0.015 Pa ≈ 58 dB SPL per count at ±1 V, vs 0.15 Pa at ±10 V). Keep ±10 V
+  whenever unsuppressed peaks (0.4–4 V at the mic output) are possible.
 - **Daily field calibration** is required by MIL-STD-1474 (1474D: "at least
   daily"; 1474E: immediately before and after each measurement session of the
   day), which is why a class 1 calibrator is on the list. Note the CAL200 is
