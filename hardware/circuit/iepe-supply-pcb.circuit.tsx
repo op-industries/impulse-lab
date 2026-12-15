@@ -4,23 +4,27 @@
 // compatibility with the existing 3D-printed enclosure.
 export default () => (
   <board width="38.02mm" height="53.26mm" layers={2} schTraceAutoLabelEnabled={false}>
-    {/* J1: Molex 0731385003 R/A BNC — top-left, enclosure-locked */}
+    {/* J1: Molex 0731385003 (73138-5003) R/A Panel-Isolated BNC — exact datasheet footprint:
+        2x Ø2.01mm NPTH Valox mounting posts at ±5.08mm (10.16mm span);
+        Center MIC pin at (0, -5.08mm); Shield GND pin at (-2.54mm, -5.08mm); both Ø0.89mm. */}
     <chip
       name="J1"
-      pcbX="-10.16mm"
+      pcbX="-8.89mm"
       pcbY="19.5mm"
       schX={0.5}
       schY={-6.8}
-      pinLabels={{ pin1: "MIC", pin2: "GND", pin3: "SHIELD1", pin4: "SHIELD2" }}
+      pinLabels={{ pin1: "MIC", pin2: "GND" }}
       footprint={
         <footprint>
-          {/* Center signal pin & rear ground pin (2.54mm pitch) */}
-          <platedhole portHints={["1"]} pcbX="1.27mm" pcbY="-4.5mm" outerDiameter="1.8mm" holeDiameter="0.95mm" shape="circle" />
-          <platedhole portHints={["2"]} pcbX="-1.27mm" pcbY="-4.5mm" outerDiameter="1.8mm" holeDiameter="0.95mm" shape="circle" />
-          {/* 2x Ø2.0mm mechanical/shield ground posts at ±5.08mm */}
-          <platedhole portHints={["3"]} pcbX="-5.08mm" pcbY="0mm" outerDiameter="3.2mm" holeDiameter="2.05mm" shape="circle" />
-          <platedhole portHints={["4"]} pcbX="5.08mm" pcbY="0mm" outerDiameter="3.2mm" holeDiameter="2.05mm" shape="circle" />
-          <silkscreenpath route={[{ x: -7.25, y: -6.5 }, { x: 7.25, y: -6.5 }, { x: 7.25, y: 6.5 }, { x: -7.25, y: 6.5 }, { x: -7.25, y: -6.5 }]} />
+          {/* Center signal pin (MIC) centered between mounting posts, 5.08mm back */}
+          <platedhole portHints={["1"]} pcbX="0mm" pcbY="-5.08mm" outerDiameter="1.8mm" holeDiameter="0.95mm" shape="circle" />
+          {/* Shield ground pin (GND) 2.54mm to the LEFT of center pin, 5.08mm back */}
+          <platedhole portHints={["2"]} pcbX="-2.54mm" pcbY="-5.08mm" outerDiameter="1.8mm" holeDiameter="0.95mm" shape="circle" />
+          {/* 2x Ø2.01mm non-plated plastic Valox mounting posts at ±5.08mm */}
+          <hole pcbX="-5.08mm" pcbY="0mm" diameter="2.05mm" />
+          <hole pcbX="5.08mm" pcbY="0mm" diameter="2.05mm" />
+          {/* 14.76 x 14.79 mm Valox housing outline */}
+          <silkscreenpath route={[{ x: -7.38, y: -7.0 }, { x: 7.38, y: -7.0 }, { x: 7.38, y: 7.0 }, { x: -7.38, y: 7.0 }, { x: -7.38, y: -7.0 }]} />
           <silkscreentext text="J1 BNC" pcbX="0mm" pcbY="3.5mm" fontSize="1.2mm" />
         </footprint>
       }
@@ -298,8 +302,6 @@ export default () => (
     <trace from="D3.anode" to="net.GND" />
     <trace from="R6.2" to="net.GND" />
     <trace from="J1.2" to="net.GND" />
-    <trace from="J1.3" to="net.GND" />
-    <trace from="J1.4" to="net.GND" />
     <trace from="J3.2" to="net.GND" />
   </board>
 )

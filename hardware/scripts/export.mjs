@@ -56,12 +56,17 @@ const drillCmds = convertCircuitJsonToExcellonDrillCommands({
   circuitJson: pcbJson,
   is_plated: true,
 });
-const drillStr = stringifyExcellonDrill(drillCmds);
-writeFileSync(join(gerberDir, "iepe-supply-PTH.drl"), drillStr);
+writeFileSync(join(gerberDir, "iepe-supply-PTH.drl"), stringifyExcellonDrill(drillCmds));
+
+const npthCmds = convertCircuitJsonToExcellonDrillCommands({
+  circuitJson: pcbJson,
+  is_plated: false,
+});
+writeFileSync(join(gerberDir, "iepe-supply-NPTH.drl"), stringifyExcellonDrill(npthCmds));
 console.log(
   "wrote exports/gerbers/:",
   Object.keys(gerberFiles).length,
-  "gerber layers + PTH drill",
+  "gerber layers + PTH & NPTH drill",
 );
 
 // 3. BOM CSV
