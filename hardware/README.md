@@ -104,8 +104,9 @@ stays mostly MIL-STD-1474-compliant.
 | Acoustic calibrator | Larson Davis **CAL200** | 94 / 114 dB ±0.2 dB @ 1 kHz; IEC 60942 Class 1 | ~$420 |
 | Mic cable (10-32 → BNC) | HangTon BNC-to-Microdot UNF 10-32 coax, RG174 50 Ω, 2 m ([Amazon](https://www.amazon.com/dp/B0B3DX6459)) | Carries IEPE power + signal from the 426B03 preamp to board J1 | ~$18 (new) |
 
-Still to fill in: enclosure (3D-printed, sized to the 38.0 × 53.3 mm board),
-mic mount/stand.
+The enclosure bottom, mic mount/stand and calibrator adapter are 3D-printed —
+see [3D-printed parts](#3d-printed-parts). Anything else non-electronics goes
+in this list as the build turns it up.
 
 ### Why these specs
 
@@ -154,11 +155,13 @@ here so the deviation is explicit rather than accidental.
 
 ---
 
-## Pre-Fabrication Checklist
+## 3D-printed parts
 
-Verified from official datasheets:
-- **Molex `0731385003` (`73138-5003`) BNC footprint** — matched to Molex MX01 p. 32 (2× Ø2.01 mm NPTH Valox posts at ±5.08 mm; center `MIC` pin at `0, -5.08 mm`; shield `GND` pin at `-2.54, -5.08 mm`).
-- **TI `LM234Z-3` TO-92 pinout** — matched to TI `SNVS746E` Fig. 4 (`1 = V+`, `2 = R`, `3 = V−`; D-shaped silkscreen shows flat face on LEFT).
+Printed accessories for the rig live in `print/` (binary STL, millimeters):
 
-Remaining mechanical check before ordering PCBs from `exports/gerbers/`:
-1. **Measure real enclosure / perfboard outer dimensions & connector offsets** (currently `38.02 × 53.26 mm` estimated from 14×20 holes @ 2.54 mm pitch).
+| File | Part | Envelope (mm) |
+|---|---|---|
+| `print/iepe-supply-bottom.stl` | Enclosure bottom for the supply board | 45.2 × 26.6 × 65.2 (board is 38.0 × 53.3) |
+| `print/mic-gopro-stand-adapter.stl` | Mic mount adapter for GoPro-style stands/mounts | 15.0 × 25.5 × 9.5 |
+| `print/mic-to-calibrator-adapter.stl` | Couples the 1/4" mic to the acoustic calibrator for field calibration | round, Ø13.4 × 15.0 |
+| `print/microdot-connector-protector.stl` | Protector cap for the 10-32 microdot connector | 8.0 × 10.0 × 8.0 (modeled off-origin; re-center in slicer) |
