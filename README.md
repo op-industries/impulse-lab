@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="Impulse Lab" width="200">
+  <img src="logo.png" alt="Impulse Lab" width="200">
 </p>
 
 # Impulse Lab
@@ -101,7 +101,6 @@ captures/
 - [`plot_timeseries.py`](plot_timeseries.py) — Waveform plotting
 - [`print_devices.py`](print_devices.py) — Device enumeration
 - [`hardware/`](hardware/) — IEPE supply board: tscircuit sources, KiCad/Gerber exports, BOM, renders
-- [`assets/`](assets/) — Project logo and branding
 - [`pyproject.toml`](pyproject.toml) — Project dependencies
 - [`usage.txt`](usage.txt) — Quick reference commands
 
